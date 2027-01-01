@@ -153,3 +153,23 @@ Still open: round 5 (28 Dec) leaves current_affairs at 4; rebuild counts are hig
     python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02
     python3 check_puzzle.py puzzles/final-*.json
     git commit -am "Final run"; push with the kept token; then revoke + delete the file.
+
+## 11:50 - block 6
+
+Pushed d18219b. Round 5 (28 Dec) is now 5/5/6 - the current-affairs persona went from 4 to
+6 once the pool stopped being filled with common nouns. Round 4 slipped to 5/5/4 in the
+same change, so the two days trade places; both are one word off at worst.
+
+Rehearsal on today's news (1 Jan 2027, fresh fetch): final 7/6/5, so one persona overshot
+the band. Fourteen rebuilds. On a thin day the search cannot always land all three in band
+from either side.
+
+Current: rounds 5/5/5, 6/6/5, 5/6/5, 5/5/4, 5/5/6; finals 6/6/5, 5/6/5.
+
+## Sunday
+
+    python3 news.py 2027-01-02
+    python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02
+    python3 check_puzzle.py puzzles/final-*.json
+    git commit; push with the kept token; then revoke the token and delete
+    /workspace/.credentials/github-crossword-token.

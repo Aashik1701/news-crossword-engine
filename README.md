@@ -12,6 +12,12 @@ Built for the dubdub AI Engineer (Intern, Content Engine) assignment.
     python3 run.py --fetch         # refresh news from the network first
     python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02
 
+A clone reproduces the committed numbers exactly: every seed is derived from the run seed
+in the config, and no step depends on wall-clock time or on the machine. Days with no
+cached news are skipped with a note, so `python3 run.py` works offline even before the
+last news day exists; add `--fetch` to download it first. A full run takes about two
+minutes.
+
 No dependencies outside the Python standard library. No API keys, no accounts, no
 signup. `trafilatura` is used if it happens to be installed, and the engine falls back
 to its own extractor if not.

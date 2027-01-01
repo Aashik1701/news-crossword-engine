@@ -2,22 +2,78 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-26",
  "grid": [
-  "ABANDON#N",
-  "F##V####A",
-  "R##INDIAN",
-  "I##D####D",
-  "C##I#I##Y",
-  "A#EARNS##",
-  "#####D###",
-  "#####I###",
-  "##PUJA###"
+  "#####C###",
+  "L####H#M#",
+  "E#ADVICE#",
+  "G#B##P#D#",
+  "ANAND##I#",
+  "L#N####A#",
+  "##DRIVE##",
+  "##O######",
+  "#ENGLISH#"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
+   "id": "1D",
+   "direction": "down",
    "row": 1,
+   "col": 6,
+   "answer": "CHIP",
+   "clue": "Closing Loopholes: How the US Congress Is Expanding Export Controls",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls",
+    "url": "https://www.orfonline.org/research/closing-loopholes-how-the-us-congress-is-expanding-chip-export-controls",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
    "col": 1,
+   "answer": "LEGAL",
+   "clue": "Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+   "topic": "entertainment",
+   "source": {
+    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "answer": "MEDIA",
+   "clue": "With decade of experience across digital and print, she covers Bollywood, Hollywood and web shows",
+   "topic": "entertainment",
+   "source": {
+    "title": "King box office collection day 3: Shah Rukh Khan film suffers sharp dip at the box office on 1st Saturday, barely crosses \u20b9130 crore | Bollywood",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-3-shah-rukh-khan-suhana-khan-film-crosses-100-crore-siddharth-anand-abhishek-bachchan-101798282158376.html",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "ADVICE",
+   "clue": "Fear among doctors after AI found to abandon medical as patients push back",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
    "answer": "ABANDON",
    "clue": "Fear among doctors after AI found to medical advice as patients push back",
    "topic": "current_affairs",
@@ -28,86 +84,30 @@
    }
   },
   {
-   "id": "1D",
-   "direction": "down",
-   "row": 1,
-   "col": 1,
-   "answer": "AFRICA",
-   "clue": "South vs England cricket: Dale Steyn backs Proteas to win",
-   "topic": "sports",
-   "source": {
-    "title": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he praises Joe Root and Sonny Baker",
-    "url": "https://www.skysports.com/cricket/news/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 4,
-   "answer": "NVIDIA",
-   "clue": "Closing Loopholes: How the US Congress Is Expanding Chip Export",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls",
-    "url": "https://www.orfonline.org/research/closing-loopholes-how-the-us-congress-is-expanding-chip-export-controls",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 1,
-   "col": 9,
-   "answer": "NANDY",
-   "clue": "Unregulated gambling firms to be banned from sponsoring Premier League",
-   "topic": "sports",
-   "source": {
-    "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-    "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "4A",
+   "id": "5A",
    "direction": "across",
-   "row": 3,
-   "col": 4,
-   "answer": "INDIAN",
-   "clue": "Here are some of the memes, personalities and moments that defined the internet this year",
-   "topic": "sports",
-   "source": {
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
    "row": 5,
-   "col": 6,
-   "answer": "INDIA",
-   "clue": "2026: Protests, viral one-liners and cricket - what got talking this year",
-   "topic": "sports",
+   "col": 1,
+   "answer": "ANAND",
+   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie",
+   "topic": "entertainment",
    "source": {
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "6A",
    "direction": "across",
-   "row": 6,
+   "row": 7,
    "col": 3,
-   "answer": "EARNS",
-   "clue": "King box office collection Day 2: Shah Rukh Khan's film Rs 45 crore on Christmas, crosses Rs 188 cror",
-   "topic": "entertainment",
+   "answer": "DRIVE",
+   "clue": "Mexico's to build chip sector on back of AI boom",
+   "topic": "current_affairs",
    "source": {
-    "title": "King box office collection Day 2: Shah Rukh Khan's film earns Rs 45 crore on Christmas, crosses Rs 188 cror...",
-    "url": "https://www.firstpost.com/lifestyle/king-box-office-collection-day-2-shah-rukh-khans-film-earns-rs-45-crore-on-christmas-crosses-rs-188-crore-worldwide-14069174.html",
+    "title": "Mexico\u2019s drive to build a chip sector on back of AI boom",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs?oc=5",
     "published_date": "2026-12-26"
    }
   },
@@ -115,13 +115,13 @@
    "id": "7A",
    "direction": "across",
    "row": 9,
-   "col": 3,
-   "answer": "PUJA",
-   "clue": "According to sources, the original action sequence was set inside Durga pandal",
-   "topic": "entertainment",
+   "col": 2,
+   "answer": "ENGLISH",
+   "clue": "2026: Protests, viral one-liners and cricket - what got India",
+   "topic": "sports",
    "source": {
-    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
-    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
     "published_date": "2026-12-26"
    }
   }
@@ -131,39 +131,35 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "INDIA"
-    },
-    {
-     "word": "2D",
-     "guess": "CONTROLS"
+     "word": "1D",
+     "guess": "CHIP"
     },
     {
      "word": "4A",
-     "guess": "INDIAN"
+     "guess": "ADVICE"
     },
     {
-     "word": "6A",
-     "guess": "EARNS"
-    },
-    {
-     "word": "1A",
+     "word": "4D",
      "guess": "ABANDON"
     },
     {
-     "word": "1D",
-     "guess": "AFRICA"
-    },
-    {
      "word": "2D",
-     "guess": ""
+     "guess": "LEGAL"
     },
     {
-     "word": "3D",
+     "word": "6A",
+     "guess": "DRIVE"
+    },
+    {
+     "word": "5A",
      "guess": ""
     },
     {
      "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     }
    ],
@@ -174,86 +170,78 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "7A",
-     "guess": "PUJA"
-    },
-    {
-     "word": "5D",
-     "guess": "INDIA"
-    },
-    {
-     "word": "2D",
-     "guess": "CONTROLS"
-    },
-    {
-     "word": "6A",
-     "guess": "EARNS"
-    },
-    {
-     "word": "1A",
-     "guess": "ABANDON"
-    },
-    {
      "word": "1D",
-     "guess": "AFRICA"
-    },
-    {
-     "word": "3D",
-     "guess": "CLUBS"
+     "guess": "CHIP"
     },
     {
      "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
+     "guess": "LEGAL"
     },
     {
      "word": "4A",
+     "guess": "ADVICE"
+    },
+    {
+     "word": "4D",
+     "guess": "ABANDON"
+    },
+    {
+     "word": "6A",
+     "guess": "DRIVE"
+    },
+    {
+     "word": "3D",
+     "guess": "MEDIA"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "INDIA"
-    },
-    {
-     "word": "2D",
-     "guess": "CONTROLS"
-    },
-    {
-     "word": "1A",
-     "guess": "ABANDON"
-    },
-    {
      "word": "1D",
-     "guess": "AFRICA"
-    },
-    {
-     "word": "6A",
-     "guess": "EARNS"
-    },
-    {
-     "word": "3D",
-     "guess": "CLUBS"
-    },
-    {
-     "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
+     "guess": "CHIP"
     },
     {
      "word": "4A",
+     "guess": "ADVICE"
+    },
+    {
+     "word": "4D",
+     "guess": "ABANDON"
+    },
+    {
+     "word": "2D",
+     "guess": "LEGAL"
+    },
+    {
+     "word": "6A",
+     "guess": "DRIVE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
      "guess": ""
     },
     {
@@ -261,12 +249,20 @@
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 4
+   "words_solved": 5
   }
  ]
 }

@@ -2,28 +2,28 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-24",
  "grid": [
-  "####K##J#",
-  "A##KOSPI#",
-  "M#A#R##I#",
-  "ALLIES#V#",
-  "N#C#A##A#",
-  "D#H##L###",
-  "A#INDIA##",
-  "#####S###",
-  "#####T###"
+  "##ACTION#",
+  "A##O#####",
+  "B#ENERGY#",
+  "B##G#####",
+  "A##R###N#",
+  "SCREEN#E#",
+  "#H#S###G#",
+  "#I#SHADI#",
+  "#P#######"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
+   "id": "1A",
+   "direction": "across",
    "row": 1,
-   "col": 5,
-   "answer": "KOREA",
-   "clue": "From Kospi boom to K-pop AI: How the technology reshaped South in 2026",
-   "topic": "current_affairs",
+   "col": 3,
+   "answer": "ACTION",
+   "clue": "MIES (Switzerland) - The first Group Phase of the 11th Season in the Basketball Champions League",
+   "topic": "sports",
    "source": {
-    "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
+    "title": "Play-Ins pairings set in Season 11 of the Basketball Champions League",
+    "url": "https://www.championsleague.basketball/en/news/play-in-pairings-set-in-season-11-of-the-basketball-champions-league",
     "published_date": "2026-12-24"
    }
   },
@@ -31,65 +31,9 @@
    "id": "2D",
    "direction": "down",
    "row": 1,
-   "col": 8,
-   "answer": "JIIVA",
-   "clue": "Mookan ( ), standing nearby, immediately offers to help. \"Carrying your son is gift,\" he",
-   "topic": "entertainment",
-   "source": {
-    "title": "\u2018Thagappan\u2019 movie review: Jiiva takes the sentimental route in this old-school family drama",
-    "url": "https://www.thehindu.com/entertainment/movies/thagappan-tamil-movie-review-jiiva-jeeva-rajisha-vijayan-ra-venkat-marshall-robinson/article71852220.ece",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 2,
-   "col": 1,
-   "answer": "AMANDA",
-   "clue": "I had never heard of Nathan Fielder, but I knew Elizabeth Holmes' story and watched Seyfried",
-   "topic": "entertainment",
-   "source": {
-    "title": "\u2018I\u2019ve never simultaneously hated so many characters but enjoyed a movie so much\u2019: your best films of 2026",
-    "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
-   "row": 2,
    "col": 4,
-   "answer": "KOSPI",
-   "clue": "From boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "topic": "current_affairs",
-   "source": {
-    "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 3,
-   "col": 3,
-   "answer": "ALCHI",
-   "clue": "NHPC Donates Ice Hockey Equipment Sets to Drukling Tsokspa",
-   "topic": "sports",
-   "source": {
-    "title": "NHPC Donates Ice Hockey Equipment Sets to Drukling Tsokspa, Alchi.",
-    "url": "https://ladakh.gov.in/nhpc-donates-ice-hockey-equipment-sets-to-drukling-tsokspa-alchi/",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 4,
-   "col": 1,
-   "answer": "ALLIES",
-   "clue": "The ECMA has also been met with sharp criticism from U.S., in particular, the European",
+   "answer": "CONGRESS",
+   "clue": "The Export Controls Modernization Act Passes: Tighter AI Chip Controls, Chip Security Requirements and More",
    "topic": "current_affairs",
    "source": {
     "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
@@ -98,12 +42,40 @@
    }
   },
   {
-   "id": "7D",
+   "id": "3D",
    "direction": "down",
-   "row": 6,
-   "col": 6,
-   "answer": "LIST",
-   "clue": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners",
+   "row": 2,
+   "col": 1,
+   "answer": "ABBAS",
+   "clue": "The Spin | The men's Test cricket team of the year: from KL Rahul to Mohammad",
+   "topic": "sports",
+   "source": {
+    "title": "The Spin | The men\u2019s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+    "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "ENERGY",
+   "clue": "Commerce, consulting State, Defense, and, would be permitted to waive requirements that unduly burden U.S",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
+    "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "NEGI",
+   "clue": "National Badminton Championships 2026: Anmol Kharb, Dhruv crowned singles champions - winners list",
    "topic": "sports",
    "source": {
     "title": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners list",
@@ -112,16 +84,44 @@
    }
   },
   {
-   "id": "8A",
+   "id": "6A",
    "direction": "across",
-   "row": 7,
-   "col": 3,
-   "answer": "INDIA",
-   "clue": "Capability, Institutions, and Gendered AI Transitions in",
+   "row": 6,
+   "col": 1,
+   "answer": "SCREEN",
+   "clue": "Click here to follow Digital on YouTube and stay updated with the latest from the world",
+   "topic": "entertainment",
+   "source": {
+    "title": "King movie review: Shah Rukh Khan\u2019s film lets Suhana Khan get in its way",
+    "url": "https://indianexpress.com/article/entertainment/movie-review/king-movie-review-shah-rukh-khan-suhana-khan-gets-in-the-way-siddharth-anand-11019169/",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "CHIP",
+   "clue": "On- training and planning with cognitive maps on memristive",
    "topic": "current_affairs",
    "source": {
-    "title": "Capability, Institutions, and Gendered AI Transitions in India",
-    "url": "https://www.orfonline.org/research/capability-institutions-and-gendered-ai-transitions-in-india",
+    "title": "On-chip training and planning with cognitive maps on a memristive chip",
+    "url": "https://www.nature.com/articles/s41586-026-11456-w",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "answer": "SHADI",
+   "clue": "In an age of endless scrolling, Test cricket seems out of step with the times. But",
+   "topic": "sports",
+   "source": {
+    "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/24/in-an-age-of-endless-scrolling-test-cricket-seems-out-of-step-with-the-times-but-there-is-an-understated-beauty-in-its-languid-pace",
     "published_date": "2026-12-24"
    }
   }
@@ -132,34 +132,38 @@
    "attempts": [
     {
      "word": "5D",
-     "guess": "ALCHI"
+     "guess": "NEGI"
     },
     {
-     "word": "1D",
-     "guess": "KOREA"
+     "word": "2D",
+     "guess": "CONGRESS"
     },
     {
-     "word": "4A",
-     "guess": "KOSPI"
+     "word": "3D",
+     "guess": "ABBAS"
     },
     {
      "word": "8A",
-     "guess": "INDIA"
+     "guess": "SHADI"
     },
     {
      "word": "7D",
-     "guess": "LIST"
+     "guess": "ON-CHIP"
+    },
+    {
+     "word": "1A",
+     "guess": "ACTION"
+    },
+    {
+     "word": "4A",
+     "guess": ""
     },
     {
      "word": "6A",
      "guess": ""
     },
     {
-     "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
+     "word": "7D",
      "guess": ""
     }
    ],
@@ -171,42 +175,42 @@
    "attempts": [
     {
      "word": "5D",
-     "guess": "ALCHI"
-    },
-    {
-     "word": "1D",
-     "guess": "KOREA"
-    },
-    {
-     "word": "4A",
-     "guess": "KOSPI"
-    },
-    {
-     "word": "8A",
-     "guess": "INDIA"
+     "guess": "NEGI"
     },
     {
      "word": "2D",
-     "guess": "JIIVA"
-    },
-    {
-     "word": "7D",
-     "guess": "LIST"
+     "guess": "CONGRESS"
     },
     {
      "word": "3D",
-     "guess": "HOLMES"
-    },
-    {
-     "word": "3D",
-     "guess": ""
+     "guess": "ABBAS"
     },
     {
      "word": "6A",
+     "guess": "SCREEN"
+    },
+    {
+     "word": "7D",
+     "guess": "CHIP"
+    },
+    {
+     "word": "8A",
+     "guess": "SHADI"
+    },
+    {
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
      "guess": ""
     }
    ],
@@ -217,27 +221,31 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "KOREA"
-    },
-    {
-     "word": "4A",
-     "guess": "KOSPI"
-    },
-    {
      "word": "5D",
-     "guess": "ALCHI"
-    },
-    {
-     "word": "8A",
-     "guess": "INDIA"
-    },
-    {
-     "word": "7D",
-     "guess": "LIST"
+     "guess": "NEGI"
     },
     {
      "word": "2D",
+     "guess": "CONGRESS"
+    },
+    {
+     "word": "4A",
+     "guess": "ENERGY"
+    },
+    {
+     "word": "3D",
+     "guess": "ABBAS"
+    },
+    {
+     "word": "8A",
+     "guess": "SHADI"
+    },
+    {
+     "word": "7D",
+     "guess": "ON-CHIP"
+    },
+    {
+     "word": "1A",
      "guess": ""
     },
     {
@@ -245,19 +253,15 @@
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "7D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "2D",
+     "word": "1A",
      "guess": ""
     }
    ],

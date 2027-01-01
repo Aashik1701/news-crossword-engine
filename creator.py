@@ -21,7 +21,6 @@ import json
 import math
 import random
 import re
-import time
 
 import answers
 import clues
@@ -51,7 +50,7 @@ def policy_from_easiness(e: float) -> dict:
     e = max(0.0, min(0.8, e))
     style = "terse" if e < 0.34 else ("standard" if e < 0.67 else "generous")
     return {
-        "exclude_common": True,
+        "exclude_common": False,
         "easiness": round(e, 3),
         "answer_source": "mixed",
         "headline_bias": round(e, 3),
@@ -169,10 +168,7 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
         return None, f"only {len(cands)} candidate answers for {day['date']}"
 
     last_err = None
-    started = time.time()
     for _ in range(8):
-        if time.time() - started > 6:
-            return None, last_err or "build timed out"
         pool = answers.select_answers(cands, policy, rng, size=80)
         if len(pool) < 40 and policy.get("exclude_common", True):
             policy = dict(policy, exclude_common=False)   # too few names today; allow common nouns
@@ -304,10 +300,7 @@ def build_tuned(day: dict, model: "DifficultyModel", rng: random.Random, puzzle_
     e = 0.5
     best = None
     history: list[dict] = []
-    block_started = time.time()
     for attempt in range(1, max_attempts + 1):
-        if time.time() - block_started > 45:
-            break
         policy = policy_from_easiness(e)
         puzzle, meta = build_puzzle(day, dict(policy), random.Random(rng.random()), puzzle_id)
         if puzzle is None:

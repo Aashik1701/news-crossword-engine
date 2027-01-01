@@ -71,6 +71,18 @@ def run(train_days: list[str], final_days: list[str], seed: int, fetch: bool) ->
     os.makedirs(os.path.join(ROOT, "runs"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "puzzles"), exist_ok=True)
 
+    def _have(d: str) -> bool:
+        return os.path.exists(os.path.join(news.CACHE_DIR, f"{d}.json"))
+
+    missing = [d for d in train_days + final_days if not _have(d)]
+    if missing and not fetch:
+        print("no cached news for:", ", ".join(missing), "- skipping those days")
+        print("(run with --fetch to download them first)")
+    train_days = [d for d in train_days if _have(d)]
+    final_days = [d for d in final_days if _have(d)]
+    if not train_days:
+        raise SystemExit("no training days available; run python3 run.py --fetch")
+
     days = {}
     for d in train_days + final_days:
         days[d] = news.fetch_day(d, refresh=fetch) if fetch else news.load_day(d)
