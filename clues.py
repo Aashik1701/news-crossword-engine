@@ -82,6 +82,11 @@ def _informative(text: str, n: int) -> str:
     return " ".join(words[i] for i in sorted(keep))
 
 
+BAD_SOURCE = re.compile(
+    r"(press release|media advisory|subscribe|sign up|newsletter|cookie|advertisement|"
+    r"all rights reserved|read more|click here|follow us|\u00b7|\|)", re.I
+)
+
 ORPHAN_ARTICLE = re.compile(r"\b(?:a|an)\s+(?=[bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ])")
 DANGLING_END = re.compile(r"\b(?:a|an|the|of|for|to|in|on|at|by|with|from|and|or|as|is|was|are|were)\s*$", re.I)
 
@@ -120,6 +125,12 @@ def clue_quality(clue: str) -> float:
         score -= 0.5
     if re.search(r"\b(?:unable to|about to|going to)\s", clue, re.I):
         score -= 0.4
+    if clue.count('"') + clue.count("'") > 2:
+        score -= 0.5
+    if re.match(r"^(?:we|our|you|your|it)\b", clue, re.I):
+        score -= 0.3
+    if re.search(r"\d{4}|\d+\s*(?:am|pm|ist)", clue, re.I):
+        score -= 0.2
     return score
 
 

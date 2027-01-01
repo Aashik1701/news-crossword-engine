@@ -13,6 +13,7 @@ noun only survives if it made a headline.
 from __future__ import annotations
 
 import math
+import os
 import re
 
 STOPWORDS = set(
@@ -76,6 +77,22 @@ TITLE_STOP = set(
     """a an the of in on at to for from with by and or but as is are was were be
     after before over under into out up down how why what when who""".split()
 )
+
+
+def _load_common() -> set[str]:
+    """The 10k most common English words, used only to demote dull answers.
+
+    A news crossword wants names and distinctive nouns, not "KNOW" or "ACROSS".
+    """
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "common_words.txt")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return {w.strip().upper() for w in f if len(w.strip()) > 2}
+    except OSError:
+        return set()
+
+
+COMMON_WORDS = _load_common()
 
 
 def _sentences(text: str) -> list[str]:
@@ -186,6 +203,7 @@ def build_candidates(items: list[dict]) -> list[dict]:
                 "in_title": in_title,
                 "in_body": in_body,
                 "proper": proper,
+                "common": (not proper) and word in COMMON_WORDS,
                 "familiarity": fam,
                 "sentence": sentence,
                 "body_sentences": doc["body_sentences"][:25],

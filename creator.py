@@ -21,6 +21,7 @@ import json
 import math
 import random
 import re
+import time
 
 import answers
 import clues
@@ -167,7 +168,10 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
         return None, f"only {len(cands)} candidate answers for {day['date']}"
 
     last_err = None
+    started = time.time()
     for _ in range(8):
+        if time.time() - started > 20:
+            return None, last_err or "build timed out"
         pool = answers.select_answers(cands, policy, rng, size=80)
         if len(pool) < 40:
             policy = _relax(policy)
