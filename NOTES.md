@@ -79,3 +79,29 @@ Next work, no push until the 3 Jan final run:
    Rukh". Rewrite around the gap.
 3. Junk answers still possible (PLEASE, AVERAGE, REGION/REGIONS).
 4. On 3 Jan: python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02, then push.
+
+## 10:43 update: improved and pushed
+
+Pushed commit 6b65d22 on top of the earlier ones. Same token procedure (one repo,
+Contents read/write), token revoked after the push, lease released.
+
+What changed since the first push:
+- The player no longer treats stopwords as candidates (it was guessing "THE", "NEW"),
+  and it passes on the clue it understands least instead of an arbitrary one.
+- Answer filters: name fragments ("RUKH" out of "Shah Rukh Khan"), more generic words.
+- Clues: curly quotes normalised, orphan articles cleaned, topic prefixes dropped,
+  best-reading candidate chosen by a quality score.
+- headline_bias replaced the answer_source ladder (title-only starved the answer pool
+  and made some days unbuildable); _relax now moves toward the middle.
+
+Latest five rounds + two finals: 5/5/5, 5/5/4, 4/5/4, 5/5/5, 5/5/5, then 6/6/6 and 6/4/4.
+Rounds 2-3 still sit at 4 for one persona; the search hits its attempt cap.
+
+## 3 Jan production run (the one that ships)
+
+    python3 news.py 2027-01-02
+    python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02
+    python3 check_puzzle.py puzzles/final-*.json
+    git commit -am "Final run"; push with a one-repo token; revoke the token.
+
+Deadline 3 Jan 23:59 IST. The email to supan@godubdub.com is main's call; I do not send it.
