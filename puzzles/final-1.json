@@ -1,0 +1,288 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-29",
+ "grid": [
+  "#S#S###H#",
+  "#H#H###O#",
+  "#I#AMINUL",
+  "#F#H#R#S#",
+  "#F###ALEX",
+  "BROKEN###",
+  "#I###D###",
+  "#N##RULE#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "SHIFFRIN",
+   "clue": "Mikaela wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
+   "topic": "sports",
+   "source": {
+    "title": "Mikaela Shiffrin wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
+    "url": "https://www.olympics.com/en/news/mikaela-shiffrin-wins-gosau-world-cup-slalom-results",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "SHAH",
+   "clue": "‘King' trailer removed from Rukh Khan's social media and Red Chillies' YouTube",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+    "url": "https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "HOUSE",
+   "clue": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+   "topic": "entertainment",
+   "source": {
+    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "url": "https://www.bbc.com/news/articles/cqvggpd4z5dvo",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "AMINUL",
+   "clue": "Bangladesh's sports minister backs India's visit for U19 Women's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Bangladesh's sports minister backs India’s visit for U19 Women’s World Cup",
+    "url": "https://www.cricbuzz.com/cricket-news/141463/bangladeshs-sports-minister-backs-indias-visit-for-u19-womens-world-cup-cricbuzzcom",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "IRANDU",
+   "clue": "Vaanam Box Office Collection Day 4",
+   "topic": "entertainment",
+   "source": {
+    "title": "Irandu Vaanam Box Office Collection Day 4",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS1kyOV9xeWxvalgxMTVKUFFKTlAxM3BhUGFZWTJZX2N4RjBNc21CUzdHaWdGdlJkNjNYVll4ZHAyVG4wYlVUZW93bzluSjJrQjlaRnhDakRZb0syUjRDWFllaGxTbXFKdDlwWFo4NFZlb1U0Z3FpcU5OMmowMEhacHZUZm53eGc?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "answer": "ALEX",
+   "clue": "Badminton world champion Lanier embraces target on his back after historic 2026: \"It's a challenge",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton world champion Alex Lanier embraces target on his back after historic 2026: “It’s a challenge”",
+    "url": "https://www.olympics.com/en/la28/news/badminton-world-champion-alex-lanier-reflects-2026-season-happy-progress",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "BROKEN",
+   "clue": "Irandu Vaanam Box Office Records: Every Record It Has",
+   "topic": "entertainment",
+   "source": {
+    "title": "Irandu Vaanam Box Office Records: Every Record It Has Broken",
+    "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_Box_Office_Records",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "answer": "RULE",
+   "clue": "The Misguided Government Creating AI Blind Spots",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Misguided Government Rule Creating AI Blind Spots",
+    "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ALEX"
+    },
+    {
+     "word": "1D",
+     "guess": "SHIFFRIN"
+    },
+    {
+     "word": "7A",
+     "guess": "BROKEN"
+    },
+    {
+     "word": "8A",
+     "guess": "RULE"
+    },
+    {
+     "word": "3D",
+     "guess": "SAYS"
+    },
+    {
+     "word": "5D",
+     "guess": "IRANDU"
+    },
+    {
+     "word": "2D",
+     "guess": "SHAH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RULE"
+    },
+    {
+     "word": "3D",
+     "guess": "SAYS"
+    },
+    {
+     "word": "1D",
+     "guess": "SHIFFRIN"
+    },
+    {
+     "word": "7A",
+     "guess": "BROKEN"
+    },
+    {
+     "word": "6A",
+     "guess": "ALEX"
+    },
+    {
+     "word": "5D",
+     "guess": "IRANDU"
+    },
+    {
+     "word": "2D",
+     "guess": "SHAH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RULE"
+    },
+    {
+     "word": "1D",
+     "guess": "SHIFFRIN"
+    },
+    {
+     "word": "7A",
+     "guess": "BROKEN"
+    },
+    {
+     "word": "6A",
+     "guess": "ALEX"
+    },
+    {
+     "word": "3D",
+     "guess": "SAYS"
+    },
+    {
+     "word": "5D",
+     "guess": "IRANDU"
+    },
+    {
+     "word": "2D",
+     "guess": "SHAH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "puzzle_id": "round-4",
+ "news_date": "2026-12-26",
+ "grid": [
+  "DEEPIKA##",
+  "###A##N##",
+  "###D##A##",
+  "S#SUHANA#",
+  "C##K##D#S",
+  "EXPORT##T",
+  "N##N####E",
+  "E##ENERGY",
+  "########N"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "DEEPIKA",
+   "clue": "King' box office collection day 2: Shah Rukh Khan, Padukone, Abhishek Bachchan misses Rs 100 cro",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan misses Rs 100 cro",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-2-live-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-expected-to-see-growth-on-christmas-after-rs-99-crore-opening-day/articleshow/137036036.cms",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "PADUKONE",
+   "clue": "King' box office collection day 2: Shah Rukh Khan, Deepika, Abhishek Bachchan misses Rs 100",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan misses Rs 100 cro",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-2-live-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-expected-to-see-growth-on-christmas-after-rs-99-crore-opening-day/articleshow/137036036.cms",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "ANAND",
+   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "SCENE",
+   "clue": "Legal Notice Over King Movie Fight Depicting Women as Maa Durga",
+   "topic": "entertainment",
+   "source": {
+    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "SUHANA",
+   "clue": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+   "topic": "entertainment",
+   "source": {
+    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "STEYN",
+   "clue": "South Africa vs England cricket: Dale backs Proteas to win Test series 2-1 as he praises",
+   "topic": "sports",
+   "source": {
+    "title": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he praises Joe Root and Sonny Baker",
+    "url": "https://www.skysports.com/cricket/news/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "EXPORT",
+   "clue": "Closing Loopholes: How the US Congress Is Expanding Chip Controls",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls",
+    "url": "https://www.orfonline.org/research/closing-loopholes-how-the-us-congress-is-expanding-chip-export-controls",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "answer": "ENERGY",
+   "clue": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "OVER"
+    },
+    {
+     "word": "1A",
+     "guess": "DEEPIKA"
+    },
+    {
+     "word": "2D",
+     "guess": "PADUKONE"
+    },
+    {
+     "word": "7A",
+     "guess": "EXPORT"
+    },
+    {
+     "word": "3D",
+     "guess": "AFTER"
+    },
+    {
+     "word": "4D",
+     "guess": "OVER"
+    },
+    {
+     "word": "6D",
+     "guess": "STEYN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "OVER"
+    },
+    {
+     "word": "1A",
+     "guess": "DEEPIKA"
+    },
+    {
+     "word": "2D",
+     "guess": "PADUKONE"
+    },
+    {
+     "word": "3D",
+     "guess": "AFTER"
+    },
+    {
+     "word": "7A",
+     "guess": "EXPORT"
+    },
+    {
+     "word": "4D",
+     "guess": "OVER"
+    },
+    {
+     "word": "6D",
+     "guess": "STEYN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "OVER"
+    },
+    {
+     "word": "1A",
+     "guess": "DEEPIKA"
+    },
+    {
+     "word": "2D",
+     "guess": "PADUKONE"
+    },
+    {
+     "word": "7A",
+     "guess": "EXPORT"
+    },
+    {
+     "word": "3D",
+     "guess": "AFTER"
+    },
+    {
+     "word": "4D",
+     "guess": "OVER"
+    },
+    {
+     "word": "6D",
+     "guess": "STEYN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  }
+ ]
+}

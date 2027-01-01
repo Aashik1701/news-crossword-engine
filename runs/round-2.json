@@ -1,0 +1,288 @@
+{
+ "puzzle_id": "round-2",
+ "news_date": "2026-12-22",
+ "grid": [
+  "S#JAMES#S",
+  "I##V####E",
+  "N##E#L##R",
+  "COUNCIL#I",
+  "E##G#N##E",
+  "##RESULTS",
+  "###R#X###",
+  "RUSSO####",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "SINCE",
+   "clue": "It's four years a winter World Cup in Qatar - what will Saudi Arabia be like?",
+   "topic": "sports",
+   "source": {
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "JAMES",
+   "clue": "All-round Melie Kerr helps New Zealand complete ODI series whitewash",
+   "topic": "entertainment",
+   "source": {
+    "title": "All-round Melie Kerr helps New Zealand complete ODI series whitewash",
+    "url": "https://www.cricbuzz.com/cricket-news/141412/all-round-melie-kerr-helps-new-zealand-complete-odi-series-whitewash-cricbuzzcom",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "AVENGERS",
+   "clue": "\u2018: Doomsday' Surpasses $1 Billion at the Global Box Office in Just Six Days",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
+    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "SERIES",
+   "clue": "Fans weigh new Harry Potter against JK Rowling's politics: \u2018I don't feel guilty",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
+    "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "LINUX",
+   "clue": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
+    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "COUNCIL",
+   "clue": "FIFA confirms important updates on competitions and football development investment",
+   "topic": "sports",
+   "source": {
+    "title": "FIFA Council confirms important updates on competitions and football development investment",
+    "url": "https://www.oceaniafootball.com/fifa-council-confirms-important-updates-on-competitions-and-football-development-investment/",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "RESULTS",
+   "clue": "Day 7: 16th Hockey India Senior Women National Championship 2026",
+   "topic": "sports",
+   "source": {
+    "title": "Day 7 Results: 16th Hockey India Senior Women National Championship 2026",
+    "url": "https://www.hockeyindia.org/news/day-7-results-16th-hockey-india-senior-women-national-championship-2026",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "RUSSO",
+   "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office in Just Six Days",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
+    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "published_date": "2026-12-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "NEW"
+    },
+    {
+     "word": "7A",
+     "guess": "RESULTS"
+    },
+    {
+     "word": "6A",
+     "guess": "COUNCIL"
+    },
+    {
+     "word": "8A",
+     "guess": "DOOMSDAY"
+    },
+    {
+     "word": "1D",
+     "guess": "SINCE"
+    },
+    {
+     "word": "3D",
+     "guess": "AVENGERS"
+    },
+    {
+     "word": "4D",
+     "guess": "SERIES"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "NEW"
+    },
+    {
+     "word": "7A",
+     "guess": "RESULTS"
+    },
+    {
+     "word": "6A",
+     "guess": "COUNCIL"
+    },
+    {
+     "word": "8A",
+     "guess": "DOOMSDAY"
+    },
+    {
+     "word": "3D",
+     "guess": "AVENGERS"
+    },
+    {
+     "word": "1D",
+     "guess": "SINCE"
+    },
+    {
+     "word": "4D",
+     "guess": "SERIES"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "NEW"
+    },
+    {
+     "word": "7A",
+     "guess": "RESULTS"
+    },
+    {
+     "word": "6A",
+     "guess": "COUNCIL"
+    },
+    {
+     "word": "8A",
+     "guess": "DOOMSDAY"
+    },
+    {
+     "word": "3D",
+     "guess": "AVENGERS"
+    },
+    {
+     "word": "1D",
+     "guess": "SINCE"
+    },
+    {
+     "word": "4D",
+     "guess": "SERIES"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+# Build state (internal notes, 1 Jan 2027, 09:45 IST)
+
+## What works
+
+- `news.py`: Google News RSS per beat, explicit India-day window, Google link decoded
+  to the publisher article, article text fetched. Cached days: 2026-12-20, -22, -24,
+  -26, -28. Still to fetch: 2026-12-29, 2026-12-31, 2027-01-02 (final run days).
+- `answers.py`: candidate answers + evidence sentence + policy filters + salience.
+- `grid.py`: pattern generation then word fill; all output passes `check_puzzle.py`.
+- `clues.py`: terse / standard / generous clue styles, answer masked out.
+- `player.py`: three personas, brief's miss limits, reads headlines everywhere and full
+  articles only in its beat, finds the story behind a clue and names the word the clue
+  leaves out. Refuses when no story matches or two candidates tie.
+- `creator.py` + `run.py`: five rounds, policy update from play records only,
+  code-generated log, final run, one command. `python run.py` works end to end.
+
+## Test trajectory (train days 20/22/24/26/28, final temporarily 28)
+
+    round 1  0/0/0    round 2  0/0/0    round 3  5/8/8
+    round 4  8/8/8    round 5  7/4/4
+
+The loop learns, but the ladder is too coarse: it jumps from "nobody can solve it" to
+"everybody solves it". Target band is 5-6 per persona.
+
+## Next, in order
+
+1. Calibrate the ladder: one notch per round, finer steps (clue length budget, answer
+   familiarity, share of body-sourced answers), and harden when max > 6. Goal:
+   roughly 1-2, 2-3, 4, 5-6, 5-6 across the five rounds, then 5-6 on the final three.
+2. Clue grammar: masking still leaves broken phrases ("That would be an result for a
+   Shah Rukh"). Rewrite the sentence around the gap, drop orphaned articles.
+3. Answer junk: PLEASE, AVERAGE, SPORT/SPORTS duplicates; wrong-beat filing (sports
+   story under entertainment). Reassign topic by scoring both beats' keywords.
+4. Fetch 2026-12-29, 2026-12-31, 2027-01-02.
+5. Full run: 5 training rounds + final 3, `check_puzzle.py` on all files.
+6. README.md (how to run), WRITEUP.md (one page), commit cache so the run is
+   reproducible offline.
+7. Push to github.com/Aashik1701 as Aashik1701, no co-author tags.
+8. Screenshot of the run for the report.
+
+## Timing
+
+The final run must include 2 Jan 2027 news (the day before the 3 Jan deadline), so the
+production final run happens on 3 Jan (or late on 2 Jan), then the repo is updated.
+
+## 09:50 update: calibration findings
+
+Policy is now one number (`easiness` in [0, 0.8]) mapped to the five knobs by
+`creator.policy_from_easiness`, with a proportional controller on the average solved
+count. Measured on 28 Dec: e=0.0 -> 0/0/0, e=0.5 -> 4/4/4, e=0.8 -> 8/8/8.
+
+Running the five rounds with that controller gives 0,0,4,1,0 then final 8: the
+trajectory is dominated by how hard *that day's news* happens to be, not by the knob.
+Fix for next run: estimate a puzzle's difficulty before playing it (share of answers
+whose evidence is in a headline, answer familiarity, clue overlap with the headline),
+and target the band per day rather than assuming one knob value behaves the same
+across days. A per-day calibration step (try two candidate settings on the day, keep
+the closer one) would be honest and still "the creator improving itself".
+
+Also still open: clue grammar after masking, junk answers (PLEASE, AVERAGE,
+SPORT/SPORTS), beat mis-filing, and `_relax` can now push min_familiarity the wrong
+way - check the direction before relying on it.
