@@ -266,7 +266,7 @@ def build_best(day: dict, model: "DifficultyModel", rng: random.Random, puzzle_i
 
 
 def build_tuned(day: dict, model: "DifficultyModel", rng: random.Random, puzzle_id: str,
-                max_attempts: int = 7):
+                max_attempts: int = 9):
     """Build, play, and if the personas miss the 5-6 band, adjust and rebuild.
 
     Each attempt is a real play of a real puzzle, so every attempt is evidence the
