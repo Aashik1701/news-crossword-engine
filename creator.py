@@ -170,7 +170,7 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
     last_err = None
     started = time.time()
     for _ in range(8):
-        if time.time() - started > 20:
+        if time.time() - started > 6:
             return None, last_err or "build timed out"
         pool = answers.select_answers(cands, policy, rng, size=80)
         if len(pool) < 40:
@@ -189,12 +189,21 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
 
         # hand the grid the answers in preference order, so the eight it keeps are
         # the ones the policy actually wants (headline-visible first when it is
-        # trying to be easy, article-only first when it is being hard)
+        # trying to be easy, article-only first when it is being hard), interleaved
+        # by beat so one beat cannot crowd out the others
         bias = policy.get("headline_bias", 0.5)
-        ordered = sorted(
+        ranked = sorted(
             by_answer.values(),
             key=lambda pair: -(answers.salience(pair[0]) + (2 * bias - 1) * (2.0 if pair[0]["in_title"] else 0.0)),
         )
+        buckets: dict[str, list] = {}
+        for c, clue in ranked:
+            buckets.setdefault(c["topic"], []).append((c, clue))
+        ordered = []
+        while any(buckets.values()):
+            for topic in list(buckets):
+                if buckets[topic]:
+                    ordered.append(buckets[topic].pop(0))
         g, _ = gridmod.build([c["answer"] for c, _ in ordered], rng)
         if g is None:
             last_err = "could not fit eight of these words into a 9x9 layout"
@@ -227,8 +236,11 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
                 "sentence": c["sentence"],
             }
         word_records.sort(key=lambda w: (int(w["id"][:-1]), w["id"][-1]))
-        if len({w["topic"] for w in word_records}) < 3:
-            last_err = "layout used only one or two beats"
+        counts: dict[str, int] = {}
+        for w in word_records:
+            counts[w["topic"]] = counts.get(w["topic"], 0) + 1
+        if len(counts) < 3:
+            last_err = f"layout beat mix too thin: {counts}"
             continue
 
         puzzle = {
@@ -288,7 +300,10 @@ def build_tuned(day: dict, model: "DifficultyModel", rng: random.Random, puzzle_
     e = 0.5
     best = None
     history: list[dict] = []
+    block_started = time.time()
     for attempt in range(1, max_attempts + 1):
+        if time.time() - block_started > 45:
+            break
         policy = policy_from_easiness(e)
         puzzle, meta = build_puzzle(day, dict(policy), random.Random(rng.random()), puzzle_id)
         if puzzle is None:

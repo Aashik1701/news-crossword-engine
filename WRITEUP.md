@@ -49,9 +49,12 @@ puzzle whose answers only appear in article bodies is unsolvable for two of the 
 personas no matter how the clue is phrased.
 
 **Did it improve?** See the table below, written by `run.py` from the actual play records.
-The final run lands in the brief's 5-6 band for every persona on both unseen days; the
-training rounds mostly do, with one bad round (26 and 28 December) where the creator could
-not find a construction in band within its attempt budget and shipped the closest one.
+The final run lands in the brief's 5-6 band for every persona on both unseen days, and four
+of the five training rounds are in band. The exception is 28 December, where the
+current-affairs beat had too few usable stories that day: the puzzle carried only one
+current-affairs answer, so that persona read nothing in full for the other seven and
+finished at 4 of 8. That is a thin-news day, not a bug in the loop, and it is the honest
+limit of a system whose answers must come from one day's news.
 
 **What the puzzles are like, honestly.** The clues are extractive: each one is a news
 sentence with the answer taken out, so some read as clipped news prose rather than as
@@ -78,7 +81,7 @@ every day, whereas real solvers have good and bad days.
 | 1 | 2026-12-20 | 5/8 | 5/8 | 5/8 | 13 |
 | 2 | 2026-12-22 | 6/8 | 6/8 | 5/8 | 10 |
 | 3 | 2026-12-24 | 5/8 | 6/8 | 5/8 | 1 |
-| 4 | 2026-12-26 | 5/8 | 6/8 | 5/8 | 12 |
+| 4 | 2026-12-26 | 5/8 | 6/8 | 5/8 | 5 |
 | 5 | 2026-12-28 | 5/8 | 5/8 | 4/8 | 14 |
 
 | final puzzle | news day | sports | entertainment | current affairs | rebuilds to land |

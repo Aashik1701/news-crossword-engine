@@ -2,22 +2,50 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-26",
  "grid": [
-  "#####C###",
-  "L####H#M#",
-  "E#ADVICE#",
-  "G#B##P#D#",
-  "ANAND##I#",
-  "L#N####A#",
-  "##DRIVE##",
-  "##O######",
-  "#ENGLISH#"
+  "###PUBLIC",
+  "###R####H",
+  "A##O##S#I",
+  "BRITISH#P",
+  "A##E##A##",
+  "N##SPORT#",
+  "D##T##J##",
+  "O##SUHANA",
+  "N#####H##"
  ],
  "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "PUBLIC",
+   "clue": "Western opinion towards AI defined by distrust, survey finds",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Western public opinion towards AI defined by distrust, survey finds",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5",
+    "published_date": "2026-12-26"
+   }
+  },
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 6,
+   "col": 4,
+   "answer": "PROTESTS",
+   "clue": "2026:, viral one-liners and cricket - what got India talking this year",
+   "topic": "sports",
+   "source": {
+    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
    "answer": "CHIP",
    "clue": "Closing Loopholes: How the US Congress Is Expanding Export Controls",
    "topic": "current_affairs",
@@ -28,40 +56,12 @@
    }
   },
   {
-   "id": "2D",
-   "direction": "down",
-   "row": 2,
-   "col": 1,
-   "answer": "LEGAL",
-   "clue": "Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
-   "topic": "entertainment",
-   "source": {
-    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
-    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
    "id": "3D",
    "direction": "down",
-   "row": 2,
-   "col": 8,
-   "answer": "MEDIA",
-   "clue": "With decade of experience across digital and print, she covers Bollywood, Hollywood and web shows",
-   "topic": "entertainment",
-   "source": {
-    "title": "King box office collection day 3: Shah Rukh Khan film suffers sharp dip at the box office on 1st Saturday, barely crosses \u20b9130 crore | Bollywood",
-    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-3-shah-rukh-khan-suhana-khan-film-crosses-100-crore-siddharth-anand-abhishek-bachchan-101798282158376.html",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
    "row": 3,
-   "col": 3,
-   "answer": "ADVICE",
-   "clue": "Fear among doctors after AI found to abandon medical as patients push back",
+   "col": 1,
+   "answer": "ABANDON",
+   "clue": "Fear among doctors after AI found to medical advice as patients push back",
    "topic": "current_affairs",
    "source": {
     "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
@@ -73,55 +73,55 @@
    "id": "4D",
    "direction": "down",
    "row": 3,
-   "col": 3,
-   "answer": "ABANDON",
-   "clue": "Fear among doctors after AI found to medical advice as patients push back",
-   "topic": "current_affairs",
+   "col": 7,
+   "answer": "SHARJAH",
+   "clue": "18th Match (D/N), Afghanistan Premier League at, Jan 18 2027",
+   "topic": "sports",
    "source": {
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+    "title": "18th Match (D/N), Afghanistan Premier League at Sharjah, Jan 18 2027",
+    "url": "https://www.espn.com/cricket/series/18936/statistics/1565868/kabul-apl-vs-nangarhar-18th-match-afghanistan-premier-league-2026-27",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "5A",
    "direction": "across",
-   "row": 5,
+   "row": 4,
    "col": 1,
-   "answer": "ANAND",
-   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie",
-   "topic": "entertainment",
+   "answer": "BRITISH",
+   "clue": "This is about fairness, making sure everyone plays by the rules so that consumers come first",
+   "topic": "sports",
    "source": {
-    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
-    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+    "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "6A",
    "direction": "across",
-   "row": 7,
-   "col": 3,
-   "answer": "DRIVE",
-   "clue": "Mexico's to build chip sector on back of AI boom",
-   "topic": "current_affairs",
+   "row": 6,
+   "col": 4,
+   "answer": "SPORT",
+   "clue": "2026: Protests, viral one-liners and cricket - what got India",
+   "topic": "sports",
    "source": {
-    "title": "Mexico\u2019s drive to build a chip sector on back of AI boom",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs?oc=5",
+    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
     "published_date": "2026-12-26"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 9,
-   "col": 2,
-   "answer": "ENGLISH",
-   "clue": "2026: Protests, viral one-liners and cricket - what got India",
-   "topic": "sports",
+   "row": 8,
+   "col": 4,
+   "answer": "SUHANA",
+   "clue": "The film, directed by Siddharth Anand and starring Shah Rukh Khan and Khan, was released in",
+   "topic": "entertainment",
    "source": {
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
     "published_date": "2026-12-26"
    }
   }
@@ -131,27 +131,27 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "CHIP"
-    },
-    {
-     "word": "4A",
-     "guess": "ADVICE"
-    },
-    {
      "word": "4D",
-     "guess": "ABANDON"
+     "guess": "SHARJAH"
     },
     {
      "word": "2D",
-     "guess": "LEGAL"
+     "guess": "CHIP"
+    },
+    {
+     "word": "1D",
+     "guess": "PROTESTS"
+    },
+    {
+     "word": "3D",
+     "guess": "ABANDON"
+    },
+    {
+     "word": "1A",
+     "guess": "PUBLIC"
     },
     {
      "word": "6A",
-     "guess": "DRIVE"
-    },
-    {
-     "word": "5A",
      "guess": ""
     },
     {
@@ -159,7 +159,7 @@
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "5A",
      "guess": ""
     }
    ],
@@ -170,35 +170,31 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "1D",
+     "word": "2D",
      "guess": "CHIP"
     },
     {
-     "word": "2D",
-     "guess": "LEGAL"
-    },
-    {
-     "word": "4A",
-     "guess": "ADVICE"
-    },
-    {
      "word": "4D",
+     "guess": "SHARJAH"
+    },
+    {
+     "word": "1D",
+     "guess": "PROTESTS"
+    },
+    {
+     "word": "7A",
+     "guess": "SUHANA"
+    },
+    {
+     "word": "1A",
+     "guess": "PUBLIC"
+    },
+    {
+     "word": "3D",
      "guess": "ABANDON"
     },
     {
      "word": "6A",
-     "guess": "DRIVE"
-    },
-    {
-     "word": "3D",
-     "guess": "MEDIA"
-    },
-    {
-     "word": "5A",
-     "guess": ""
-    },
-    {
-     "word": "7A",
      "guess": ""
     },
     {
@@ -206,7 +202,11 @@
      "guess": ""
     },
     {
-     "word": "5A",
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
      "guess": ""
     }
    ],
@@ -217,31 +217,31 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
+     "word": "2D",
      "guess": "CHIP"
     },
     {
-     "word": "4A",
-     "guess": "ADVICE"
-    },
-    {
      "word": "4D",
-     "guess": "ABANDON"
+     "guess": "SHARJAH"
     },
     {
-     "word": "2D",
-     "guess": "LEGAL"
+     "word": "1D",
+     "guess": "PROTESTS"
     },
     {
-     "word": "6A",
-     "guess": "DRIVE"
+     "word": "1A",
+     "guess": "PUBLIC"
     },
     {
      "word": "3D",
-     "guess": ""
+     "guess": "ABANDON"
     },
     {
      "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
      "guess": ""
     },
     {
@@ -249,15 +249,15 @@
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "5A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "5A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "5A",
      "guess": ""
     }
    ],

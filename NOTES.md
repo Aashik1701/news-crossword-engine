@@ -131,3 +131,25 @@ rewrite of the sentence around the gap, not a source filter.
 
 Open: answer quality (RAM, KNOW, ACROSS), clue readability, and round 5 on 28 Dec still
 needs 14 attempts.
+
+## 11:29 - block 4
+
+Pushed 2f4cad0 (no new token; the kept token did the push).
+
+- Answers now get a bonus when their own sentence can mask them cleanly (answer near
+  the start or end), and clue sentences are chosen the same way. Clues read better than
+  they did but are still extractive.
+- Rehearsal on today's news (1 Jan 2027) passed: round 5/5/5, final 6/6/5, all files valid.
+- Token kept: vault entry "GitHub token (news-crossword-engine push)" plus a working copy
+  at /workspace/.credentials/github-crossword-token (outside the repo). Revoke and delete
+  that file right after Sunday's final push.
+
+Still open: round 5 (28 Dec) leaves current_affairs at 4; rebuild counts are high on
+2-3 of the five days; answers like KNOW/ACROSS still slip through.
+
+## Sunday, in order
+
+    python3 news.py 2027-01-02
+    python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02
+    python3 check_puzzle.py puzzles/final-*.json
+    git commit -am "Final run"; push with the kept token; then revoke + delete the file.
