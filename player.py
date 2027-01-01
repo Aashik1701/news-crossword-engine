@@ -86,7 +86,7 @@ def _candidate_score(word: str, doc: dict, freq: dict, crossing: str) -> float:
     fam = min(1.0, math.log1p(freq.get(word, 1)) / 2.2)
     length = 1.0 if 4 <= len(word) <= 7 else 0.45
     in_beat = 1.0 if doc["in_beat"] else 0.0
-    return 0.85 * proper + 0.55 * in_title + 0.35 * fam + 0.20 * length + 0.10 * in_beat
+    return 0.85 * proper + 0.55 * in_title + 0.30 * fam + 0.20 * length + 0.10 * in_beat
 
 
 def _fits(word: str, crossing: dict[int, str]) -> bool:
@@ -115,6 +115,7 @@ def play(puzzle: dict, items: list[dict], persona_name: str) -> dict:
     board: dict[tuple[int, int], str] = {}
     solved: set[str] = set()
     missed: set[str] = set()      # clues it already got wrong once
+    passed: set[str] = set()      # clues it has already given up on
     wrong_guesses: set[tuple[str, str]] = set()
     attempts: list[dict] = []
     streak = 0
@@ -179,8 +180,11 @@ def play(puzzle: dict, items: list[dict], persona_name: str) -> dict:
             unsolved = [wid for wid in words if wid not in solved]
             if not unsolved:
                 break
-            # give up on the clue it can make least sense of, not an arbitrary one
-            wid = min(unsolved, key=lambda w: confidences.get(w, 0.0))
+            # give up on the clue it can make least sense of, and move on to the
+            # next one rather than passing on the same clue again
+            fresh = [w for w in unsolved if w not in passed] or unsolved
+            wid = min(fresh, key=lambda w: confidences.get(w, 0.0))
+            passed.add(wid)
             attempts.append({"word": wid, "guess": ""})
             streak += 1
             if streak >= persona["miss_limit"]:

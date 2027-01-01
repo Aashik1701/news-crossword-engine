@@ -188,7 +188,7 @@ def build_candidates(items: list[dict]) -> list[dict]:
                 "proper": proper,
                 "familiarity": fam,
                 "sentence": sentence,
-                "body_sentences": doc["body_sentences"][:6],
+                "body_sentences": doc["body_sentences"][:25],
             }
             if word.endswith("S") and word[:-1] in {w for w in by_answer}:
                 continue

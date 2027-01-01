@@ -131,27 +131,35 @@ def _valid(clue: str, answer: str) -> bool:
 
 
 def make_clue(c: dict, policy: dict) -> str:
+    """A clue built only from a sentence that actually contains the answer."""
     answer = c["answer"]
     style = policy["clue_style"]
     outlet = c.get("outlet", "")
-    body_sents = [s for s in c.get("body_sentences", []) if answer.lower() in s.lower()][:3]
     title = c["title"]
+    title_has = answer.lower() in title.lower()
+    body_sents = [s for s in c.get("body_sentences", []) if answer.lower() in s.lower()][:3]
 
     tries: list[str] = []
     if style == "terse":
         # hardest: a short fragment of the article, not the headline
         if body_sents:
             tries.append(_trim_words(_mask(_window(body_sents[0], answer, 11), answer), 11))
-        tries.append(_trim_words(_mask(_window(title, answer, 8), answer), 8))
+        if title_has:
+            tries.append(_trim_words(_mask(_window(title, answer, 8), answer), 8))
     elif style == "generous":
         # keep the whole headline so the story is easy to place
-        tries.append(_mask(title, answer))
+        if title_has:
+            tries.append(_mask(title, answer))
         if body_sents:
             tries.append(_trim_words(_mask(body_sents[0], answer), 22))
-    else:  # standard: the headline, answer removed
-        tries.append(_trim_words(_mask(title, answer), 16))
+    else:  # standard
+        if title_has:
+            tries.append(_trim_words(_mask(title, answer), 16))
         if body_sents:
             tries.append(_trim_words(_mask(body_sents[0], answer), 16))
+
+    if not tries:
+        return ""  # no sentence contains this answer: not usable
 
     scored = []
     for raw in tries:

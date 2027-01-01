@@ -2,64 +2,22 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-22",
  "grid": [
-  "#C#######",
-  "DOOMSDAY#",
-  "#N######I",
-  "#T##ASTON",
-  "#I#R#P##D",
-  "#NEURAL#I",
-  "#U#S#I##A",
-  "#E#SINCE#",
-  "###O#####"
+  "###A#####",
+  "###SINCE#",
+  "###T#####",
+  "###O#W##M",
+  "#S#NVIDIA",
+  "#A###N##R",
+  "#U#U#T##V",
+  "#DISNEY#E",
+  "#I#E#R##L"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 2,
-   "answer": "CONTINUE",
-   "clue": "We will to play fearless brand of cricket: Amol Muzumdar",
-   "topic": "sports",
-   "source": {
-    "title": "We will continue to play a fearless brand of cricket: Amol Muzumdar",
-    "url": "https://www.bcci.tv/videos/s-we-will-continue-to-play-a-fearless-brand-of-cricket-amol-muzumdar-qjuo3n",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "2A",
-   "direction": "across",
-   "row": 2,
-   "col": 1,
-   "answer": "DOOMSDAY",
-   "clue": "Avengers:' Surpasses $1 Billion at the Global Box Office in Just Six Days",
-   "topic": "entertainment",
-   "source": {
-    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
-    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 3,
-   "col": 9,
-   "answer": "INDIA",
-   "clue": "Rolls-Royce has opened order books for the Spectre Series II",
-   "topic": "entertainment",
-   "source": {
-    "title": "Rolls-Royce Spectre Series II now available to order in India",
-    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
-   "row": 4,
-   "col": 5,
+   "col": 4,
    "answer": "ASTON",
    "clue": "Fixture amendments for Premier League matches in February",
    "topic": "sports",
@@ -70,51 +28,9 @@
    }
   },
   {
-   "id": "5D",
-   "direction": "down",
-   "row": 4,
-   "col": 6,
-   "answer": "SPAIN",
-   "clue": "Football in 2026: Major titles, awards and transfers as headline standout moments",
-   "topic": "sports",
-   "source": {
-    "title": "Football in 2026: Major titles, awards and transfers as Spain headline standout moments",
-    "url": "https://www.olympics.com/en/news/football-2026-major-titles-awards-transfers-spain-headline-standout-moments",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 5,
-   "col": 4,
-   "answer": "RUSSO",
-   "clue": "I'd Never Seen an'Avengers' Movie. So I Started With'Doomsday",
-   "topic": "entertainment",
-   "source": {
-    "title": "I\u2019d Never Seen an \u2018Avengers\u2019 Movie. So I Started With \u2018Doomsday\u2019",
-    "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "7A",
+   "id": "2A",
    "direction": "across",
-   "row": 6,
-   "col": 2,
-   "answer": "NEURAL",
-   "clue": "What's new in AI infrastructure and orchestration in December",
-   "topic": "current_affairs",
-   "source": {
-    "title": "What\u2019s new in AI infrastructure and orchestration in December",
-    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "8A",
-   "direction": "across",
-   "row": 8,
+   "row": 2,
    "col": 4,
    "answer": "SINCE",
    "clue": "It's four years winter World Cup in Qatar - what will Saudi Arabia be like?",
@@ -122,6 +38,90 @@
    "source": {
     "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
     "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "answer": "WINTER",
+   "clue": "It's four years since World Cup in Qatar - what will Saudi Arabia be like?",
+   "topic": "sports",
+   "source": {
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "MARVEL",
+   "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
+    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "answer": "SAUDI",
+   "clue": "It's four years since winter World Cup in Qatar - what will Arabia be like?",
+   "topic": "sports",
+   "source": {
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "answer": "NVIDIA",
+   "clue": "Intel wins major China AI chip commitments as falters",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkJWdy1URGF4YzdjYzVBZjhGU0c1S0s0ZGxzRmNJOXFqRzZiNnRzVGJ2Z21OaVJGQkU5YnlmU0o1YklETmhsUDdWRFBaZFJhZ1ZlZnZoMjFpSHRqMWlONkowZzlfWVJFRVlnV2RYRl96bmxxWnBRSzE0cG81SDNDNGg1c0Z6ZG9sR28tWkJJQWpURmY0bXkteHNrc0UtY195RURVd2w2SVVETjBDM1JOQQ?oc=5",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 7,
+   "col": 4,
+   "answer": "USE",
+   "clue": "MIT engineers AI to reduce wear and tear in green hydrogen production",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "DISNEY",
+   "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office",
+   "topic": "entertainment",
+   "source": {
+    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
+    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
     "published_date": "2026-12-22"
    }
   }
@@ -132,73 +132,93 @@
    "attempts": [
     {
      "word": "5D",
-     "guess": "SPAIN"
+     "guess": "SAUDI"
+    },
+    {
+     "word": "6A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "4D",
+     "guess": "DAYS"
     },
     {
      "word": "2A",
-     "guess": "DOOMSDAY"
-    },
-    {
-     "word": "8A",
      "guess": "SINCE"
     },
     {
+     "word": "3D",
+     "guess": "WINTER"
+    },
+    {
+     "word": "8A",
+     "guess": "DAYS"
+    },
+    {
+     "word": "7D",
+     "guess": "USE"
+    },
+    {
      "word": "1D",
-     "guess": "CONTINUE"
-    },
-    {
-     "word": "4A",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "4D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "8A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 4
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "INDIA"
+     "word": "5D",
+     "guess": "SAUDI"
+    },
+    {
+     "word": "6A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "4D",
+     "guess": "DAYS"
     },
     {
      "word": "2A",
-     "guess": "DOOMSDAY"
-    },
-    {
-     "word": "5D",
-     "guess": "SPAIN"
-    },
-    {
-     "word": "8A",
      "guess": "SINCE"
     },
     {
+     "word": "3D",
+     "guess": "WINTER"
+    },
+    {
+     "word": "8A",
+     "guess": "DAYS"
+    },
+    {
+     "word": "7D",
+     "guess": "USE"
+    },
+    {
      "word": "1D",
-     "guess": "CONTINUE"
-    },
-    {
-     "word": "4A",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "4D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "8A",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "1D",
      "guess": ""
     }
    ],
@@ -210,47 +230,55 @@
    "attempts": [
     {
      "word": "5D",
-     "guess": "SPAIN"
+     "guess": "SAUDI"
+    },
+    {
+     "word": "6A",
+     "guess": "NVIDIA"
+    },
+    {
+     "word": "4D",
+     "guess": "DAYS"
+    },
+    {
+     "word": "7D",
+     "guess": "USE"
     },
     {
      "word": "2A",
-     "guess": "DOOMSDAY"
-    },
-    {
-     "word": "8A",
      "guess": "SINCE"
     },
     {
+     "word": "3D",
+     "guess": "WINTER"
+    },
+    {
      "word": "1D",
-     "guess": "CONTINUE"
-    },
-    {
-     "word": "4A",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "4D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "8A",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "1D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "1D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "1D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 4
+   "words_solved": 5
   }
  ]
 }

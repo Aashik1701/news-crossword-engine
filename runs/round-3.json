@@ -2,42 +2,28 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-24",
  "grid": [
-  "#INDIAN##",
-  "#C###M#M#",
-  "#C###A#A#",
-  "##WINNERS",
-  "#H###D#T#",
-  "#INDIA#I#",
-  "#N#####N#",
-  "#D#######",
-  "LIST#####"
+  "##ACTION#",
+  "A##O#####",
+  "B#ENERGY#",
+  "B##G#####",
+  "A##R###N#",
+  "SCREEN#E#",
+  "#H#S###G#",
+  "#I#SHADI#",
+  "#P#######"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 2,
-   "answer": "INDIAN",
-   "clue": "Brazil dream turns to nightmare for crisis-hit football",
+   "col": 3,
+   "answer": "ACTION",
+   "clue": "MIES (Switzerland) - The first Group Phase of the 11th Season in the Basketball Champions League",
    "topic": "sports",
    "source": {
-    "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-    "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "1D",
-   "direction": "down",
-   "row": 1,
-   "col": 2,
-   "answer": "ICC",
-   "clue": "U19 Women's T20 World Cup 2027 Officially Launched",
-   "topic": "sports",
-   "source": {
-    "title": "ICC U19 Women's T20 World Cup 2027 Officially Launched",
-    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-under-19-t20-world-cup-2027/videos/icc-u19-women-s-t20-world-cup-2027-officially-launched",
+    "title": "Play-Ins pairings set in Season 11 of the Basketball Champions League",
+    "url": "https://www.championsleague.basketball/en/news/play-in-pairings-set-in-season-11-of-the-basketball-champions-league",
     "published_date": "2026-12-24"
    }
   },
@@ -45,13 +31,13 @@
    "id": "2D",
    "direction": "down",
    "row": 1,
-   "col": 6,
-   "answer": "AMANDA",
-   "clue": "I've never simultaneously hated so many characters but enjoyed movie so much': your best films of 2026",
-   "topic": "entertainment",
+   "col": 4,
+   "answer": "CONGRESS",
+   "clue": "The Export Controls Modernization Act Passes: Tighter AI Chip Controls, Chip Security Requirements and More",
+   "topic": "current_affairs",
    "source": {
-    "title": "\u2018I\u2019ve never simultaneously hated so many characters but enjoyed a movie so much\u2019: your best films of 2026",
-    "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
+    "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
     "published_date": "2026-12-24"
    }
   },
@@ -59,9 +45,9 @@
    "id": "3D",
    "direction": "down",
    "row": 2,
-   "col": 8,
-   "answer": "MARTIN",
-   "clue": "The Spin | The men's Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+   "col": 1,
+   "answer": "ABBAS",
+   "clue": "The Spin | The men's Test cricket team of the year: from KL Rahul to Mohammad",
    "topic": "sports",
    "source": {
     "title": "The Spin | The men\u2019s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
@@ -72,14 +58,14 @@
   {
    "id": "4A",
    "direction": "across",
-   "row": 4,
+   "row": 3,
    "col": 3,
-   "answer": "WINNERS",
-   "clue": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - list",
-   "topic": "sports",
+   "answer": "ENERGY",
+   "clue": "Commerce, consulting State, Defense, and, would be permitted to waive requirements that unduly burden U.S",
+   "topic": "current_affairs",
    "source": {
-    "title": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners list",
-    "url": "https://www.olympics.com/en/news/national-badminton-championships-2026-india-final-results-winners-list",
+    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
+    "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
     "published_date": "2026-12-24"
    }
   },
@@ -87,13 +73,13 @@
    "id": "5D",
    "direction": "down",
    "row": 5,
-   "col": 2,
-   "answer": "HINDI",
-   "clue": "King' Movie Review: A Shah Rukh Khan State of Mind",
-   "topic": "entertainment",
+   "col": 8,
+   "answer": "NEGI",
+   "clue": "National Badminton Championships 2026: Anmol Kharb, Dhruv crowned singles champions - winners list",
+   "topic": "sports",
    "source": {
-    "title": "'King' Movie Review: A Shah Rukh Khan State of Mind",
-    "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/king-movie-review-a-shah-rukh-khan-state-of-mind",
+    "title": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners list",
+    "url": "https://www.olympics.com/en/news/national-badminton-championships-2026-india-final-results-winners-list",
     "published_date": "2026-12-24"
    }
   },
@@ -101,27 +87,41 @@
    "id": "6A",
    "direction": "across",
    "row": 6,
-   "col": 2,
-   "answer": "INDIA",
-   "clue": "Capability, Institutions, and Gendered AI Transitions in",
-   "topic": "current_affairs",
+   "col": 1,
+   "answer": "SCREEN",
+   "clue": "Click here to follow Digital on YouTube and stay updated with the latest from the world",
+   "topic": "entertainment",
    "source": {
-    "title": "Capability, Institutions, and Gendered AI Transitions in India",
-    "url": "https://www.orfonline.org/research/capability-institutions-and-gendered-ai-transitions-in-india",
+    "title": "King movie review: Shah Rukh Khan\u2019s film lets Suhana Khan get in its way",
+    "url": "https://indianexpress.com/article/entertainment/movie-review/king-movie-review-shah-rukh-khan-suhana-khan-gets-in-the-way-siddharth-anand-11019169/",
     "published_date": "2026-12-24"
    }
   },
   {
-   "id": "7A",
+   "id": "7D",
+   "direction": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "CHIP",
+   "clue": "On- training and planning with cognitive maps on memristive",
+   "topic": "current_affairs",
+   "source": {
+    "title": "On-chip training and planning with cognitive maps on a memristive chip",
+    "url": "https://www.nature.com/articles/s41586-026-11456-w",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "8A",
    "direction": "across",
-   "row": 9,
-   "col": 1,
-   "answer": "LIST",
-   "clue": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners",
+   "row": 8,
+   "col": 4,
+   "answer": "SHADI",
+   "clue": "In an age of endless scrolling, Test cricket seems out of step with the times. But",
    "topic": "sports",
    "source": {
-    "title": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners list",
-    "url": "https://www.olympics.com/en/news/national-badminton-championships-2026-india-final-results-winners-list",
+    "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/24/in-an-age-of-endless-scrolling-test-cricket-seems-out-of-step-with-the-times-but-there-is-an-understated-beauty-in-its-languid-pace",
     "published_date": "2026-12-24"
    }
   }
@@ -131,35 +131,39 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1A",
-     "guess": "INDIAN"
+     "word": "5D",
+     "guess": "NEGI"
     },
     {
-     "word": "6A",
-     "guess": "INDIA"
+     "word": "2D",
+     "guess": "CONGRESS"
+    },
+    {
+     "word": "3D",
+     "guess": "ABBAS"
+    },
+    {
+     "word": "8A",
+     "guess": "SHADI"
+    },
+    {
+     "word": "7D",
+     "guess": "ON-CHIP"
+    },
+    {
+     "word": "1A",
+     "guess": "ACTION"
     },
     {
      "word": "4A",
-     "guess": "WINNERS"
-    },
-    {
-     "word": "7A",
-     "guess": "LIST"
-    },
-    {
-     "word": "1D",
-     "guess": "ICC"
-    },
-    {
-     "word": "2D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "7D",
      "guess": ""
     }
    ],
@@ -170,90 +174,94 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "1A",
-     "guess": "INDIAN"
+     "word": "5D",
+     "guess": "NEGI"
+    },
+    {
+     "word": "2D",
+     "guess": "CONGRESS"
+    },
+    {
+     "word": "3D",
+     "guess": "ABBAS"
     },
     {
      "word": "6A",
-     "guess": "INDIA"
+     "guess": "SCREEN"
+    },
+    {
+     "word": "7D",
+     "guess": "CHIP"
+    },
+    {
+     "word": "8A",
+     "guess": "SHADI"
+    },
+    {
+     "word": "1A",
+     "guess": ""
     },
     {
      "word": "4A",
-     "guess": "WINNERS"
-    },
-    {
-     "word": "7A",
-     "guess": "LIST"
-    },
-    {
-     "word": "1D",
-     "guess": "ICC"
-    },
-    {
-     "word": "2D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "2D",
+     "word": "1A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1A",
-     "guess": "INDIAN"
+     "word": "5D",
+     "guess": "NEGI"
     },
     {
-     "word": "6A",
-     "guess": "INDIA"
-    },
-    {
-     "word": "7A",
-     "guess": "LIST"
+     "word": "2D",
+     "guess": "CONGRESS"
     },
     {
      "word": "4A",
-     "guess": "WINNERS"
+     "guess": "ENERGY"
     },
     {
-     "word": "1D",
-     "guess": "ICC"
+     "word": "3D",
+     "guess": "ABBAS"
     },
     {
-     "word": "2D",
+     "word": "8A",
+     "guess": "SHADI"
+    },
+    {
+     "word": "7D",
+     "guess": "ON-CHIP"
+    },
+    {
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "7D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "2D",
-     "guess": ""
-    },
-    {
-     "word": "2D",
+     "word": "1A",
      "guess": ""
     }
    ],

@@ -178,8 +178,8 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
             clue = clues.make_clue(c, policy)
             if clue:
                 by_answer[c["answer"]] = (c, clue)
-        if len(by_answer) < 8:
-            last_err = "not enough usable clues"
+        if len(by_answer) < 40:
+            last_err = f"only {len(by_answer)} answers have a usable clue"
             policy = _relax(policy)
             continue
 

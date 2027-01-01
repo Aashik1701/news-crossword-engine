@@ -2,42 +2,56 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-26",
  "grid": [
-  "#B#######",
-  "MASSIVE##",
-  "#C#####K#",
-  "#K##FIGHT",
-  "#L#E#N#A#",
-  "#ABANDON#",
-  "#S#R#I#S#",
-  "KHAN#A###",
-  "###S#N###"
+  "##SONNY#M",
+  "##E#####A",
+  "##R#N###R",
+  "#ABHISHEK",
+  "##I#G##N#",
+  "##A#E##E#",
+  "#M##R##R#",
+  "#A##I##G#",
+  "#ABHAY#Y#"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
+   "id": "1A",
+   "direction": "across",
    "row": 1,
-   "col": 2,
-   "answer": "BACKLASH",
-   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie after massive",
-   "topic": "entertainment",
+   "col": 3,
+   "answer": "SONNY",
+   "clue": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he",
+   "topic": "sports",
    "source": {
-    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
-    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "title": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he praises Joe Root and Sonny Baker",
+    "url": "https://www.skysports.com/cricket/news/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
     "published_date": "2026-12-26"
    }
   },
   {
-   "id": "2A",
-   "direction": "across",
-   "row": 2,
-   "col": 1,
-   "answer": "MASSIVE",
-   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie after backlash",
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "SERBIA",
+   "clue": "What to expect as heads to key presidential election?",
+   "topic": "current_affairs",
+   "source": {
+    "title": "What to expect as Serbia heads to key presidential election?",
+    "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "MARK",
+   "clue": "King Box Office Collection Day 2: Shah Rukh Khan's Film Falls Short Of Rs 200 Crore",
    "topic": "entertainment",
    "source": {
-    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
-    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "title": "King Box Office Collection Day 2: Shah Rukh Khan's Film Falls Short Of Rs 200 Crore Mark, Earns Rs 188 Crore Worldwide",
+    "url": "https://www.ndtv.com/entertainment/king-box-office-collection-day-2-shah-rukh-khans-falls-short-of-rs-200-crore-mark-earns-rs-188-crore-worldwide-12513783",
     "published_date": "2026-12-26"
    }
   },
@@ -45,13 +59,13 @@
    "id": "3D",
    "direction": "down",
    "row": 3,
-   "col": 8,
-   "answer": "KHANS",
-   "clue": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-   "topic": "sports",
+   "col": 5,
+   "answer": "NIGERIA",
+   "clue": "Economic hardship bites as's president'T-Pain' seeks re-election",
+   "topic": "current_affairs",
    "source": {
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+    "title": "Economic hardship bites as Nigeria\u2019s president \u2018T-Pain\u2019 seeks re-election",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3F6TU1YOEJ2dERxSUZmYWcwR2d4WTNkLUVDZTg3TXB5OXVUNjJKeDJwMVYydmE3RWg0OHhsUE9mTUxhZUxKbmR2U1NFQzJKVS1MNkZIbW1nTTZQUF9yMmRqTTFXSjNVam1UYlQ0VWFDel8tYi1oeVQxblV1TlQxTzdTRmowUFZKOXQwejVxd2hKM0F2V0E?oc=5",
     "published_date": "2026-12-26"
    }
   },
@@ -59,9 +73,37 @@
    "id": "4A",
    "direction": "across",
    "row": 4,
-   "col": 5,
-   "answer": "FIGHT",
-   "clue": "Legal Notice Over King Movie Scene Depicting Women as Maa Durga",
+   "col": 2,
+   "answer": "ABHISHEK",
+   "clue": "King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Bachchan misses Rs 100 cro",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan misses Rs 100 cro",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-2-live-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-expected-to-see-growth-on-christmas-after-rs-99-crore-opening-day/articleshow/137036036.cms",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "ENERGY",
+   "clue": "It operates right on the computer memory, eliminating the time- and -consuming wait for data to",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 7,
+   "col": 2,
+   "answer": "MAA",
+   "clue": "Supreme Court Advocate-on-Record Amita Sachdeva has sent legal notice to Shah Rukh Khan, Gauri Khan",
    "topic": "entertainment",
    "source": {
     "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
@@ -70,58 +112,16 @@
    }
   },
   {
-   "id": "5D",
-   "direction": "down",
-   "row": 4,
-   "col": 6,
-   "answer": "INDIAN",
-   "clue": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-   "topic": "sports",
-   "source": {
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 5,
-   "col": 4,
-   "answer": "EARNS",
-   "clue": "King box office collection Day 2: Shah Rukh Khan's film Rs 45 crore on Christmas, crosses Rs 188 cror",
-   "topic": "entertainment",
-   "source": {
-    "title": "King box office collection Day 2: Shah Rukh Khan's film earns Rs 45 crore on Christmas, crosses Rs 188 cror...",
-    "url": "https://www.firstpost.com/lifestyle/king-box-office-collection-day-2-shah-rukh-khans-film-earns-rs-45-crore-on-christmas-crosses-rs-188-crore-worldwide-14069174.html",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
    "id": "7A",
    "direction": "across",
-   "row": 6,
+   "row": 9,
    "col": 2,
-   "answer": "ABANDON",
-   "clue": "Fear among doctors after AI found to medical advice as patients push back",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "8A",
-   "direction": "across",
-   "row": 8,
-   "col": 1,
-   "answer": "KHAN",
-   "clue": "King box office collection day 2: Shah Rukh film fails",
+   "answer": "ABHAY",
+   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie",
    "topic": "entertainment",
    "source": {
-    "title": "King box office collection day 2: Shah Rukh Khan film fails to touch \u20b9100 crore as Christmas doesn't boost momentum | Bollywood",
-    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-2-shah-rukh-khan-suhana-khan-film-christmas-momentum-100-crore-siddharth-anand-pathaan-dhurandhar-dunki-jawan-101798186474713.html",
+    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
     "published_date": "2026-12-26"
    }
   }
@@ -132,38 +132,34 @@
    "attempts": [
     {
      "word": "4A",
-     "guess": "FIGHT"
-    },
-    {
-     "word": "6D",
-     "guess": "EARNS"
-    },
-    {
-     "word": "7A",
-     "guess": "ABANDON"
-    },
-    {
-     "word": "2A",
-     "guess": "MASSIVE"
-    },
-    {
-     "word": "8A",
-     "guess": "KHAN'S"
+     "guess": "ABHISHEK"
     },
     {
      "word": "1D",
-     "guess": "BACKLASH"
+     "guess": "SERBIA"
+    },
+    {
+     "word": "2D",
+     "guess": "MARK"
+    },
+    {
+     "word": "1A",
+     "guess": "SONNY"
     },
     {
      "word": "3D",
+     "guess": "NIGERIA"
+    },
+    {
+     "word": "5D",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "7A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "6D",
      "guess": ""
     }
    ],
@@ -175,42 +171,38 @@
    "attempts": [
     {
      "word": "4A",
-     "guess": "FIGHT"
+     "guess": "ABHISHEK"
     },
     {
-     "word": "6D",
-     "guess": "EARNS"
-    },
-    {
-     "word": "2A",
-     "guess": "MASSIVE"
+     "word": "2D",
+     "guess": "MARK"
     },
     {
      "word": "1D",
-     "guess": "BACKLASH"
+     "guess": "SERBIA"
     },
     {
-     "word": "8A",
-     "guess": "KHAN'S"
+     "word": "1A",
+     "guess": "SONNY"
+    },
+    {
+     "word": "3D",
+     "guess": "NIGERIA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
     },
     {
      "word": "7A",
-     "guess": "ABANDON"
-    },
-    {
-     "word": "3D",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "6D",
      "guess": ""
     },
     {
-     "word": "3D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
+     "word": "5D",
      "guess": ""
     }
    ],
@@ -221,51 +213,47 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "4A",
-     "guess": "FIGHT"
+     "word": "1D",
+     "guess": "SERBIA"
     },
     {
-     "word": "2A",
-     "guess": "MASSIVE"
+     "word": "4A",
+     "guess": "ABHISHEK"
+    },
+    {
+     "word": "2D",
+     "guess": "MARK"
+    },
+    {
+     "word": "1A",
+     "guess": "SONNY"
+    },
+    {
+     "word": "3D",
+     "guess": "NIGERIA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
     },
     {
      "word": "7A",
-     "guess": "ABANDON"
+     "guess": ""
     },
     {
      "word": "6D",
-     "guess": "EARNS"
-    },
-    {
-     "word": "8A",
-     "guess": "KHAN'S"
-    },
-    {
-     "word": "1D",
-     "guess": "BACKLASH"
-    },
-    {
-     "word": "3D",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "5D",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "5D",
      "guess": ""
     },
     {
-     "word": "3D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
+     "word": "5D",
      "guess": ""
     }
    ],

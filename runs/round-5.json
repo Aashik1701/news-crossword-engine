@@ -2,38 +2,52 @@
  "puzzle_id": "round-5",
  "news_date": "2026-12-28",
  "grid": [
-  "PUSH#####",
-  "##E#P####",
-  "##EARNS##",
-  "##S#O###M",
-  "####D#U#A",
-  "##BLUES#R",
-  "####C#D#V",
-  "####T###E",
-  "##ARSENAL"
+  "###INDIA#",
+  "#R#N#####",
+  "#A#D###D#",
+  "#M#I#S#A#",
+  "PALACE#V#",
+  "#Y#N#R#I#",
+  "#A##HINDI",
+  "#N###E###",
+  "#ALONSO##"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 1,
-   "answer": "PUSH",
-   "clue": "UAE Leads Middle East to Develop AI in Africa",
+   "col": 4,
+   "answer": "INDIA",
+   "clue": "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at",
+   "topic": "entertainment",
+   "source": {
+    "title": "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at Rs 165 crore in India",
+    "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-collection-shah-rukh-khan-and-suhana-khan-starrer-wraps-up-opening-weekend-at-rs-163-crore-in-india-1407169",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "INDIAN",
+   "clue": "Adalat AI, Nyaay AI: courts have more than 50 million pending cases - can AI help?",
    "topic": "current_affairs",
    "source": {
-    "title": "UAE Leads Middle East Push to Develop AI in Africa",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMnliVFFIb2tEYmF4Q3ZHTmRXeDFUcDBhaXpfX3FPYlpLQUowbDVIdjQtQTJoalFFZUF1ZUNrUTRvc1dwS2RudXA2MlZFSEJJQ0hNOG8zSWpidTZBVHc5cU44c0hIREh6d2cwajNpNUJhZ1BnQkdpZGt1U0ZuZw?oc=5",
+    "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+    "url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
     "published_date": "2026-12-28"
    }
   },
   {
    "id": "2D",
    "direction": "down",
-   "row": 1,
-   "col": 3,
-   "answer": "SEES",
-   "clue": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film 45% Jump, Earns This Amount",
+   "row": 2,
+   "col": 2,
+   "answer": "RAMAYANA",
+   "clue": "Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
    "topic": "entertainment",
    "source": {
     "title": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
@@ -44,66 +58,38 @@
   {
    "id": "3D",
    "direction": "down",
-   "row": 2,
-   "col": 5,
-   "answer": "PRODUCTS",
-   "clue": "Companies Must Take Responsibility for the Safety of Their: Shri Ashwini Vaishnaw",
-   "topic": "current_affairs",
-   "source": {
-    "title": "AI Companies Must Take Responsibility for the Safety of Their Products: Shri Ashwini Vaishnaw",
-    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
    "row": 3,
-   "col": 3,
-   "answer": "EARNS",
-   "clue": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, This Amount",
-   "topic": "entertainment",
+   "col": 8,
+   "answer": "DAVID",
+   "clue": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28",
+   "topic": "sports",
    "source": {
-    "title": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
-    "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-53-ranbir-kapoors-film-scores-hat-trick-earns-this-amount-12519507",
+    "title": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three",
+    "url": "https://www.skysports.com/cricket/video/13628130/sky-sports-cricket-podcast-england-face-uphill-battle-as-south-africa-dominate-day-three",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "5D",
+   "id": "4D",
    "direction": "down",
    "row": 4,
-   "col": 9,
-   "answer": "MARVEL",
-   "clue": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch Movie Into the",
+   "col": 6,
+   "answer": "SERIES",
+   "clue": "The story of an impressive T20I win",
    "topic": "entertainment",
    "source": {
-    "title": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch a Movie Into the Stratosphere",
-    "url": "https://slate.com/culture/2026/12/project-hail-mary-ryan-gosling-movie-box-office-doomsday.html",
+    "title": "The story of an impressive T20I series win",
+    "url": "https://www.bcci.tv/videos/s-the-story-of-an-impressive-t20i-series-win-6x1m2h",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "6D",
-   "direction": "down",
-   "row": 5,
-   "col": 7,
-   "answer": "USD",
-   "clue": "King Box Office Collections: Shah Rukh Khan starrer scores 12.60 million overseas and Rs 316 crore",
-   "topic": "entertainment",
-   "source": {
-    "title": "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million overseas and Rs 316 crore worldwide",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "7A",
+   "id": "5A",
    "direction": "across",
-   "row": 6,
-   "col": 3,
-   "answer": "BLUES",
-   "clue": "McNulty's Premier League half-term report: How have teams fared so far?",
+   "row": 5,
+   "col": 1,
+   "answer": "PALACE",
+   "clue": "Arsenal, however, would not swap their position with anyone, even after dropping two points at Crystal",
    "topic": "sports",
    "source": {
     "title": "McNulty's Premier League half-term report: How have teams fared so far?",
@@ -112,12 +98,26 @@
    }
   },
   {
-   "id": "8A",
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "HINDI",
+   "clue": "As for the rest of the week, she's here reporting the juiciest news in Telugu, Tamil",
+   "topic": "entertainment",
+   "source": {
+    "title": "King box office collection day 5: Shah Rukh Khan and Suhana Khan's film witnesses 61% Monday dip, crosses \u20b9180 crore | Bollywood",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-5-shah-rukh-khan-suhana-khan-actioner-sees-62-monday-dip-collects-14-crore-101798446787594.html",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
    "direction": "across",
    "row": 9,
-   "col": 3,
-   "answer": "ARSENAL",
-   "clue": "Predictability has come with reigning champions leading the way, pursued by Manchester City \u2013 whose league",
+   "col": 2,
+   "answer": "ALONSO",
+   "clue": "Chelsea Current position: 8th McNulty's pre-season prediction: 4th What McNulty said in August: \"It's bit",
    "topic": "sports",
    "source": {
     "title": "McNulty's Premier League half-term report: How have teams fared so far?",
@@ -131,35 +131,35 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "SEES"
-    },
-    {
-     "word": "4A",
-     "guess": "EARNS"
+     "word": "1D",
+     "guess": "INDIAN"
     },
     {
      "word": "1A",
-     "guess": "PUSH"
+     "guess": "INDIA"
+    },
+    {
+     "word": "5A",
+     "guess": "PALACE"
+    },
+    {
+     "word": "4D",
+     "guess": "SERIES"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMAYANA"
     },
     {
      "word": "3D",
-     "guess": "PRODUCTS"
-    },
-    {
-     "word": "6D",
-     "guess": "USD"
-    },
-    {
-     "word": "5D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "7A",
      "guess": ""
     }
    ],
@@ -170,39 +170,39 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "SEES"
-    },
-    {
-     "word": "4A",
-     "guess": "EARNS"
+     "word": "1D",
+     "guess": "INDIAN"
     },
     {
      "word": "1A",
-     "guess": "PUSH"
+     "guess": "INDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "RAMAYANA"
+    },
+    {
+     "word": "4D",
+     "guess": "SERIES"
+    },
+    {
+     "word": "6A",
+     "guess": "HINDI"
     },
     {
      "word": "3D",
-     "guess": "PRODUCTS"
-    },
-    {
-     "word": "6D",
-     "guess": "USD"
-    },
-    {
-     "word": "5D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "5A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "7A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "3D",
      "guess": ""
     }
    ],
@@ -213,52 +213,48 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "PRODUCTS"
-    },
-    {
-     "word": "2D",
-     "guess": "SEES"
-    },
-    {
-     "word": "4A",
-     "guess": "EARNS"
+     "word": "1D",
+     "guess": "INDIAN"
     },
     {
      "word": "1A",
-     "guess": "PUSH"
+     "guess": "INDIA"
     },
     {
-     "word": "6D",
-     "guess": "USD"
+     "word": "4D",
+     "guess": "SERIES"
     },
     {
-     "word": "5D",
+     "word": "2D",
+     "guess": "RAMAYANA"
+    },
+    {
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "5A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "7A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "6A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "3D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 4
   }
  ]
 }

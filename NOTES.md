@@ -105,3 +105,12 @@ Rounds 2-3 still sit at 4 for one persona; the search hits its attempt cap.
     git commit -am "Final run"; push with a one-repo token; revoke the token.
 
 Deadline 3 Jan 23:59 IST. The email to supan@godubdub.com is main's call; I do not send it.
+
+## 10:45 - local commit ahead of origin
+
+Committed locally, NOT pushed (main's instruction: no more tokens this run; the 3 Jan
+run pushes everything). With max_attempts=14 round 3 now lands 5/5/5; round 2 and
+final-2 still sit at 4 for two personas after 14 attempts, so the ceiling there is the
+player's accuracy on headline clues, not visibility.
+
+Current: rounds 5/5/4, 5/5/5, 5/5/5, 5/5/5, 5/5/5 and finals 6/6/6, 6/4/4.
