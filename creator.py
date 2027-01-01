@@ -49,10 +49,10 @@ def policy_from_easiness(e: float) -> dict:
     """Turn one number in [0, 0.8] into the five construction knobs."""
     e = max(0.0, min(0.8, e))
     style = "terse" if e < 0.34 else ("standard" if e < 0.67 else "generous")
-    source = "body" if e < 0.34 else ("mixed" if e < 0.67 else "title")
     return {
         "easiness": round(e, 3),
-        "answer_source": source,
+        "answer_source": "mixed",
+        "headline_bias": round(e, 3),
         "clue_style": style,
         "min_familiarity": 1 + int(round(e)),
         "max_answer_length": 9 - int(round(e * 2)),
@@ -183,7 +183,15 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
             policy = _relax(policy)
             continue
 
-        g, _ = gridmod.build(list(by_answer), rng)
+        # hand the grid the answers in preference order, so the eight it keeps are
+        # the ones the policy actually wants (headline-visible first when it is
+        # trying to be easy, article-only first when it is being hard)
+        bias = policy.get("headline_bias", 0.5)
+        ordered = sorted(
+            by_answer.values(),
+            key=lambda pair: -(answers.salience(pair[0]) + (2 * bias - 1) * (2.0 if pair[0]["in_title"] else 0.0)),
+        )
+        g, _ = gridmod.build([c["answer"] for c, _ in ordered], rng)
         if g is None:
             last_err = "could not fit eight of these words into a 9x9 layout"
             policy = _relax(policy)
@@ -350,8 +358,10 @@ def _diagnose(record: dict) -> list[str]:
 
 
 def _relax(policy: dict) -> dict:
+    """Loosen toward the middle: high easiness can starve the answer pool."""
     new = json.loads(json.dumps(policy))
-    e = new.get("easiness", 0.0)
-    new.update(policy_from_easiness(min(0.8, e + 0.2)))
+    e = new.get("easiness", 0.5)
+    target = e - 0.15 if e >= 0.5 else e + 0.15
+    new.update(policy_from_easiness(max(0.0, min(0.8, target))))
     new["topic_quota"] = policy["topic_quota"]
     return new

@@ -2,38 +2,24 @@
  "puzzle_id": "final-2",
  "news_date": "2026-12-31",
  "grid": [
-  "KASHMIR##",
-  "##C######",
-  "CHIEF####",
-  "##E###V#S",
-  "##N#K#I#P",
-  "##CHELSEA",
-  "##E#Y#H#C",
-  "######N#E",
-  "#IRANDU#X"
+  "##O###C##",
+  "##P#A#ICC",
+  "PREMIER#H",
+  "A#N#D#C#E",
+  "N#A#R#L#L",
+  "E#I#I#E#S",
+  "L###V###E",
+  "##DEEPIKA",
+  "####N####"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
-   "row": 1,
-   "col": 1,
-   "answer": "KASHMIR",
-   "clue": "India minister says at least 65 people have been killed in an avalanche in Himalayan",
-   "topic": "current_affairs",
-   "source": {
-    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-    "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "2D",
+   "id": "1D",
    "direction": "down",
    "row": 1,
    "col": 3,
-   "answer": "SCIENCE",
-   "clue": "2026 was the year that AI became impossible to ignore",
+   "answer": "OPENAI",
+   "clue": "It was the year that AI agents went mainstream Meta,, Google and xAI all launched",
    "topic": "current_affairs",
    "source": {
     "title": "2026 was the year that AI became impossible to ignore",
@@ -42,11 +28,25 @@
    }
   },
   {
-   "id": "3A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "CHIEF",
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "CIRCLE",
+   "clue": "The Oklahoma Film Critics (OFCC) have announced their winners representing the best in film for 2026",
+   "topic": "entertainment",
+   "source": {
+    "title": "The 2026 Oklahoma Film Critics Circle (OFCC) Winners",
+    "url": "https://nextbestpicture.com/the-2026-oklahoma-film-critics-circle-ofcc-winners/",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "AIDRIVEN",
    "clue": "AI in 2027: What experts and investment banks predict",
    "topic": "current_affairs",
    "source": {
@@ -56,52 +56,24 @@
    }
   },
   {
-   "id": "4D",
-   "direction": "down",
-   "row": 4,
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
    "col": 7,
-   "answer": "VISHNU",
-   "clue": "Irandu Vaanam box office collection day 7: Vishal and Mamitha Baiju-starrer beats lifetime haul of Youth",
-   "topic": "entertainment",
+   "answer": "ICC",
+   "clue": "LA28 Olympics: India qualify for men's and women's cricket events as confirms qualification pathway",
+   "topic": "sports",
    "source": {
-    "title": "Irandu Vaanam box office collection day 7: Vishnu Vishal and Mamitha Baiju-starrer beats lifetime haul of Youth, crosses ₹65 crore | Hindustan Times",
-    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/irandu-vaanam-box-office-collection-day-7-vishnu-vishal-and-mamitha-baiju-starrer-beats-lifetime-haul-of-youth-crosses-65-crore-101798733829973.html",
+    "title": "LA28 Olympics: India qualify for men's and women's cricket events as ICC confirms qualification pathway",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/la28-olympics-india-qualify-for-mens-and-womens-cricket-events-as-icc-confirms-qualification-pathway/articleshow/137203803.cms",
     "published_date": "2026-12-31"
    }
   },
   {
    "id": "5D",
    "direction": "down",
-   "row": 4,
+   "row": 2,
    "col": 9,
-   "answer": "SPACEX",
-   "clue": "AI in 2027: What experts and investment banks predict",
-   "topic": "current_affairs",
-   "source": {
-    "title": "AI in 2027: What experts and investment banks predict",
-    "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 5,
-   "col": 5,
-   "answer": "KEY",
-   "clue": "Premier League Match Round 16 Match Incidents Panel Outcomes",
-   "topic": "sports",
-   "source": {
-    "title": "Premier League Match Round 16 Key Match Incidents Panel Outcomes",
-    "url": "https://www.premierleague.com/en/news/4809661/premier-league-match-round-16-key-match-incidents-panel-outcomes",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "7A",
-   "direction": "across",
-   "row": 6,
-   "col": 3,
    "answer": "CHELSEA",
    "clue": "Leeds hit five, score four and Man United show bite. Who won the Premier League gameweek?",
    "topic": "sports",
@@ -112,16 +84,44 @@
    }
   },
   {
-   "id": "8A",
+   "id": "6A",
    "direction": "across",
-   "row": 9,
-   "col": 2,
-   "answer": "IRANDU",
-   "clue": "Vaanam Box Office Collection Day 7",
+   "row": 3,
+   "col": 1,
+   "answer": "PREMIER",
+   "clue": "The Key Match Incidents (KMI) Panel provides an independent assessment of key decisions in every League",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League Match Round 16 Key Match Incidents Panel Outcomes",
+    "url": "https://www.premierleague.com/en/news/4809661/premier-league-match-round-16-key-match-incidents-panel-outcomes",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "answer": "PANEL",
+   "clue": "The Key Match Incidents (KMI) provides an independent assessment of key decisions in every Premier League",
+   "topic": "sports",
+   "source": {
+    "title": "Premier League Match Round 16 Key Match Incidents Panel Outcomes",
+    "url": "https://www.premierleague.com/en/news/4809661/premier-league-match-round-16-key-match-incidents-panel-outcomes",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "answer": "DEEPIKA",
+   "clue": "King' box office collection day 8: The Shah Rukh Khan, Padukone, Abhishek Bachchan starrer touch",
    "topic": "entertainment",
    "source": {
-    "title": "Irandu Vaanam Box Office Collection Day 7",
-    "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_7",
+    "title": "'King' box office collection day 8: The Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan starrer touch",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-day-8-live-shah-rukh-khans-film-crosses-rs-210-crore-in-first-week-falls-behind-jawan-and-pathaan/articleshow/137193639.cms",
     "published_date": "2026-12-31"
    }
   }
@@ -131,146 +131,130 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "6D",
-     "guess": "KEY"
+     "word": "6A",
+     "guess": "PREMIER"
     },
     {
-     "word": "7A",
+     "word": "5D",
      "guess": "CHELSEA"
     },
     {
-     "word": "4D",
-     "guess": "VISHNU"
+     "word": "6D",
+     "guess": "PANEL"
     },
     {
-     "word": "1A",
-     "guess": "KASHMIR"
+     "word": "4A",
+     "guess": "ICC"
     },
     {
-     "word": "3A",
-     "guess": "AND"
-    },
-    {
-     "word": "8A",
-     "guess": "IRANDU"
+     "word": "7A",
+     "guess": "DEEPIKA"
     },
     {
      "word": "2D",
+     "guess": "CIRCLE"
+    },
+    {
+     "word": "1D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "1D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "1D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "8A",
-     "guess": "IRANDU"
-    },
-    {
-     "word": "6D",
-     "guess": "KEY"
-    },
-    {
      "word": "7A",
+     "guess": "DEEPIKA"
+    },
+    {
+     "word": "2D",
+     "guess": "CIRCLE"
+    },
+    {
+     "word": "5D",
      "guess": "CHELSEA"
     },
     {
-     "word": "4D",
-     "guess": "VISHNU"
+     "word": "4A",
+     "guess": "ICC"
     },
     {
-     "word": "1A",
-     "guess": "KASHMIR"
-    },
-    {
-     "word": "3A",
-     "guess": "AND"
-    },
-    {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 4
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "6D",
-     "guess": "KEY"
-    },
-    {
-     "word": "2D",
-     "guess": "THE"
-    },
-    {
-     "word": "7A",
+     "word": "5D",
      "guess": "CHELSEA"
     },
     {
-     "word": "4D",
-     "guess": "VISHNU"
+     "word": "7A",
+     "guess": "DEEPIKA"
     },
     {
-     "word": "1A",
-     "guess": "KASHMIR"
-    },
-    {
-     "word": "3A",
-     "guess": "AND"
-    },
-    {
-     "word": "8A",
-     "guess": "IRANDU"
+     "word": "4A",
+     "guess": "ICC"
     },
     {
      "word": "2D",
+     "guess": "CIRCLE"
+    },
+    {
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "3D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 4
   }
  ]
 }

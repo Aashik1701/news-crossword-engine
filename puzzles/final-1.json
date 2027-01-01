@@ -2,28 +2,28 @@
  "puzzle_id": "final-1",
  "news_date": "2026-12-29",
  "grid": [
-  "#S#S###H#",
-  "#H#H###O#",
-  "#I#AMINUL",
-  "#F#H#R#S#",
-  "#F###ALEX",
-  "BROKEN###",
-  "#I###D###",
-  "#N##RULE#",
-  "#########"
+  "LABS#####",
+  "#H#######",
+  "#E##S####",
+  "RADIO####",
+  "#D##C###V",
+  "##B#I#K#I",
+  "##REACHES",
+  "##O#L#A#I",
+  "##S###N#T"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
+   "id": "1A",
+   "direction": "across",
    "row": 1,
-   "col": 2,
-   "answer": "SHIFFRIN",
-   "clue": "Mikaela wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
-   "topic": "sports",
+   "col": 1,
+   "answer": "LABS",
+   "clue": "Get Ready for AI in Your Brain",
+   "topic": "current_affairs",
    "source": {
-    "title": "Mikaela Shiffrin wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
-    "url": "https://www.olympics.com/en/news/mikaela-shiffrin-wins-gosau-world-cup-slalom-results",
+    "title": "Get Ready for AI in Your Brain",
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "published_date": "2026-12-29"
    }
   },
@@ -31,9 +31,23 @@
    "id": "2D",
    "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "SHAH",
-   "clue": "‘King' trailer removed from Rukh Khan's social media and Red Chillies' YouTube",
+   "col": 2,
+   "answer": "AHEAD",
+   "clue": "AI raced in 2026 despite doomsday warnings and opposition to data centers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "SOCIAL",
+   "clue": "King' trailer removed from Shah Rukh Khan's media and Red Chillies' YouTube",
    "topic": "entertainment",
    "source": {
     "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
@@ -42,11 +56,39 @@
    }
   },
   {
-   "id": "3D",
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "RADIO",
+   "clue": "Australia vs New Zealand LIVE: Third Test, day five, Melbourne - cricket score & commentary",
+   "topic": "sports",
+   "source": {
+    "title": "Australia vs New Zealand LIVE: Third Test, day five, Melbourne - cricket score & radio commentary",
+    "url": "https://www.bbc.com/sport/cricket/live/cv7026l97nx2t",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
    "direction": "down",
-   "row": 1,
-   "col": 8,
-   "answer": "HOUSE",
+   "row": 5,
+   "col": 9,
+   "answer": "VISIT",
+   "clue": "Bangladesh's sports minister backs India's for U19 Women's World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Bangladesh's sports minister backs India’s visit for U19 Women’s World Cup",
+    "url": "https://www.cricbuzz.com/cricket-news/141463/bangladeshs-sports-minister-backs-indias-visit-for-u19-womens-world-cup-cricbuzzcom",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 3,
+   "answer": "BROS",
    "clue": "Harry Potter series reaches 46.8m global viewers, Skydance says",
    "topic": "entertainment",
    "source": {
@@ -56,72 +98,30 @@
    }
   },
   {
-   "id": "4A",
-   "direction": "across",
-   "row": 3,
-   "col": 4,
-   "answer": "AMINUL",
-   "clue": "Bangladesh's sports minister backs India's visit for U19 Women's World Cup",
-   "topic": "sports",
-   "source": {
-    "title": "Bangladesh's sports minister backs India’s visit for U19 Women’s World Cup",
-    "url": "https://www.cricbuzz.com/cricket-news/141463/bangladeshs-sports-minister-backs-indias-visit-for-u19-womens-world-cup-cricbuzzcom",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "5D",
+   "id": "7D",
    "direction": "down",
-   "row": 3,
-   "col": 6,
-   "answer": "IRANDU",
-   "clue": "Vaanam Box Office Collection Day 4",
-   "topic": "entertainment",
-   "source": {
-    "title": "Irandu Vaanam Box Office Collection Day 4",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS1kyOV9xeWxvalgxMTVKUFFKTlAxM3BhUGFZWTJZX2N4RjBNc21CUzdHaWdGdlJkNjNYVll4ZHAyVG4wYlVUZW93bzluSjJrQjlaRnhDakRZb0syUjRDWFllaGxTbXFKdDlwWFo4NFZlb1U0Z3FpcU5OMmowMEhacHZUZm53eGc?oc=5",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 5,
-   "col": 6,
-   "answer": "ALEX",
-   "clue": "Badminton world champion Lanier embraces target on his back after historic 2026: \"It's a challenge",
-   "topic": "sports",
-   "source": {
-    "title": "Badminton world champion Alex Lanier embraces target on his back after historic 2026: “It’s a challenge”",
-    "url": "https://www.olympics.com/en/la28/news/badminton-world-champion-alex-lanier-reflects-2026-season-happy-progress",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "7A",
-   "direction": "across",
    "row": 6,
-   "col": 1,
-   "answer": "BROKEN",
-   "clue": "Irandu Vaanam Box Office Records: Every Record It Has",
+   "col": 7,
+   "answer": "KHAN",
+   "clue": "King' trailer removed from Shah Rukh's social media and Red Chillies' YouTube",
    "topic": "entertainment",
    "source": {
-    "title": "Irandu Vaanam Box Office Records: Every Record It Has Broken",
-    "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_Box_Office_Records",
+    "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+    "url": "https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece",
     "published_date": "2026-12-29"
    }
   },
   {
    "id": "8A",
    "direction": "across",
-   "row": 8,
-   "col": 5,
-   "answer": "RULE",
-   "clue": "The Misguided Government Creating AI Blind Spots",
-   "topic": "current_affairs",
+   "row": 7,
+   "col": 3,
+   "answer": "REACHES",
+   "clue": "Harry Potter series 46.8m global viewers, Skydance says",
+   "topic": "entertainment",
    "source": {
-    "title": "The Misguided Government Rule Creating AI Blind Spots",
-    "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "url": "https://www.bbc.com/news/articles/cqvggpd4z5dvo",
     "published_date": "2026-12-29"
    }
   }
@@ -131,43 +131,39 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "6A",
-     "guess": "ALEX"
-    },
-    {
-     "word": "1D",
-     "guess": "SHIFFRIN"
-    },
-    {
-     "word": "7A",
-     "guess": "BROKEN"
-    },
-    {
-     "word": "8A",
-     "guess": "RULE"
-    },
-    {
-     "word": "3D",
-     "guess": "SAYS"
-    },
-    {
-     "word": "5D",
-     "guess": "IRANDU"
+     "word": "4A",
+     "guess": "RADIO"
     },
     {
      "word": "2D",
-     "guess": "SHAH"
+     "guess": "AHEAD"
+    },
+    {
+     "word": "8A",
+     "guess": "REACHES"
+    },
+    {
+     "word": "5D",
+     "guess": "VISIT"
+    },
+    {
+     "word": "7D",
+     "guess": "KHAN"
     },
     {
      "word": "3D",
+     "guess": "SOCIAL"
+    },
+    {
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     }
    ],
@@ -179,46 +175,42 @@
    "attempts": [
     {
      "word": "8A",
-     "guess": "RULE"
+     "guess": "REACHES"
     },
     {
-     "word": "3D",
-     "guess": "SAYS"
-    },
-    {
-     "word": "1D",
-     "guess": "SHIFFRIN"
-    },
-    {
-     "word": "7A",
-     "guess": "BROKEN"
-    },
-    {
-     "word": "6A",
-     "guess": "ALEX"
-    },
-    {
-     "word": "5D",
-     "guess": "IRANDU"
+     "word": "4A",
+     "guess": "RADIO"
     },
     {
      "word": "2D",
-     "guess": "SHAH"
+     "guess": "AHEAD"
+    },
+    {
+     "word": "7D",
+     "guess": "KHAN"
     },
     {
      "word": "3D",
+     "guess": "SOCIAL"
+    },
+    {
+     "word": "5D",
+     "guess": "VISIT"
+    },
+    {
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     }
    ],
@@ -229,55 +221,51 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
+     "word": "2D",
+     "guess": "AHEAD"
+    },
+    {
+     "word": "4A",
+     "guess": "RADIO"
+    },
+    {
      "word": "8A",
-     "guess": "RULE"
+     "guess": "REACHES"
     },
     {
-     "word": "1D",
-     "guess": "SHIFFRIN"
-    },
-    {
-     "word": "7A",
-     "guess": "BROKEN"
-    },
-    {
-     "word": "6A",
-     "guess": "ALEX"
-    },
-    {
-     "word": "3D",
-     "guess": "SAYS"
+     "word": "7D",
+     "guess": "KHAN"
     },
     {
      "word": "5D",
-     "guess": "IRANDU"
-    },
-    {
-     "word": "2D",
-     "guess": "SHAH"
+     "guess": "VISIT"
     },
     {
      "word": "3D",
+     "guess": "SOCIAL"
+    },
+    {
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "1A",
      "guess": ""
     }
    ],

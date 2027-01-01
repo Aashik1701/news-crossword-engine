@@ -144,7 +144,7 @@ def _cells(slot, word: str) -> dict[tuple[int, int], str]:
 
 def fill(patterns, words: list[str], rng: random.Random, budget: int = 30000):
     """Assign words to a pattern's slots.  Returns (grid, placements) or (None, None)."""
-    words = sorted(set(w for w in words if 3 <= len(w) <= SIZE))
+    words = [w for w in dict.fromkeys(words) if 3 <= len(w) <= SIZE]  # keep caller's order
     nodes = [0]
 
     for slots in patterns:
@@ -186,7 +186,7 @@ def fill(patterns, words: list[str], rng: random.Random, budget: int = 30000):
                 if best is None or len(cands) < len(best[1]):
                     best = (i, cands)
             i, cands = best
-            rng.shuffle(cands)
+            # keep the caller's preference order: earlier in the pool wins
             for w in cands:
                 assign[i] = w
                 used.add(w)

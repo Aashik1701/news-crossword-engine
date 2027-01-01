@@ -52,6 +52,13 @@ GENERIC = set(
     monday tuesday wednesday thursday friday saturday sunday
     january february march april may june july august september october november december
     access debut playoff playoffs highlights women men here there where when which who why
+    please average region regions period periods update updates video videos photo photos
+    home homes house houses general agency agencies agents secure data report reports
+    see seen seen ice win wins lose loses play plays run runs hit hits miss misses
+    year years month months day days week weeks morning evening night nights
+    first last next best top new old big small high low long short full part
+    click read watch subscribe follow share comment comments story stories article articles
+    thing things way ways case cases point points side sides place places
     man men woman boy girl kid son dad mom mother father brother sister family
     usa uk eu un us america europe asia world global national regional
     open close start end begin stop rise fall grow drop gain lose keep hold
@@ -103,6 +110,13 @@ def proper_words(items: list[dict]) -> set[str]:
     return found
 
 
+def _is_name_middle(tok: str, text: str) -> bool:
+    """'RUKH' in 'Shah Rukh Khan' is a fragment of a name, not an answer."""
+    for m in re.finditer(r"\b([A-Z][a-zA-Z'\-]+)\s+" + re.escape(tok) + r"\s+([A-Z][a-zA-Z'\-]+)\b", text):
+        return True
+    return False
+
+
 def build_candidates(items: list[dict]) -> list[dict]:
     """All usable answers for one news day, with the evidence behind each one."""
     names = proper_words(items)
@@ -134,6 +148,8 @@ def build_candidates(items: list[dict]) -> list[dict]:
             if low in STOPWORDS or low in GENERIC:
                 continue
             if BAD_SUFFIX.search(word) and word not in GOOD_EXCEPTIONS:
+                continue
+            if _is_name_middle(tok, doc["title"]) or _is_name_middle(tok, doc["body"][:2000]):
                 continue
             in_title = word in doc["title_tokens"]
             in_body = word in doc["body_tokens"]
@@ -234,17 +250,26 @@ def select_answers(cands: list[dict], policy: dict, rng, used: set[str] | None =
     pool.sort(key=lambda c: (-salience(c), c["answer"]))
     picked: list[dict] = []
     taken: set[str] = set()
+    used_urls: set[str] = set()
+
+    bias = policy.get("headline_bias", 0.5)
 
     def take(topic: str, n: int) -> None:
-        local = [c for c in pool if c["topic"] == topic and c["answer"] not in taken]
-        if policy["answer_source"] == "body":
-            # hard mode: prefer evidence only the in-beat reader can see
-            local.sort(key=lambda c: (c["in_title"], -salience(c)))
+        local = [
+            c
+            for c in pool
+            if c["topic"] == topic and c["answer"] not in taken and c["url"] not in used_urls
+        ]
+        # headline_bias 0 -> prefer answers only the in-beat reader can see;
+        # headline_bias 1 -> prefer answers whose evidence is in a headline, which
+        # every persona reads.
+        local.sort(key=lambda c: -(salience(c) + (2 * bias - 1) * (2.0 if c["in_title"] else 0.0)))
         for c in local:
             if n <= 0:
                 break
             picked.append(c)
             taken.add(c["answer"])
+            used_urls.add(c["url"])
             n -= 1
 
     for topic, n in policy["topic_quota"].items():
@@ -252,8 +277,9 @@ def select_answers(cands: list[dict], policy: dict, rng, used: set[str] | None =
     for c in pool:  # top up if a beat could not fill its quota
         if len(picked) >= size:
             break
-        if c["answer"] not in taken:
+        if c["answer"] not in taken and c["url"] not in used_urls:
             picked.append(c)
             taken.add(c["answer"])
+            used_urls.add(c["url"])
     rng.shuffle(picked)
     return picked

@@ -2,42 +2,56 @@
  "puzzle_id": "round-3",
  "news_date": "2026-12-24",
  "grid": [
-  "C##ANMOL#",
-  "I####I###",
-  "N##D#N###",
-  "EXPORT#S#",
-  "M##N#S#C#",
-  "ABBAS##R#",
-  "###T###E#",
-  "###E###E#",
-  "###STRONG"
+  "####KHANS",
+  "####O#N#H",
+  "##DURGA#A",
+  "#I##E#N#H",
+  "ENGLAND##",
+  "#D#######",
+  "#I#######",
+  "CARLO####",
+  "#N#######"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
+   "id": "1A",
+   "direction": "across",
    "row": 1,
-   "col": 1,
-   "answer": "CINEMA",
-   "clue": "\u2018I've never simultaneously hated so many characters but enjoyed a movie so much': your best films",
+   "col": 5,
+   "answer": "KHANS",
+   "clue": "King' Day 1 Box Office Collection: Shah Rukh film nears \u20b9100-crore club worldwide after strong opening",
    "topic": "entertainment",
    "source": {
-    "title": "\u2018I\u2019ve never simultaneously hated so many characters but enjoyed a movie so much\u2019: your best films of 2026",
-    "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+    "title": "'King' Day 1 Box Office Collection: Shah Rukh Khan's film nears \u20b9100-crore club worldwide after strong opening",
+    "url": "https://www.theweek.in/news/entertainment/2026/12/24/shah-rukh-khan-king-box-office-day-1.html",
     "published_date": "2026-12-24"
    }
   },
   {
-   "id": "2A",
-   "direction": "across",
+   "id": "1D",
+   "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "ANMOL",
-   "clue": "National Badminton Championships 2026: Kharb, Dhruv Negi crowned singles champions - winners list",
-   "topic": "sports",
+   "col": 5,
+   "answer": "KOREA",
+   "clue": "From Kospi boom to K-pop AI: How the technology reshaped South in 2026",
+   "topic": "current_affairs",
    "source": {
-    "title": "National Badminton Championships 2026: Anmol Kharb, Dhruv Negi crowned singles champions - winners list",
-    "url": "https://www.olympics.com/en/news/national-badminton-championships-2026-india-final-results-winners-list",
+    "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "ANAND",
+   "clue": "This film is directed by Siddharth. ## King star",
+   "topic": "entertainment",
+   "source": {
+    "title": "King Box Office Collection Day 1",
+    "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_1",
     "published_date": "2026-12-24"
    }
   },
@@ -45,9 +59,9 @@
    "id": "3D",
    "direction": "down",
    "row": 1,
-   "col": 6,
-   "answer": "MINTS",
-   "clue": "King Box Office Collection Day 1: Shah Rukh Khan Starrer Off To A Strong Start, Rs",
+   "col": 9,
+   "answer": "SHAH",
+   "clue": "King Box Office Collection Day 1: Rukh Khan Starrer Off To A Strong Start, Mints Rs 18.37 Crore",
    "topic": "entertainment",
    "source": {
     "title": "King Box Office Collection Day 1: Shah Rukh Khan Starrer Off To A Strong Start, Mints Rs 18.37 Crore",
@@ -56,72 +70,58 @@
    }
   },
   {
-   "id": "4D",
-   "direction": "down",
+   "id": "4A",
+   "direction": "across",
    "row": 3,
-   "col": 4,
-   "answer": "DONATES",
-   "clue": "NHPC Ice Hockey Equipment Sets to Drukling Tsokspa, Alchi",
+   "col": 3,
+   "answer": "DURGA",
+   "clue": "Quarter-Final Results: 16th Hockey India Senior Women National Championship 2026",
    "topic": "sports",
    "source": {
-    "title": "NHPC Donates Ice Hockey Equipment Sets to Drukling Tsokspa, Alchi.",
-    "url": "https://ladakh.gov.in/nhpc-donates-ice-hockey-equipment-sets-to-drukling-tsokspa-alchi/",
+    "title": "Quarter-Final Results: 16th Hockey India Senior Women National Championship 2026",
+    "url": "https://www.hockeyindia.org/news/quarter-final-results-16th-hockey-india-senior-women-national-championship-2026",
     "published_date": "2026-12-24"
    }
   },
   {
-   "id": "5A",
-   "direction": "across",
-   "row": 4,
-   "col": 1,
-   "answer": "EXPORT",
-   "clue": "The Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
-   "topic": "current_affairs",
-   "source": {
-    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
-    "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "6D",
+   "id": "5D",
    "direction": "down",
    "row": 4,
-   "col": 8,
-   "answer": "SCREEN",
-   "clue": "King movie review: Shah Rukh Khan's film lets Suhana Khan get in its way",
+   "col": 2,
+   "answer": "INDIAN",
+   "clue": "Brazil dream turns to nightmare for crisis-hit football",
+   "topic": "sports",
+   "source": {
+    "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+    "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "ENGLAND",
+   "clue": "Proteas lose key pace option for remainder of series",
    "topic": "entertainment",
    "source": {
-    "title": "King movie review: Shah Rukh Khan\u2019s film lets Suhana Khan get in its way",
-    "url": "https://indianexpress.com/article/entertainment/movie-review/king-movie-review-shah-rukh-khan-suhana-khan-gets-in-the-way-siddharth-anand-11019169/",
+    "title": "Proteas lose key pace option for remainder of England series",
+    "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/proteas-lose-key-pace-option-for-remainder-of-england-series",
     "published_date": "2026-12-24"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 6,
+   "row": 8,
    "col": 1,
-   "answer": "ABBAS",
-   "clue": "The Spin | The men's Test cricket team of the year: from KL Rahul to Mohammad",
+   "answer": "CARLO",
+   "clue": "Brazil dream turns to nightmare for crisis-hit Indian football",
    "topic": "sports",
    "source": {
-    "title": "The Spin | The men\u2019s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
-    "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
-    "published_date": "2026-12-24"
-   }
-  },
-  {
-   "id": "8A",
-   "direction": "across",
-   "row": 9,
-   "col": 4,
-   "answer": "STRONG",
-   "clue": "King Box Office Collection Day 1: Shah Rukh Khan Starrer Off To A Start, Mints Rs",
-   "topic": "entertainment",
-   "source": {
-    "title": "King Box Office Collection Day 1: Shah Rukh Khan Starrer Off To A Strong Start, Mints Rs 18.37 Crore",
-    "url": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-1-live-shah-rukh-khan-starrer-off-to-a-strong-start-check-earnings-12506731",
+    "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+    "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
     "published_date": "2026-12-24"
    }
   }
@@ -131,170 +131,126 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2A",
-     "guess": "ANMOL"
-    },
-    {
-     "word": "4D",
-     "guess": "DONATES"
-    },
-    {
-     "word": "8A",
-     "guess": "STRONG"
-    },
-    {
      "word": "3D",
-     "guess": "MINTS"
+     "guess": "SHAH"
     },
     {
-     "word": "5A",
-     "guess": "EXPORT"
+     "word": "5D",
+     "guess": "INDIAN"
     },
     {
-     "word": "7A",
-     "guess": "THE"
-    },
-    {
-     "word": "6D",
-     "guess": "ITS"
+     "word": "6A",
+     "guess": "ENGLAND"
     },
     {
      "word": "1D",
-     "guess": "BUT"
+     "guess": "KOREA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "SHAH"
+    },
+    {
+     "word": "6A",
+     "guess": "ENGLAND"
+    },
+    {
+     "word": "5D",
+     "guess": "INDIAN"
+    },
+    {
+     "word": "1D",
+     "guess": "KOREA"
+    },
+    {
+     "word": "2D",
+     "guess": "ANAND"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
     }
    ],
    "gave_up": true,
    "words_solved": 5
   },
   {
-   "persona": "entertainment_fan",
-   "attempts": [
-    {
-     "word": "2A",
-     "guess": "ANMOL"
-    },
-    {
-     "word": "3D",
-     "guess": "MINTS"
-    },
-    {
-     "word": "4D",
-     "guess": "DONATES"
-    },
-    {
-     "word": "8A",
-     "guess": "STRONG"
-    },
-    {
-     "word": "5A",
-     "guess": "EXPORT"
-    },
-    {
-     "word": "6D",
-     "guess": "ITS"
-    },
-    {
-     "word": "1D",
-     "guess": "BUT"
-    },
-    {
-     "word": "7A",
-     "guess": "THE"
-    },
-    {
-     "word": "7A",
-     "guess": "ABBAS"
-    },
-    {
-     "word": "1D",
-     "guess": ""
-    },
-    {
-     "word": "1D",
-     "guess": ""
-    },
-    {
-     "word": "1D",
-     "guess": ""
-    },
-    {
-     "word": "1D",
-     "guess": ""
-    }
-   ],
-   "gave_up": true,
-   "words_solved": 6
-  },
-  {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "2A",
-     "guess": "ANMOL"
-    },
-    {
-     "word": "4D",
-     "guess": "DONATES"
-    },
-    {
-     "word": "8A",
-     "guess": "STRONG"
-    },
-    {
      "word": "3D",
-     "guess": "MINTS"
-    },
-    {
-     "word": "5A",
-     "guess": "THE"
-    },
-    {
-     "word": "6D",
-     "guess": "ITS"
-    },
-    {
-     "word": "7A",
-     "guess": "THE"
+     "guess": "SHAH"
     },
     {
      "word": "1D",
-     "guess": "BUT"
+     "guess": "KOREA"
     },
     {
-     "word": "5A",
-     "guess": "EXPORT"
+     "word": "5D",
+     "guess": "INDIAN"
     },
     {
-     "word": "7A",
-     "guess": "ABBAS"
+     "word": "6A",
+     "guess": "ENGLAND"
     },
     {
-     "word": "1D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "1A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 6
+   "words_solved": 4
   }
  ]
 }

@@ -15,6 +15,8 @@ from __future__ import annotations
 import math
 import re
 
+MIN_SENTENCE_MATCH = 0.45
+
 PERSONAS = {
     "sports_fan": {"topics": {"sports"}, "miss_limit": 3, "patience": 1.00},
     "entertainment_fan": {"topics": {"entertainment"}, "miss_limit": 4, "patience": 0.95},
@@ -120,6 +122,7 @@ def play(puzzle: dict, items: list[dict], persona_name: str) -> dict:
 
     while len(solved) < len(words) and not gave_up:
         best_pick = None
+        confidences: dict[str, float] = {}
         for wid, w in words.items():
             if wid in solved:
                 continue
@@ -154,7 +157,7 @@ def play(puzzle: dict, items: list[dict], persona_name: str) -> dict:
                 if (r, c) in board:
                     crossing[i] = board[(r, c)]
             cands = []
-            for tok in {t.upper() for t in _tokens(sentence) if 3 <= len(t) <= 9}:
+            for tok in {t.upper() for t in _content(sentence) if 3 <= len(t) <= 9}:
                 if tok.lower() in clue_tokens or not _fits(tok, crossing):
                     continue
                 if (wid, tok) in wrong_guesses:
@@ -166,13 +169,19 @@ def play(puzzle: dict, items: list[dict], persona_name: str) -> dict:
             top = cands[0][0]
             second = cands[1][0] if len(cands) > 1 else 0.0
             confidence = (match * 4.0) * (top + 0.9 * (top - second)) * persona["patience"]
+            confidences[wid] = confidence
+            # a guess needs the story to match the clue clearly, not just weakly
+            if match < MIN_SENTENCE_MATCH:
+                continue
             best_pick = max(best_pick or (0.0, None, None), (confidence, wid, cands[0][1]), key=lambda x: x[0])
 
         if not best_pick or best_pick[0] < 1.0:
             unsolved = [wid for wid in words if wid not in solved]
             if not unsolved:
                 break
-            attempts.append({"word": unsolved[0], "guess": ""})
+            # give up on the clue it can make least sense of, not an arbitrary one
+            wid = min(unsolved, key=lambda w: confidences.get(w, 0.0))
+            attempts.append({"word": wid, "guess": ""})
             streak += 1
             if streak >= persona["miss_limit"]:
                 gave_up = True

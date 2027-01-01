@@ -60,3 +60,22 @@ the closer one) would be honest and still "the creator improving itself".
 Also still open: clue grammar after masking, junk answers (PLEASE, AVERAGE,
 SPORT/SPORTS), beat mis-filing, and `_relax` can now push min_familiarity the wrong
 way - check the direction before relying on it.
+
+## 10:29 update: pushed
+
+Repo live at https://github.com/Aashik1701/news-crossword-engine (public, 2 commits,
+author Mohammed Aashik, no co-author tags). Pushed with a fine-grained token scoped to
+that one repo (Contents read/write), then revoked it; nothing stored in .git/config and
+no remote saved.
+
+News days cached: 2026-12-20, -22, -24, -26, -28, -29, -31. Still to fetch: 2027-01-02
+(on 3 Jan, for final-3).
+
+Next work, no push until the 3 Jan final run:
+1. Round 5 (28 Dec) ships 1/3/3 - the search cannot find a construction in band on that
+   day. Diagnose: is the pool of body-sourced answers too thin, or does the search need
+   more attempts / a wider easiness range?
+2. Clue grammar: masking still leaves phrases like "That would be an result for a Shah
+   Rukh". Rewrite around the gap.
+3. Junk answers still possible (PLEASE, AVERAGE, REGION/REGIONS).
+4. On 3 Jan: python3 run.py --final-days 2026-12-29,2026-12-31,2027-01-02, then push.

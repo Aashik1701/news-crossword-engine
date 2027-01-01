@@ -82,6 +82,47 @@ def _informative(text: str, n: int) -> str:
     return " ".join(words[i] for i in sorted(keep))
 
 
+ORPHAN_ARTICLE = re.compile(r"\b(?:a|an)\s+(?=[bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ])")
+DANGLING_END = re.compile(r"\b(?:a|an|the|of|for|to|in|on|at|by|with|from|and|or|as|is|was|are|were)\s*$", re.I)
+
+
+def _clean_gap(text: str) -> str:
+    """Tidy what masking the answer out left behind."""
+    text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    text = re.sub(r"\s+", " ", text)
+    text = re.sub(r"\s+'", "'", text)          # "Rukh 's" -> "Rukh's"
+    text = re.sub(r"'+", "'", text)
+    text = re.sub(r"^[A-Za-z]{1,2}\s+(?=[A-Z0-9])", "", text)  # "S 2027" -> "2027"
+    text = re.sub(r"\b(\w)'s\s+\1\b", r"\1", text)
+    text = ORPHAN_ARTICLE.sub("", text)
+    text = re.sub(r"\b(?:an|a)\s+(?=[aeiouAEIOU])", "an ", text)
+    text = re.sub(r"\s+([,.;:!?])", r"\1", text)
+    text = re.sub(r"\b(\w+)\s+\1\b", r"\1", text)  # "the the"
+    return text.strip(" ,;:-")
+
+
+def clue_quality(clue: str) -> float:
+    """Prefer clues that read like a sentence fragment and give enough to bite on."""
+    score = 0.0
+    words = clue.split()
+    score += min(len(words), 14) / 14.0
+    if DANGLING_END.search(clue):
+        score -= 0.6
+    if re.search(r"\b(?:a|an)\s+[bcdfghjklmnpqrstvwxyz]", clue, re.I):
+        score -= 0.3
+    if clue.count(",") > 2:
+        score -= 0.2
+    if len(clue) < 25:
+        score -= 0.4
+    if re.match(r"^(?:and|but|or|as|which|who|that)\b", clue, re.I):
+        score -= 0.3
+    if re.search(r"'\s", clue) or re.search(r"\s'", clue):
+        score -= 0.5
+    if re.search(r"\b(?:unable to|about to|going to)\s", clue, re.I):
+        score -= 0.4
+    return score
+
+
 def _valid(clue: str, answer: str) -> bool:
     flat = re.sub(r"[^a-z]", "", clue.lower())
     if answer.lower() in flat:
@@ -93,7 +134,7 @@ def make_clue(c: dict, policy: dict) -> str:
     answer = c["answer"]
     style = policy["clue_style"]
     outlet = c.get("outlet", "")
-    body_sents = [s for s in c.get("body_sentences", []) if answer.lower() in s.lower()]
+    body_sents = [s for s in c.get("body_sentences", []) if answer.lower() in s.lower()][:3]
     title = c["title"]
 
     tries: list[str] = []
@@ -103,28 +144,27 @@ def make_clue(c: dict, policy: dict) -> str:
             tries.append(_trim_words(_mask(_window(body_sents[0], answer, 11), answer), 11))
         tries.append(_trim_words(_mask(_window(title, answer, 8), answer), 8))
     elif style == "generous":
-        head = _trim_words(_mask(title, answer), 14)
-        tries.append(head)
+        # keep the whole headline so the story is easy to place
+        tries.append(_mask(title, answer))
         if body_sents:
-            tries.append(_trim_words(_mask(body_sents[0], answer), 18))
+            tries.append(_trim_words(_mask(body_sents[0], answer), 22))
     else:  # standard: the headline, answer removed
         tries.append(_trim_words(_mask(title, answer), 16))
         if body_sents:
             tries.append(_trim_words(_mask(body_sents[0], answer), 16))
 
+    scored = []
     for raw in tries:
-        clue = _tidy(raw, outlet)
+        clue = _tidy(_clean_gap(raw), outlet)
         if not clue:
             continue
         clue = clue[0].upper() + clue[1:]
-        if not clue.endswith(("?", "!", ".")):
-            clue += ""
         if _valid(clue, answer):
-            if style == "generous":
-                clue = f"{TOPIC_LABEL.get(c['topic'], 'World')}: {clue[0].lower() + clue[1:]}"
-                if not _valid(clue, answer):
-                    continue
-            return clue
+            scored.append((clue_quality(clue), clue))
+    if scored:
+        scored.sort(key=lambda x: -x[0])
+        clue = scored[0][1]
+        return clue
 
     # Last resort: keep the headline but drop the masked leftovers.
     fallback = _tidy(_trim_words(_mask(title, answer), 10), outlet)

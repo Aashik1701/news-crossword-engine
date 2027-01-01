@@ -2,52 +2,38 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-22",
  "grid": [
-  "S#JAMES#S",
-  "I##V####E",
-  "N##E#L##R",
-  "COUNCIL#I",
-  "E##G#N##E",
-  "##RESULTS",
-  "###R#X###",
-  "RUSSO####",
-  "#########"
+  "#C#######",
+  "DOOMSDAY#",
+  "#N######I",
+  "#T##ASTON",
+  "#I#R#P##D",
+  "#NEURAL#I",
+  "#U#S#I##A",
+  "#E#SINCE#",
+  "###O#####"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 1,
-   "answer": "SINCE",
-   "clue": "It's four years a winter World Cup in Qatar - what will Saudi Arabia be like?",
+   "col": 2,
+   "answer": "CONTINUE",
+   "clue": "We will to play fearless brand of cricket: Amol Muzumdar",
    "topic": "sports",
    "source": {
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "title": "We will continue to play a fearless brand of cricket: Amol Muzumdar",
+    "url": "https://www.bcci.tv/videos/s-we-will-continue-to-play-a-fearless-brand-of-cricket-amol-muzumdar-qjuo3n",
     "published_date": "2026-12-22"
    }
   },
   {
    "id": "2A",
    "direction": "across",
-   "row": 1,
-   "col": 3,
-   "answer": "JAMES",
-   "clue": "All-round Melie Kerr helps New Zealand complete ODI series whitewash",
-   "topic": "entertainment",
-   "source": {
-    "title": "All-round Melie Kerr helps New Zealand complete ODI series whitewash",
-    "url": "https://www.cricbuzz.com/cricket-news/141412/all-round-melie-kerr-helps-new-zealand-complete-odi-series-whitewash-cricbuzzcom",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 1,
-   "col": 4,
-   "answer": "AVENGERS",
-   "clue": "\u2018: Doomsday' Surpasses $1 Billion at the Global Box Office in Just Six Days",
+   "row": 2,
+   "col": 1,
+   "answer": "DOOMSDAY",
+   "clue": "Avengers:' Surpasses $1 Billion at the Global Box Office in Just Six Days",
    "topic": "entertainment",
    "source": {
     "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
@@ -56,44 +42,58 @@
    }
   },
   {
-   "id": "4D",
+   "id": "3D",
    "direction": "down",
-   "row": 1,
+   "row": 3,
    "col": 9,
-   "answer": "SERIES",
-   "clue": "Fans weigh new Harry Potter against JK Rowling's politics: \u2018I don't feel guilty",
+   "answer": "INDIA",
+   "clue": "Rolls-Royce has opened order books for the Spectre Series II",
    "topic": "entertainment",
    "source": {
-    "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
-    "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+    "title": "Rolls-Royce Spectre Series II now available to order in India",
+    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "ASTON",
+   "clue": "Fixture amendments for Premier League matches in February",
+   "topic": "sports",
+   "source": {
+    "title": "Fixture amendments for Premier League matches in February",
+    "url": "https://www.premierleague.com/en/news/4802615/fixture-amendments-for-premier-league-matches-in-february-2027",
     "published_date": "2026-12-22"
    }
   },
   {
    "id": "5D",
    "direction": "down",
-   "row": 3,
+   "row": 4,
    "col": 6,
-   "answer": "LINUX",
-   "clue": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
-   "topic": "current_affairs",
+   "answer": "SPAIN",
+   "clue": "Football in 2026: Major titles, awards and transfers as headline standout moments",
+   "topic": "sports",
    "source": {
-    "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
-    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+    "title": "Football in 2026: Major titles, awards and transfers as Spain headline standout moments",
+    "url": "https://www.olympics.com/en/news/football-2026-major-titles-awards-transfers-spain-headline-standout-moments",
     "published_date": "2026-12-22"
    }
   },
   {
-   "id": "6A",
-   "direction": "across",
-   "row": 4,
-   "col": 1,
-   "answer": "COUNCIL",
-   "clue": "FIFA confirms important updates on competitions and football development investment",
-   "topic": "sports",
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "RUSSO",
+   "clue": "I'd Never Seen an'Avengers' Movie. So I Started With'Doomsday",
+   "topic": "entertainment",
    "source": {
-    "title": "FIFA Council confirms important updates on competitions and football development investment",
-    "url": "https://www.oceaniafootball.com/fifa-council-confirms-important-updates-on-competitions-and-football-development-investment/",
+    "title": "I\u2019d Never Seen an \u2018Avengers\u2019 Movie. So I Started With \u2018Doomsday\u2019",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
     "published_date": "2026-12-22"
    }
   },
@@ -101,13 +101,13 @@
    "id": "7A",
    "direction": "across",
    "row": 6,
-   "col": 3,
-   "answer": "RESULTS",
-   "clue": "Day 7: 16th Hockey India Senior Women National Championship 2026",
-   "topic": "sports",
+   "col": 2,
+   "answer": "NEURAL",
+   "clue": "What's new in AI infrastructure and orchestration in December",
+   "topic": "current_affairs",
    "source": {
-    "title": "Day 7 Results: 16th Hockey India Senior Women National Championship 2026",
-    "url": "https://www.hockeyindia.org/news/day-7-results-16th-hockey-india-senior-women-national-championship-2026",
+    "title": "What\u2019s new in AI infrastructure and orchestration in December",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
     "published_date": "2026-12-22"
    }
   },
@@ -115,13 +115,13 @@
    "id": "8A",
    "direction": "across",
    "row": 8,
-   "col": 1,
-   "answer": "RUSSO",
-   "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office in Just Six Days",
-   "topic": "entertainment",
+   "col": 4,
+   "answer": "SINCE",
+   "clue": "It's four years winter World Cup in Qatar - what will Saudi Arabia be like?",
+   "topic": "sports",
    "source": {
-    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
-    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
     "published_date": "2026-12-22"
    }
   }
@@ -131,94 +131,74 @@
    "persona": "sports_fan",
    "attempts": [
     {
+     "word": "5D",
+     "guess": "SPAIN"
+    },
+    {
      "word": "2A",
-     "guess": "NEW"
-    },
-    {
-     "word": "7A",
-     "guess": "RESULTS"
-    },
-    {
-     "word": "6A",
-     "guess": "COUNCIL"
-    },
-    {
-     "word": "8A",
      "guess": "DOOMSDAY"
     },
     {
-     "word": "1D",
+     "word": "8A",
      "guess": "SINCE"
     },
     {
-     "word": "3D",
-     "guess": "AVENGERS"
+     "word": "1D",
+     "guess": "CONTINUE"
     },
     {
-     "word": "4D",
-     "guess": "SERIES"
-    },
-    {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 4
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
+     "word": "3D",
+     "guess": "INDIA"
+    },
+    {
      "word": "2A",
-     "guess": "NEW"
-    },
-    {
-     "word": "7A",
-     "guess": "RESULTS"
-    },
-    {
-     "word": "6A",
-     "guess": "COUNCIL"
-    },
-    {
-     "word": "8A",
      "guess": "DOOMSDAY"
     },
     {
-     "word": "3D",
-     "guess": "AVENGERS"
+     "word": "5D",
+     "guess": "SPAIN"
     },
     {
-     "word": "1D",
+     "word": "8A",
      "guess": "SINCE"
     },
     {
-     "word": "4D",
-     "guess": "SERIES"
+     "word": "1D",
+     "guess": "CONTINUE"
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     }
    ],
@@ -229,60 +209,48 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
+     "word": "5D",
+     "guess": "SPAIN"
+    },
+    {
      "word": "2A",
-     "guess": "NEW"
-    },
-    {
-     "word": "7A",
-     "guess": "RESULTS"
-    },
-    {
-     "word": "6A",
-     "guess": "COUNCIL"
-    },
-    {
-     "word": "8A",
      "guess": "DOOMSDAY"
     },
     {
-     "word": "3D",
-     "guess": "AVENGERS"
-    },
-    {
-     "word": "1D",
+     "word": "8A",
      "guess": "SINCE"
     },
     {
-     "word": "4D",
-     "guess": "SERIES"
+     "word": "1D",
+     "guess": "CONTINUE"
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "2A",
+     "word": "4A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 4
   }
  ]
 }

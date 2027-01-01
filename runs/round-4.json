@@ -2,52 +2,24 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-26",
  "grid": [
-  "DEEPIKA##",
-  "###A##N##",
-  "###D##A##",
-  "S#SUHANA#",
-  "C##K##D#S",
-  "EXPORT##T",
-  "N##N####E",
-  "E##ENERGY",
-  "########N"
+  "#B#######",
+  "MASSIVE##",
+  "#C#####K#",
+  "#K##FIGHT",
+  "#L#E#N#A#",
+  "#ABANDON#",
+  "#S#R#I#S#",
+  "KHAN#A###",
+  "###S#N###"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
-   "row": 1,
-   "col": 1,
-   "answer": "DEEPIKA",
-   "clue": "King' box office collection day 2: Shah Rukh Khan, Padukone, Abhishek Bachchan misses Rs 100 cro",
-   "topic": "entertainment",
-   "source": {
-    "title": "'King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan misses Rs 100 cro",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-2-live-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-expected-to-see-growth-on-christmas-after-rs-99-crore-opening-day/articleshow/137036036.cms",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "2D",
+   "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "PADUKONE",
-   "clue": "King' box office collection day 2: Shah Rukh Khan, Deepika, Abhishek Bachchan misses Rs 100",
-   "topic": "entertainment",
-   "source": {
-    "title": "'King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan misses Rs 100 cro",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-2-live-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-expected-to-see-growth-on-christmas-after-rs-99-crore-opening-day/articleshow/137036036.cms",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 1,
-   "col": 7,
-   "answer": "ANAND",
-   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+   "col": 2,
+   "answer": "BACKLASH",
+   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie after massive",
    "topic": "entertainment",
    "source": {
     "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
@@ -56,12 +28,40 @@
    }
   },
   {
-   "id": "4D",
-   "direction": "down",
-   "row": 4,
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
    "col": 1,
-   "answer": "SCENE",
-   "clue": "Legal Notice Over King Movie Fight Depicting Women as Maa Durga",
+   "answer": "MASSIVE",
+   "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie after backlash",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "KHANS",
+   "clue": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+   "topic": "sports",
+   "source": {
+    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "FIGHT",
+   "clue": "Legal Notice Over King Movie Scene Depicting Women as Maa Durga",
    "topic": "entertainment",
    "source": {
     "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
@@ -70,16 +70,16 @@
    }
   },
   {
-   "id": "5A",
-   "direction": "across",
+   "id": "5D",
+   "direction": "down",
    "row": 4,
-   "col": 3,
-   "answer": "SUHANA",
-   "clue": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
-   "topic": "entertainment",
+   "col": 6,
+   "answer": "INDIAN",
+   "clue": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+   "topic": "sports",
    "source": {
-    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
-    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
+    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
     "published_date": "2026-12-26"
    }
   },
@@ -87,13 +87,13 @@
    "id": "6D",
    "direction": "down",
    "row": 5,
-   "col": 9,
-   "answer": "STEYN",
-   "clue": "South Africa vs England cricket: Dale backs Proteas to win Test series 2-1 as he praises",
-   "topic": "sports",
+   "col": 4,
+   "answer": "EARNS",
+   "clue": "King box office collection Day 2: Shah Rukh Khan's film Rs 45 crore on Christmas, crosses Rs 188 cror",
+   "topic": "entertainment",
    "source": {
-    "title": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he praises Joe Root and Sonny Baker",
-    "url": "https://www.skysports.com/cricket/news/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
+    "title": "King box office collection Day 2: Shah Rukh Khan's film earns Rs 45 crore on Christmas, crosses Rs 188 cror...",
+    "url": "https://www.firstpost.com/lifestyle/king-box-office-collection-day-2-shah-rukh-khans-film-earns-rs-45-crore-on-christmas-crosses-rs-188-crore-worldwide-14069174.html",
     "published_date": "2026-12-26"
    }
   },
@@ -101,13 +101,13 @@
    "id": "7A",
    "direction": "across",
    "row": 6,
-   "col": 1,
-   "answer": "EXPORT",
-   "clue": "Closing Loopholes: How the US Congress Is Expanding Chip Controls",
+   "col": 2,
+   "answer": "ABANDON",
+   "clue": "Fear among doctors after AI found to medical advice as patients push back",
    "topic": "current_affairs",
    "source": {
-    "title": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls",
-    "url": "https://www.orfonline.org/research/closing-loopholes-how-the-us-congress-is-expanding-chip-export-controls",
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
     "published_date": "2026-12-26"
    }
   },
@@ -115,13 +115,13 @@
    "id": "8A",
    "direction": "across",
    "row": 8,
-   "col": 4,
-   "answer": "ENERGY",
-   "clue": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-   "topic": "current_affairs",
+   "col": 1,
+   "answer": "KHAN",
+   "clue": "King box office collection day 2: Shah Rukh film fails",
+   "topic": "entertainment",
    "source": {
-    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "title": "King box office collection day 2: Shah Rukh Khan film fails to touch \u20b9100 crore as Christmas doesn't boost momentum | Bollywood",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-2-shah-rukh-khan-suhana-khan-film-christmas-momentum-100-crore-siddharth-anand-pathaan-dhurandhar-dunki-jawan-101798186474713.html",
     "published_date": "2026-12-26"
    }
   }
@@ -131,32 +131,28 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5A",
-     "guess": "OVER"
-    },
-    {
-     "word": "1A",
-     "guess": "DEEPIKA"
-    },
-    {
-     "word": "2D",
-     "guess": "PADUKONE"
-    },
-    {
-     "word": "7A",
-     "guess": "EXPORT"
-    },
-    {
-     "word": "3D",
-     "guess": "AFTER"
-    },
-    {
-     "word": "4D",
-     "guess": "OVER"
+     "word": "4A",
+     "guess": "FIGHT"
     },
     {
      "word": "6D",
-     "guess": "STEYN"
+     "guess": "EARNS"
+    },
+    {
+     "word": "7A",
+     "guess": "ABANDON"
+    },
+    {
+     "word": "2A",
+     "guess": "MASSIVE"
+    },
+    {
+     "word": "8A",
+     "guess": "KHAN'S"
+    },
+    {
+     "word": "1D",
+     "guess": "BACKLASH"
     },
     {
      "word": "3D",
@@ -172,38 +168,34 @@
     }
    ],
    "gave_up": true,
-   "words_solved": 4
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "5A",
-     "guess": "OVER"
-    },
-    {
-     "word": "1A",
-     "guess": "DEEPIKA"
-    },
-    {
-     "word": "2D",
-     "guess": "PADUKONE"
-    },
-    {
-     "word": "3D",
-     "guess": "AFTER"
-    },
-    {
-     "word": "7A",
-     "guess": "EXPORT"
-    },
-    {
-     "word": "4D",
-     "guess": "OVER"
+     "word": "4A",
+     "guess": "FIGHT"
     },
     {
      "word": "6D",
-     "guess": "STEYN"
+     "guess": "EARNS"
+    },
+    {
+     "word": "2A",
+     "guess": "MASSIVE"
+    },
+    {
+     "word": "1D",
+     "guess": "BACKLASH"
+    },
+    {
+     "word": "8A",
+     "guess": "KHAN'S"
+    },
+    {
+     "word": "7A",
+     "guess": "ABANDON"
     },
     {
      "word": "3D",
@@ -223,38 +215,34 @@
     }
    ],
    "gave_up": true,
-   "words_solved": 4
+   "words_solved": 5
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "5A",
-     "guess": "OVER"
+     "word": "4A",
+     "guess": "FIGHT"
     },
     {
-     "word": "1A",
-     "guess": "DEEPIKA"
-    },
-    {
-     "word": "2D",
-     "guess": "PADUKONE"
+     "word": "2A",
+     "guess": "MASSIVE"
     },
     {
      "word": "7A",
-     "guess": "EXPORT"
-    },
-    {
-     "word": "3D",
-     "guess": "AFTER"
-    },
-    {
-     "word": "4D",
-     "guess": "OVER"
+     "guess": "ABANDON"
     },
     {
      "word": "6D",
-     "guess": "STEYN"
+     "guess": "EARNS"
+    },
+    {
+     "word": "8A",
+     "guess": "KHAN'S"
+    },
+    {
+     "word": "1D",
+     "guess": "BACKLASH"
     },
     {
      "word": "3D",
@@ -282,7 +270,7 @@
     }
    ],
    "gave_up": true,
-   "words_solved": 4
+   "words_solved": 5
   }
  ]
 }

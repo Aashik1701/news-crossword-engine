@@ -2,42 +2,28 @@
  "puzzle_id": "round-5",
  "news_date": "2026-12-28",
  "grid": [
-  "D#CRICKET",
-  "O#H######",
-  "OVERSEAS#",
-  "M#L####T#",
-  "S#S#D##A#",
-  "D#E#H##R#",
-  "ADALAT#D#",
-  "Y###K##O#",
-  "##ACADEMY"
+  "PUSH#####",
+  "##E#P####",
+  "##EARNS##",
+  "##S#O###M",
+  "####D#U#A",
+  "##BLUES#R",
+  "####C#D#V",
+  "####T###E",
+  "##ARSENAL"
  ],
  "words": [
   {
-   "id": "1D",
-   "direction": "down",
-   "row": 1,
-   "col": 1,
-   "answer": "DOOMSDAY",
-   "clue": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch a Movie Into the",
-   "topic": "entertainment",
-   "source": {
-    "title": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch a Movie Into the Stratosphere",
-    "url": "https://slate.com/culture/2026/12/project-hail-mary-ryan-gosling-movie-box-office-doomsday.html",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "2A",
+   "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 3,
-   "answer": "CRICKET",
-   "clue": "Sky Sports Podcast: England face uphill battle as South Africa dominate day three",
-   "topic": "sports",
+   "col": 1,
+   "answer": "PUSH",
+   "clue": "UAE Leads Middle East to Develop AI in Africa",
+   "topic": "current_affairs",
    "source": {
-    "title": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three",
-    "url": "https://www.skysports.com/cricket/video/13628130/sky-sports-cricket-podcast-england-face-uphill-battle-as-south-africa-dominate-day-three",
+    "title": "UAE Leads Middle East Push to Develop AI in Africa",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMnliVFFIb2tEYmF4Q3ZHTmRXeDFUcDBhaXpfX3FPYlpLQUowbDVIdjQtQTJoalFFZUF1ZUNrUTRvc1dwS2RudXA2MlZFSEJJQ0hNOG8zSWpidTZBVHc5cU44c0hIREh6d2cwajNpNUJhZ1BnQkdpZGt1U0ZuZw?oc=5",
     "published_date": "2026-12-28"
    }
   },
@@ -46,36 +32,50 @@
    "direction": "down",
    "row": 1,
    "col": 3,
-   "answer": "CHELSEA",
-   "clue": "Transfer window: How loans became big business for Premier League clubs",
-   "topic": "sports",
-   "source": {
-    "title": "Transfer window: How loans became big business for Premier League clubs",
-    "url": "https://www.bbc.com/sport/football/articles/c6gmr3140r9zo",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "3A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "OVERSEAS",
-   "clue": "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million and Rs 316 crore",
+   "answer": "SEES",
+   "clue": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film 45% Jump, Earns This Amount",
    "topic": "entertainment",
    "source": {
-    "title": "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million overseas and Rs 316 crore worldwide",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174",
+    "title": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
+    "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-53-ranbir-kapoors-film-scores-hat-trick-earns-this-amount-12519507",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "4D",
+   "id": "3D",
    "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "PRODUCTS",
+   "clue": "Companies Must Take Responsibility for the Safety of Their: Shri Ashwini Vaishnaw",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI Companies Must Take Responsibility for the Safety of Their Products: Shri Ashwini Vaishnaw",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
    "row": 3,
-   "col": 8,
-   "answer": "STARDOM",
-   "clue": "The Ryan Gosling Hit That Showed That Old-Fashioned Could Still Launch a Movie Into the Stratosphere",
+   "col": 3,
+   "answer": "EARNS",
+   "clue": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, This Amount",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
+    "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-53-ranbir-kapoors-film-scores-hat-trick-earns-this-amount-12519507",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "MARVEL",
+   "clue": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch Movie Into the",
    "topic": "entertainment",
    "source": {
     "title": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch a Movie Into the Stratosphere",
@@ -84,44 +84,44 @@
    }
   },
   {
-   "id": "5D",
+   "id": "6D",
    "direction": "down",
    "row": 5,
-   "col": 5,
-   "answer": "DHAKA",
-   "clue": "ICC Women's U19 T20 World Cup 2027 gets a grand launch in",
-   "topic": "sports",
+   "col": 7,
+   "answer": "USD",
+   "clue": "King Box Office Collections: Shah Rukh Khan starrer scores 12.60 million overseas and Rs 316 crore",
+   "topic": "entertainment",
    "source": {
-    "title": "ICC Women\u2019s U19 T20 World Cup 2027 gets a grand launch in Dhaka",
-    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-under-19-t20-world-cup-2027/videos/icc-women-s-u19-t20-world-cup-2027-gets-a-grand-launch-in-dhaka",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 7,
-   "col": 1,
-   "answer": "ADALAT",
-   "clue": "AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
-    "url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+    "title": "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million overseas and Rs 316 crore worldwide",
+    "url": "https://www.pinkvilla.com/entertainment/box-office/box-office-shah-rukh-khans-king-fetches-usd-12-50-million-overseas-grosses-rs-314-crore-worldwide-1407174",
     "published_date": "2026-12-28"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 9,
+   "row": 6,
    "col": 3,
-   "answer": "ACADEMY",
-   "clue": "Transfer window: How loans became big business for Premier League clubs",
+   "answer": "BLUES",
+   "clue": "McNulty's Premier League half-term report: How have teams fared so far?",
    "topic": "sports",
    "source": {
-    "title": "Transfer window: How loans became big business for Premier League clubs",
-    "url": "https://www.bbc.com/sport/football/articles/c6gmr3140r9zo",
+    "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+    "url": "https://www.bbc.com/sport/football/articles/c64gg9rz24pxo",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "ARSENAL",
+   "clue": "Predictability has come with reigning champions leading the way, pursued by Manchester City \u2013 whose league",
+   "topic": "sports",
+   "source": {
+    "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+    "url": "https://www.bbc.com/sport/football/articles/c64gg9rz24pxo",
     "published_date": "2026-12-28"
    }
   }
@@ -131,102 +131,134 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2A",
-     "guess": "CRICKET"
+     "word": "2D",
+     "guess": "SEES"
     },
     {
-     "word": "7A",
-     "guess": "FOR"
+     "word": "4A",
+     "guess": "EARNS"
     },
     {
-     "word": "1D",
-     "guess": "INTO"
+     "word": "1A",
+     "guess": "PUSH"
     },
     {
-     "word": "4D",
-     "guess": "INTO"
+     "word": "3D",
+     "guess": "PRODUCTS"
+    },
+    {
+     "word": "6D",
+     "guess": "USD"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 1
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "2A",
-     "guess": "CRICKET"
+     "word": "2D",
+     "guess": "SEES"
     },
     {
-     "word": "3A",
-     "guess": "OVERSEAS"
+     "word": "4A",
+     "guess": "EARNS"
     },
     {
-     "word": "4D",
-     "guess": "STARDOM"
+     "word": "1A",
+     "guess": "PUSH"
     },
     {
-     "word": "7A",
-     "guess": "FOR"
+     "word": "3D",
+     "guess": "PRODUCTS"
+    },
+    {
+     "word": "6D",
+     "guess": "USD"
     },
     {
      "word": "5D",
-     "guess": "WOMEN"
+     "guess": ""
     },
     {
-     "word": "6A",
-     "guess": "HAVE"
+     "word": "5D",
+     "guess": ""
     },
     {
-     "word": "1D",
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 3
+   "words_solved": 5
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "2A",
-     "guess": "CRICKET"
+     "word": "3D",
+     "guess": "PRODUCTS"
     },
     {
-     "word": "6A",
-     "guess": "ADALAT"
+     "word": "2D",
+     "guess": "SEES"
+    },
+    {
+     "word": "4A",
+     "guess": "EARNS"
+    },
+    {
+     "word": "1A",
+     "guess": "PUSH"
+    },
+    {
+     "word": "6D",
+     "guess": "USD"
     },
     {
      "word": "5D",
-     "guess": "DHAKA"
-    },
-    {
-     "word": "1D",
-     "guess": "THAT"
-    },
-    {
-     "word": "4D",
-     "guess": "THAT"
-    },
-    {
-     "word": "3A",
-     "guess": "AND"
-    },
-    {
-     "word": "1D",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "5D",
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 3
+   "words_solved": 5
   }
  ]
 }
