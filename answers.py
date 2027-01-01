@@ -266,6 +266,8 @@ def filter_for_policy(cands: list[dict], policy: dict) -> list[dict]:
             continue
         if policy.get("proper_only") and not c["proper"]:
             continue
+        if policy.get("exclude_common", True) and c.get("common"):
+            continue
         if not c["url"].startswith("http"):
             continue
         out.append(c)

@@ -2,108 +2,24 @@
  "puzzle_id": "final-1",
  "news_date": "2026-12-29",
  "grid": [
-  "##RAM####",
-  "#G#F#####",
-  "BOARD####",
-  "#S#I#I#H#",
-  "#A#CONWAY",
-  "#U#A#D#M#",
-  "#####I#A#",
-  "#####A#R#",
-  "#SPRINGER"
+  "#####R###",
+  "###BOARD#",
+  "##D##D###",
+  "#DEEPIKA#",
+  "L#S##O#L#",
+  "A#P####E#",
+  "BUILD##X#",
+  "S#T######",
+  "#MEDIA###"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
-   "row": 1,
-   "col": 3,
-   "answer": "RAM",
-   "clue": "Actor Ashutosh Rana halts'Hamare' show in Raipur over VIP hospitality row",
-   "topic": "entertainment",
-   "source": {
-    "title": "Actor Ashutosh Rana halts 'Hamare Ram' show in Raipur over VIP hospitality row",
-    "url": "https://www.newindianexpress.com/india/2026/Dec/29/actor-ashutosh-rana-halts-hamare-ram-show-in-raipur-over-vip-hospitality-row",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "2D",
+   "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "AFRICA",
-   "clue": "India U19 squad for T20 series against South announced",
-   "topic": "entertainment",
-   "source": {
-    "title": "India U19 squad for T20 series against South Africa announced",
-    "url": "https://www.bcci.tv/news/article/india-u19-squad-for-t20-series-against-south-africa-announced",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 2,
-   "col": 2,
-   "answer": "GOSAU",
-   "clue": "Mikaela Shiffrin wins slalom in for 111th World Cup victory and first of 2026-27 season",
-   "topic": "sports",
-   "source": {
-    "title": "Mikaela Shiffrin wins slalom in Gosau for 111th World Cup victory and first of 2026-27 season",
-    "url": "https://www.olympics.com/en/news/mikaela-shiffrin-wins-gosau-world-cup-slalom-results",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
-   "row": 3,
-   "col": 1,
-   "answer": "BOARD",
-   "clue": "We await their decision.\" The England and Wales Cricket was contacted by BBC Sport and made",
-   "topic": "sports",
-   "source": {
-    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-    "url": "https://www.bbc.com/sport/cricket/articles/cwvgge0d2jvpo",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 4,
    "col": 6,
-   "answer": "INDIAN",
-   "clue": "Coach of the Year: Sjoerd Marijne is back, women's hockey team is back",
-   "topic": "sports",
-   "source": {
-    "title": "Coach of the Year: Sjoerd Marijne is back, Indian women's hockey team is back",
-    "url": "https://www.espn.in/espn/story/_/id/50907809/espn-india-awards-2026-coach-year-sjoerd-marijne-back-indian-women-hockey-team-back",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "6D",
-   "direction": "down",
-   "row": 4,
-   "col": 8,
-   "answer": "HAMARE",
-   "clue": "Actor Ashutosh Rana halts' Ram' show in Raipur over VIP hospitality row",
-   "topic": "entertainment",
-   "source": {
-    "title": "Actor Ashutosh Rana halts 'Hamare Ram' show in Raipur over VIP hospitality row",
-    "url": "https://www.newindianexpress.com/india/2026/Dec/29/actor-ashutosh-rana-halts-hamare-ram-show-in-raipur-over-vip-hospitality-row",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "7A",
-   "direction": "across",
-   "row": 5,
-   "col": 4,
-   "answer": "CONWAY",
-   "clue": "Australia vs New Zealand LIVE: Third Test, day five, Melbourne",
+   "answer": "RADIO",
+   "clue": "Australia vs New Zealand LIVE: Third Test, day five, Melbourne - cricket score & commentary",
    "topic": "sports",
    "source": {
     "title": "Australia vs New Zealand LIVE: Third Test, day five, Melbourne - cricket score & radio commentary",
@@ -112,16 +28,100 @@
    }
   },
   {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "BOARD",
+   "clue": "We await their decision.\" The England and Wales Cricket was contacted by BBC Sport and made no comment",
+   "topic": "sports",
+   "source": {
+    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+    "url": "https://www.bbc.com/sport/cricket/articles/cwvgge0d2jvpo",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "DESPITE",
+   "clue": "AI raced ahead in 2026 doomsday warnings and opposition to data centers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "DEEPIKA",
+   "clue": "King' box office collection day 6 (LIVE): The Shah Rukh Khan, Padukone, Abhishek Bachchan starre",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' box office collection day 6 (LIVE): The Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan starre",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "ALEX",
+   "clue": "Badminton world champion Lanier embraces target on his back after historic 2026: \"It's challenge",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton world champion Alex Lanier embraces target on his back after historic 2026: “It’s a challenge”",
+    "url": "https://www.olympics.com/en/la28/news/badminton-world-champion-alex-lanier-reflects-2026-season-happy-progress",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "LABS",
+   "clue": "Get Ready for AI in Your Brain",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Get Ready for AI in Your Brain",
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "BUILD",
+   "clue": "AI will get cheaper to use, and pricier to, in 2027",
+   "topic": "current_affairs",
+   "source": {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ1Q5WVFwbGFrMHJpMXhWS01tTVNYMzFyeHBydC1WeTY0WFpJQmRsTDhnZEtQUERRdWhPY2l1MlpFOERaQjZRYmVtQkttRklUZjJ3WmJGYzhqaXBhRWxSeDdRTDJ4czRRU0gxNWJaanRDOVlSLVNSWmJINkRiQkJCSV9VcFpKdlNHS3RaYnNtVDZiY2ph?oc=5",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
    "id": "8A",
    "direction": "across",
    "row": 9,
    "col": 2,
-   "answer": "SPRINGER",
-   "clue": "Scholar withdraws book chapter after Nature AI row",
-   "topic": "current_affairs",
+   "answer": "MEDIA",
+   "clue": "The scene was ultimately removed from the film, as director Siddharth Anand confirmed the same on social",
+   "topic": "entertainment",
    "source": {
-    "title": "Scholar withdraws book chapter after Springer Nature AI row",
-    "url": "https://www.timeshighereducation.com/news/scholar-withdraws-book-chapter-after-springer-nature-ai-row",
+    "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+    "url": "https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece",
     "published_date": "2026-12-29"
    }
   }
@@ -131,43 +131,39 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "INDIAN"
-    },
-    {
-     "word": "3D",
-     "guess": "GOSAU"
-    },
-    {
-     "word": "2D",
-     "guess": "AFRICA"
-    },
-    {
-     "word": "8A",
-     "guess": "SPRINGER"
-    },
-    {
      "word": "4A",
+     "guess": "DEEPIKA"
+    },
+    {
+     "word": "5D",
+     "guess": "ALEX"
+    },
+    {
+     "word": "2A",
      "guess": "BOARD"
     },
     {
-     "word": "1A",
-     "guess": "RAM'"
+     "word": "1D",
+     "guess": "RADIO"
     },
     {
-     "word": "6D",
-     "guess": "HAMARE"
-    },
-    {
-     "word": "1A",
-     "guess": ""
+     "word": "3D",
+     "guess": "DESPITE"
     },
     {
      "word": "7A",
+     "guess": "BUILD"
+    },
+    {
+     "word": "6D",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
      "guess": ""
     }
    ],
@@ -178,98 +174,94 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
+     "word": "4A",
+     "guess": "DEEPIKA"
+    },
+    {
      "word": "5D",
-     "guess": "INDIAN"
-    },
-    {
-     "word": "2D",
-     "guess": "AFRICA"
-    },
-    {
-     "word": "3D",
-     "guess": "GOSAU"
+     "guess": "ALEX"
     },
     {
      "word": "8A",
-     "guess": "SPRINGER"
+     "guess": "MEDIA"
     },
     {
-     "word": "1A",
-     "guess": "RAM'"
+     "word": "1D",
+     "guess": "RADIO"
     },
     {
-     "word": "6D",
-     "guess": "HAMARE"
-    },
-    {
-     "word": "1A",
-     "guess": ""
-    },
-    {
-     "word": "4A",
-     "guess": ""
+     "word": "3D",
+     "guess": "DESPITE"
     },
     {
      "word": "7A",
+     "guess": "BUILD"
+    },
+    {
+     "word": "2A",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "3D",
-     "guess": "GOSAU"
+     "word": "4A",
+     "guess": "DEEPIKA"
     },
     {
      "word": "5D",
-     "guess": "INDIAN"
-    },
-    {
-     "word": "2D",
-     "guess": "AFRICA"
-    },
-    {
-     "word": "8A",
-     "guess": "SPRINGER"
-    },
-    {
-     "word": "1A",
-     "guess": "RAM'"
-    },
-    {
-     "word": "6D",
-     "guess": "HAMARE"
-    },
-    {
-     "word": "1A",
-     "guess": ""
-    },
-    {
-     "word": "4A",
-     "guess": ""
+     "guess": "ALEX"
     },
     {
      "word": "7A",
+     "guess": "BUILD"
+    },
+    {
+     "word": "3D",
+     "guess": "DESPITE"
+    },
+    {
+     "word": "1D",
+     "guess": "RADIO"
+    },
+    {
+     "word": "2A",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "6D",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "8A",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
      "guess": ""
     }
    ],

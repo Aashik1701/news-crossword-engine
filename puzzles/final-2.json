@@ -2,38 +2,66 @@
  "puzzle_id": "final-2",
  "news_date": "2026-12-31",
  "grid": [
-  "#########",
-  "BUDGET###",
-  "R#####K##",
-  "I##V##N##",
-  "T##ACROSS",
-  "A##A##W#M",
-  "IRANDU##I",
-  "N##A####T",
-  "#MUMBAI#H"
+  "#KAKINADA",
+  "H#######B",
+  "INDIA###D",
+  "N##N####U",
+  "D##D#S##L",
+  "I##I#M##L",
+  "##MAMITHA",
+  "###N#T##H",
+  "####KHAN#"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
-   "row": 2,
-   "col": 1,
-   "answer": "BUDGET",
-   "clue": "General Assembly adopts trimmed $3.39 billion for 2027",
-   "topic": "current_affairs",
+   "row": 1,
+   "col": 2,
+   "answer": "KAKINADA",
+   "clue": "Across 9 tracked regions, Telugu (2D) averaged 41.5% on Day 7; Warangal (74.3%) and (50.3%) were",
+   "topic": "entertainment",
    "source": {
-    "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-    "url": "https://news.un.org/en/story/2026/12/1169093",
+    "title": "Irandu Vaanam Box Office Collection Day 7",
+    "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_7",
     "published_date": "2026-12-31"
    }
   },
   {
-   "id": "1D",
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "ABDULLAH",
+   "clue": "Kashmir Chief Minister Omar said the avalanche struck GG Sheikh village in the mountainous Gurez Valley",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "3D",
    "direction": "down",
    "row": 2,
    "col": 1,
-   "answer": "BRITAIN",
-   "clue": "India, Great among direct qualifiers for 2028 Olympic cricket",
+   "answer": "HINDI",
+   "clue": "King is made on huge budget, probably the second biggest in Cinema after Ramayana, and",
+   "topic": "entertainment",
+   "source": {
+    "title": "Box Office Estimate Day 8: King hits Rs. 210 crores in 8 days; collects Rs. 9.75 cr. on Thursday",
+    "url": "https://www.bollywoodhungama.com/news/box-office-special-features/box-office-estimate-day-8-king-hits-rs-210-crores-in-8-days-collects-rs-9-75-cr-on-thursday/",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "INDIA",
+   "clue": "Great Britain among direct qualifiers for 2028 Olympic cricket",
    "topic": "sports",
    "source": {
     "title": "India, Great Britain among direct qualifiers for 2028 Olympic cricket",
@@ -42,54 +70,26 @@
    }
   },
   {
-   "id": "2D",
-   "direction": "down",
-   "row": 3,
-   "col": 7,
-   "answer": "KNOW",
-   "clue": "What to before giving personal AI agents access to your data or money",
-   "topic": "current_affairs",
-   "source": {
-    "title": "What to know before giving personal AI agents access to your data or money",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnFLVkRTNW0yOE9wUEdTZ3FFUkFxX0NSUUFvckpheEZkLVJZNVgxSDgtSXBYekw0WFhaVWJScTEyRzZ0MHBYU1JRVW1Td0gwWkw1WE93b1pRY3V4R3JrLV9kX0cteFIyU1BZcGU0ZmU0a0xlU2xGYVpydDBqUjR6THpkcVp2d9IBiwFBVV95cUxPY2NxVzhLUlhVb0ZrSzRmaDdKclFWVVZnYXJ0cjVQQlduaUNmYUYyOHlUTk1NNmhtalBoSm1uX1ZhTGxjQTVzOHZiSjA0Zk11bFdQazVqN3J6SVoxUjRuUXV2UGFXNHl0S3V6WkF1OVJ6TUs5QnRuUEZscVlKNmNiemY4T3FTanhqN3Fj?oc=5",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 4,
-   "col": 4,
-   "answer": "VAANAM",
-   "clue": "Irandu box office collection day 7: Vishnu Vishal and Mamitha",
-   "topic": "entertainment",
-   "source": {
-    "title": "Irandu Vaanam box office collection day 7: Vishnu Vishal and Mamitha Baiju-starrer beats lifetime haul of Youth, crosses ₹65 crore | Hindustan Times",
-    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/irandu-vaanam-box-office-collection-day-7-vishnu-vishal-and-mamitha-baiju-starrer-beats-lifetime-haul-of-youth-crosses-65-crore-101798733829973.html",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
-   "id": "4A",
-   "direction": "across",
-   "row": 5,
-   "col": 4,
-   "answer": "ACROSS",
-   "clue": "Cricket at LA28 will see the six teams divided into two groups of three the men's and women's events",
-   "topic": "sports",
-   "source": {
-    "title": "Olympic Games: USA among five teams confirmed for LA28 men’s cricket event",
-    "url": "https://www.cricbuzz.com/cricket-news/141486/olympic-games-usa-among-five-teams-confirmed-for-la28-men%E2%80%99s-cricket-event",
-    "published_date": "2026-12-31"
-   }
-  },
-  {
    "id": "5D",
    "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "INDIAN",
+   "clue": "Protests rock city over'AI-generated exam paper",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1FIdW1uU3NRc2xTM1p5dWhVVFVLbVhVQ1dGdng0N2hTaWxlRU9DM3dZR0xlOVhnR0lUV2tiZ09yVHpGUTN1OUdZeDk3SExaLWVmQi1hUU5NZVN6OHNwTnlNZnYtOVdMWW9fWHQ4THEwdFFJYXYxekI4N2JJZmtjSFZ5NUtBVUxPWnZnd25pRm9CTUVBM0tzZEM3c05BczhBZXfSAacBQVVfeXFMUFVHS2s3NUx2eEZJbzlHazFPa3U2Rng3bmdHWFlBVXNjTDRMMWpVY1F6ZWc0OTlTVlZXVjdjTjRaa1NUeXVpLW9STlU5RW5NRkx4aXo0SnFyY2tSLThjaHRQMUZ1cWpTWjFpZFlraWhlZmtFM2dBTDVyRlpRQUlTMUVjZmIzc3hYRDdoanlhczNMYUdnRGNvZVpIWmZGRWdJNGV3UmhtUTA?oc=5",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
    "row": 5,
-   "col": 9,
+   "col": 6,
    "answer": "SMITH",
-   "clue": "Ice hockey fans 'unable to see the goal' at Glasgow",
+   "clue": "The Clan's chief executive Russell previously told BBC Scotland News the Clan sold out 27 of",
    "topic": "sports",
    "source": {
     "title": "Ice hockey fans 'unable to see the goal' at Glasgow Clan's first Hydro game",
@@ -98,12 +98,12 @@
    }
   },
   {
-   "id": "6A",
+   "id": "7A",
    "direction": "across",
    "row": 7,
-   "col": 1,
-   "answer": "IRANDU",
-   "clue": "Vaanam box office collection day 7: Vishnu Vishal and Mamitha",
+   "col": 3,
+   "answer": "MAMITHA",
+   "clue": "Irandu Vaanam box office collection day 7: Vishnu Vishal and Baiju-starrer beats lifetime haul of Youth",
    "topic": "entertainment",
    "source": {
     "title": "Irandu Vaanam box office collection day 7: Vishnu Vishal and Mamitha Baiju-starrer beats lifetime haul of Youth, crosses ₹65 crore | Hindustan Times",
@@ -112,16 +112,16 @@
    }
   },
   {
-   "id": "7A",
+   "id": "8A",
    "direction": "across",
    "row": 9,
-   "col": 2,
-   "answer": "MUMBAI",
-   "clue": "Sunit Jangir · 31 Dec 2026, 11:13 AM IST, December 31, 2026: Indian cinema is set to conclude historic",
+   "col": 5,
+   "answer": "KHAN",
+   "clue": "King' box office collection day 8: The Shah Rukh, Deepika Padukone, Abhishek Bachchan starrer touch",
    "topic": "entertainment",
    "source": {
-    "title": "Irandu Vaanam Box Office Collection Day 7",
-    "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_7",
+    "title": "'King' box office collection day 8: The Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan starrer touch",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-day-8-live-shah-rukh-khans-film-crosses-rs-210-crore-in-first-week-falls-behind-jawan-and-pathaan/articleshow/137193639.cms",
     "published_date": "2026-12-31"
    }
   }
@@ -131,90 +131,82 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "BRITAIN"
-    },
-    {
-     "word": "3D",
-     "guess": "VAANAM"
-    },
-    {
-     "word": "2D",
-     "guess": "KNOW"
-    },
-    {
-     "word": "1A",
-     "guess": "BUDGET"
-    },
-    {
-     "word": "5D",
-     "guess": "HYDRO"
-    },
-    {
-     "word": "6A",
-     "guess": "IRANDU"
+     "word": "8A",
+     "guess": "KHAN"
     },
     {
      "word": "4A",
-     "guess": "ACROSS"
+     "guess": "INDIA"
     },
     {
      "word": "5D",
-     "guess": ""
+     "guess": "INDIAN"
     },
     {
      "word": "7A",
+     "guess": "MAMITHA"
+    },
+    {
+     "word": "6D",
+     "guess": "SMITH"
+    },
+    {
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 6
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "BRITAIN"
+     "word": "8A",
+     "guess": "KHAN"
     },
     {
-     "word": "3D",
-     "guess": "VAANAM"
-    },
-    {
-     "word": "6A",
-     "guess": "IRANDU"
-    },
-    {
-     "word": "2D",
-     "guess": "KNOW"
-    },
-    {
-     "word": "1A",
-     "guess": "BUDGET"
+     "word": "5D",
+     "guess": "INDIAN"
     },
     {
      "word": "7A",
-     "guess": "MUMBAI"
-    },
-    {
-     "word": "5D",
-     "guess": "HYDRO"
+     "guess": "MAMITHA"
     },
     {
      "word": "4A",
+     "guess": "INDIA"
+    },
+    {
+     "word": "1A",
+     "guess": "KAKINADA"
+    },
+    {
+     "word": "3D",
+     "guess": "HINDI"
+    },
+    {
+     "word": "2D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "6D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
      "guess": ""
     }
    ],
@@ -225,51 +217,47 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "BRITAIN"
-    },
-    {
-     "word": "3D",
-     "guess": "VAANAM"
-    },
-    {
-     "word": "2D",
-     "guess": "KNOW"
-    },
-    {
-     "word": "1A",
-     "guess": "BUDGET"
+     "word": "8A",
+     "guess": "KHAN"
     },
     {
      "word": "5D",
-     "guess": "HYDRO"
-    },
-    {
-     "word": "6A",
-     "guess": "IRANDU"
-    },
-    {
-     "word": "4A",
-     "guess": ""
-    },
-    {
-     "word": "5D",
-     "guess": ""
+     "guess": "INDIAN"
     },
     {
      "word": "7A",
-     "guess": ""
+     "guess": "MAMITHA"
     },
     {
      "word": "4A",
+     "guess": "INDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "ABDULLAH"
+    },
+    {
+     "word": "6D",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "1A",
      "guess": ""
     },
     {
-     "word": "4A",
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
      "guess": ""
     }
    ],

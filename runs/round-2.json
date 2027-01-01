@@ -2,22 +2,106 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-22",
  "grid": [
-  "#####G###",
-  "I##HARRY#",
-  "N#M##E###",
-  "D#ORDER##",
-  "I#M##N###",
-  "AGENT####",
-  "##N##P###",
-  "##T##E###",
-  "##SUPREME"
+  "#########",
+  "S#BADGE##",
+  "P#L#####A",
+  "ARABIA##G",
+  "N#C##F##E",
+  "I#K#GREEN",
+  "S####I##T",
+  "H####C###",
+  "##LEGAL##"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
-   "row": 1,
+   "row": 2,
+   "col": 1,
+   "answer": "SPANISH",
+   "clue": "Supreme Court upholds ex-football chief Rubiales'kiss' conviction",
+   "topic": "sports",
+   "source": {
+    "title": "Spanish Supreme Court upholds ex-football chief Rubiales \u2018kiss\u2019 conviction",
+    "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "BADGE",
+   "clue": "Alongside the standard Spectre Series II, Rolls-Royce India is accepting orders for its sportier Black version",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rolls-Royce Spectre Series II now available to order in India",
+    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "BLACK",
+   "clue": "While I've never watched an \"Avengers\" film or any of the Disney+ shows, I have seen",
+   "topic": "entertainment",
+   "source": {
+    "title": "I\u2019d Never Seen an \u2018Avengers\u2019 Movie. So I Started With \u2018Doomsday\u2019",
+    "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "AGENT",
+   "clue": "This post explains how skills work, how the fake ones were made to look popular, what",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
+    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "ARABIA",
+   "clue": "It's four years since winter World Cup in Qatar - what will Saudi be like?",
+   "topic": "sports",
+   "source": {
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
    "col": 6,
+   "answer": "AFRICA",
+   "clue": "Davechand grew up under apartheid in South, in an area designated for Indians",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
+    "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
    "answer": "GREEN",
    "clue": "MIT engineers use AI to reduce wear and tear in hydrogen production",
    "topic": "current_affairs",
@@ -28,96 +112,12 @@
    }
   },
   {
-   "id": "2D",
-   "direction": "down",
-   "row": 2,
-   "col": 1,
-   "answer": "INDIA",
-   "clue": "Rolls-Royce has opened order books for the Spectre Series II",
-   "topic": "entertainment",
-   "source": {
-    "title": "Rolls-Royce Spectre Series II now available to order in India",
-    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "3A",
-   "direction": "across",
-   "row": 2,
-   "col": 4,
-   "answer": "HARRY",
-   "clue": "Fans weigh new Potter series against JK Rowling's politics:'I don't feel guilty",
-   "topic": "entertainment",
-   "source": {
-    "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
-    "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 3,
-   "col": 3,
-   "answer": "MOMENTS",
-   "clue": "Football in 2026: Major titles, awards and transfers as Spain headline standout",
-   "topic": "sports",
-   "source": {
-    "title": "Football in 2026: Major titles, awards and transfers as Spain headline standout moments",
-    "url": "https://www.olympics.com/en/news/football-2026-major-titles-awards-transfers-spain-headline-standout-moments",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "5A",
-   "direction": "across",
-   "row": 4,
-   "col": 3,
-   "answer": "ORDER",
-   "clue": "Rolls-Royce Spectre Series II now available to in India",
-   "topic": "entertainment",
-   "source": {
-    "title": "Rolls-Royce Spectre Series II now available to order in India",
-    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 6,
-   "col": 1,
-   "answer": "AGENT",
-   "clue": "Fake AI Skills Topped skills.sh and Dropped Windows Infostealer",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
-    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "7D",
-   "direction": "down",
-   "row": 7,
-   "col": 6,
-   "answer": "PER",
-   "clue": "Across his 52 Tests, Bradman scored 6,996 Test runs at an average of 134.5 runs Test appearance",
-   "topic": "sports",
-   "source": {
-    "title": "Cricket trivia: Who averages the most runs per Test in men's cricket?",
-    "url": "https://www.bbc.com/sport/cricket/articles/cw1mm9prxg14o",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "8A",
+   "id": "7A",
    "direction": "across",
    "row": 9,
    "col": 3,
-   "answer": "SUPREME",
-   "clue": "Fans weigh new Harry Potter series against JK Rowling's politics",
+   "answer": "LEGAL",
+   "clue": "Rowling's activism has since expanded into political and campaigns in the UK",
    "topic": "entertainment",
    "source": {
     "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
@@ -131,86 +131,74 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "6A",
-     "guess": "AGENT"
-    },
-    {
-     "word": "4D",
-     "guess": "MOMENTS"
-    },
-    {
-     "word": "7D",
-     "guess": "PER"
+     "word": "4A",
+     "guess": "ARABIA"
     },
     {
      "word": "1D",
+     "guess": "SPANISH"
+    },
+    {
+     "word": "6A",
      "guess": "GREEN"
     },
     {
-     "word": "3A",
-     "guess": "HARRY"
-    },
-    {
-     "word": "5A",
-     "guess": "ORDER"
-    },
-    {
-     "word": "8A",
+     "word": "5D",
      "guess": ""
     },
     {
-     "word": "2D",
+     "word": "7A",
      "guess": ""
     },
     {
-     "word": "8A",
+     "word": "2A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 6
+   "words_solved": 3
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "INDIA"
+     "word": "4A",
+     "guess": "ARABIA"
+    },
+    {
+     "word": "5D",
+     "guess": "AFRICA"
+    },
+    {
+     "word": "2A",
+     "guess": "BADGE"
     },
     {
      "word": "6A",
-     "guess": "AGENT"
-    },
-    {
-     "word": "1D",
      "guess": "GREEN"
     },
     {
-     "word": "3A",
-     "guess": "HARRY"
+     "word": "1D",
+     "guess": "SPANISH"
     },
     {
-     "word": "5A",
-     "guess": "ORDER"
+     "word": "7A",
+     "guess": "LEGAL"
     },
     {
-     "word": "4D",
-     "guess": "MOMENTS"
-    },
-    {
-     "word": "8A",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "7D",
+     "word": "2D",
      "guess": ""
     },
     {
-     "word": "8A",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "8A",
+     "word": "3D",
      "guess": ""
     }
    ],
@@ -221,56 +209,44 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "6A",
-     "guess": "AGENT"
+     "word": "4A",
+     "guess": "ARABIA"
     },
     {
-     "word": "1D",
+     "word": "6A",
      "guess": "GREEN"
     },
     {
-     "word": "3A",
-     "guess": "HARRY"
+     "word": "1D",
+     "guess": "SPANISH"
     },
     {
-     "word": "8A",
-     "guess": "ROWLING"
+     "word": "3D",
+     "guess": "OWN"
     },
     {
-     "word": "4D",
-     "guess": "MOMENTS"
-    },
-    {
-     "word": "5A",
-     "guess": "ORDER"
-    },
-    {
-     "word": "8A",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "7D",
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
      "guess": ""
     },
     {
      "word": "2D",
      "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
-    },
-    {
-     "word": "8A",
-     "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 3
   }
  ]
 }

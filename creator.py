@@ -51,6 +51,7 @@ def policy_from_easiness(e: float) -> dict:
     e = max(0.0, min(0.8, e))
     style = "terse" if e < 0.34 else ("standard" if e < 0.67 else "generous")
     return {
+        "exclude_common": True,
         "easiness": round(e, 3),
         "answer_source": "mixed",
         "headline_bias": round(e, 3),
@@ -173,6 +174,9 @@ def build_puzzle(day: dict, policy: dict, rng: random.Random, puzzle_id: str):
         if time.time() - started > 6:
             return None, last_err or "build timed out"
         pool = answers.select_answers(cands, policy, rng, size=80)
+        if len(pool) < 40 and policy.get("exclude_common", True):
+            policy = dict(policy, exclude_common=False)   # too few names today; allow common nouns
+            pool = answers.select_answers(cands, policy, rng, size=80)
         if len(pool) < 40:
             policy = _relax(policy)
             last_err = "answer pool too small for this policy"

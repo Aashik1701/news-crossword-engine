@@ -2,63 +2,21 @@
  "puzzle_id": "round-4",
  "news_date": "2026-12-26",
  "grid": [
-  "###PUBLIC",
-  "###R####H",
-  "A##O##S#I",
-  "BRITISH#P",
-  "A##E##A##",
-  "N##SPORT#",
-  "D##T##J##",
-  "O##SUHANA",
-  "N#####H##"
+  "ABANDON#N",
+  "F##V####A",
+  "R##INDIAN",
+  "I##D####D",
+  "C##I#I##Y",
+  "A#EARNS##",
+  "#####D###",
+  "#####I###",
+  "##PUJA###"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 4,
-   "answer": "PUBLIC",
-   "clue": "Western opinion towards AI defined by distrust, survey finds",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Western public opinion towards AI defined by distrust, survey finds",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "1D",
-   "direction": "down",
-   "row": 1,
-   "col": 4,
-   "answer": "PROTESTS",
-   "clue": "2026:, viral one-liners and cricket - what got India talking this year",
-   "topic": "sports",
-   "source": {
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 9,
-   "answer": "CHIP",
-   "clue": "Closing Loopholes: How the US Congress Is Expanding Export Controls",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls",
-    "url": "https://www.orfonline.org/research/closing-loopholes-how-the-us-congress-is-expanding-chip-export-controls",
-    "published_date": "2026-12-26"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 3,
    "col": 1,
    "answer": "ABANDON",
    "clue": "Fear among doctors after AI found to medical advice as patients push back",
@@ -70,26 +28,40 @@
    }
   },
   {
-   "id": "4D",
+   "id": "1D",
    "direction": "down",
-   "row": 3,
-   "col": 7,
-   "answer": "SHARJAH",
-   "clue": "18th Match (D/N), Afghanistan Premier League at, Jan 18 2027",
+   "row": 1,
+   "col": 1,
+   "answer": "AFRICA",
+   "clue": "South vs England cricket: Dale Steyn backs Proteas to win",
    "topic": "sports",
    "source": {
-    "title": "18th Match (D/N), Afghanistan Premier League at Sharjah, Jan 18 2027",
-    "url": "https://www.espn.com/cricket/series/18936/statistics/1565868/kabul-apl-vs-nangarhar-18th-match-afghanistan-premier-league-2026-27",
+    "title": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he praises Joe Root and Sonny Baker",
+    "url": "https://www.skysports.com/cricket/news/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
     "published_date": "2026-12-26"
    }
   },
   {
-   "id": "5A",
-   "direction": "across",
-   "row": 4,
-   "col": 1,
-   "answer": "BRITISH",
-   "clue": "This is about fairness, making sure everyone plays by the rules so that consumers come first",
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "NVIDIA",
+   "clue": "Closing Loopholes: How the US Congress Is Expanding Chip Export",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls",
+    "url": "https://www.orfonline.org/research/closing-loopholes-how-the-us-congress-is-expanding-chip-export-controls",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "NANDY",
+   "clue": "Unregulated gambling firms to be banned from sponsoring Premier League",
    "topic": "sports",
    "source": {
     "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
@@ -98,12 +70,12 @@
    }
   },
   {
-   "id": "6A",
+   "id": "4A",
    "direction": "across",
-   "row": 6,
+   "row": 3,
    "col": 4,
-   "answer": "SPORT",
-   "clue": "2026: Protests, viral one-liners and cricket - what got India",
+   "answer": "INDIAN",
+   "clue": "Here are some of the memes, personalities and moments that defined the internet this year",
    "topic": "sports",
    "source": {
     "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
@@ -112,16 +84,44 @@
    }
   },
   {
-   "id": "7A",
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "INDIA",
+   "clue": "2026: Protests, viral one-liners and cricket - what got talking this year",
+   "topic": "sports",
+   "source": {
+    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
+    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
    "direction": "across",
-   "row": 8,
-   "col": 4,
-   "answer": "SUHANA",
-   "clue": "The film, directed by Siddharth Anand and starring Shah Rukh Khan and Khan, was released in",
+   "row": 6,
+   "col": 3,
+   "answer": "EARNS",
+   "clue": "King box office collection Day 2: Shah Rukh Khan's film Rs 45 crore on Christmas, crosses Rs 188 cror",
    "topic": "entertainment",
    "source": {
-    "title": "Legal Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
-    "url": "https://thebarbulletin.com/king-movie-legal-notice-maa-durga-fight-scene-controversy/",
+    "title": "King box office collection Day 2: Shah Rukh Khan's film earns Rs 45 crore on Christmas, crosses Rs 188 cror...",
+    "url": "https://www.firstpost.com/lifestyle/king-box-office-collection-day-2-shah-rukh-khans-film-earns-rs-45-crore-on-christmas-crosses-rs-188-crore-worldwide-14069174.html",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "PUJA",
+   "clue": "According to sources, the original action sequence was set inside Durga pandal",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
     "published_date": "2026-12-26"
    }
   }
@@ -131,35 +131,39 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "4D",
-     "guess": "SHARJAH"
+     "word": "5D",
+     "guess": "INDIA"
     },
     {
      "word": "2D",
-     "guess": "CHIP"
+     "guess": "CONTROLS"
     },
     {
-     "word": "1D",
-     "guess": "PROTESTS"
-    },
-    {
-     "word": "3D",
-     "guess": "ABANDON"
-    },
-    {
-     "word": "1A",
-     "guess": "PUBLIC"
+     "word": "4A",
+     "guess": "INDIAN"
     },
     {
      "word": "6A",
+     "guess": "EARNS"
+    },
+    {
+     "word": "1A",
+     "guess": "ABANDON"
+    },
+    {
+     "word": "1D",
+     "guess": "AFRICA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     },
     {
      "word": "7A",
-     "guess": ""
-    },
-    {
-     "word": "5A",
      "guess": ""
     }
    ],
@@ -170,99 +174,99 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "CHIP"
-    },
-    {
-     "word": "4D",
-     "guess": "SHARJAH"
-    },
-    {
-     "word": "1D",
-     "guess": "PROTESTS"
-    },
-    {
      "word": "7A",
-     "guess": "SUHANA"
+     "guess": "PUJA"
+    },
+    {
+     "word": "5D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "CONTROLS"
+    },
+    {
+     "word": "6A",
+     "guess": "EARNS"
     },
     {
      "word": "1A",
-     "guess": "PUBLIC"
-    },
-    {
-     "word": "3D",
      "guess": "ABANDON"
-    },
-    {
-     "word": "6A",
-     "guess": ""
-    },
-    {
-     "word": "5A",
-     "guess": ""
-    },
-    {
-     "word": "6A",
-     "guess": ""
-    },
-    {
-     "word": "6A",
-     "guess": ""
-    }
-   ],
-   "gave_up": true,
-   "words_solved": 6
-  },
-  {
-   "persona": "current_affairs_fan",
-   "attempts": [
-    {
-     "word": "2D",
-     "guess": "CHIP"
-    },
-    {
-     "word": "4D",
-     "guess": "SHARJAH"
     },
     {
      "word": "1D",
-     "guess": "PROTESTS"
-    },
-    {
-     "word": "1A",
-     "guess": "PUBLIC"
+     "guess": "AFRICA"
     },
     {
      "word": "3D",
-     "guess": "ABANDON"
+     "guess": "CLUBS"
     },
     {
-     "word": "5A",
+     "word": "2D",
      "guess": ""
     },
     {
-     "word": "6A",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "7A",
-     "guess": ""
-    },
-    {
-     "word": "5A",
-     "guess": ""
-    },
-    {
-     "word": "5A",
-     "guess": ""
-    },
-    {
-     "word": "5A",
+     "word": "4A",
      "guess": ""
     }
    ],
    "gave_up": true,
    "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "2D",
+     "guess": "CONTROLS"
+    },
+    {
+     "word": "1A",
+     "guess": "ABANDON"
+    },
+    {
+     "word": "1D",
+     "guess": "AFRICA"
+    },
+    {
+     "word": "6A",
+     "guess": "EARNS"
+    },
+    {
+     "word": "3D",
+     "guess": "CLUBS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
   }
  ]
 }
