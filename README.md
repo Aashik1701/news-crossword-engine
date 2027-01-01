@@ -80,3 +80,4 @@ evidence the model learns from.
     puzzles/final-*.json       the three final puzzles
     runs/                      the improvement log and every training round
     WRITEUP.md                 one page: choices, results, limits
+    DEFENCE.md                 plain explainer for a walkthrough, with code pointers

@@ -173,3 +173,18 @@ Current: rounds 5/5/5, 6/6/5, 5/6/5, 5/5/4, 5/5/6; finals 6/6/5, 5/6/5.
     python3 check_puzzle.py puzzles/final-*.json
     git commit; push with the kept token; then revoke the token and delete
     /workspace/.credentials/github-crossword-token.
+
+## 12:00 - write-up and reproducibility done
+
+Pushed ea15e87. WRITEUP.md is the final engineer's account with the results table written
+by run.py. README documents the offline/--fetch behaviour and that runs are
+machine-independent.
+
+Reproducibility verified from a fresh clone of the public repo: python3 run.py, 97s, same
+numbers as the committed log, git status empty (byte-identical files).
+
+Budgets are attempt counts now, not wall-clock, so a slower machine cannot change the
+puzzles. This mattered: the earlier time-based guards made runs non-deterministic.
+
+Remaining: evening rehearsal (18:00 wake), Sunday 06:30 production run with 2 Jan news,
+push, revoke token, delete /workspace/.credentials/github-crossword-token.
