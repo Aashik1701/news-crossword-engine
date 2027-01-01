@@ -2,24 +2,38 @@
  "puzzle_id": "round-1",
  "news_date": "2026-12-20",
  "grid": [
-  "#####RANA",
-  "#####E###",
-  "#TENNIS##",
-  "##N##N#A#",
-  "##G#F##G#",
-  "#PLEAS#R#",
-  "##A#R##E#",
-  "#ENDGAME#",
-  "##D#O####"
+  "####D####",
+  "ACADEMY##",
+  "R###F###R",
+  "S##MEXICO",
+  "E###A###B",
+  "N###TWICE",
+  "ACT#####R",
+  "L#####SIT",
+  "#########"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
+   "id": "1D",
+   "direction": "down",
    "row": 1,
-   "col": 6,
-   "answer": "RANA",
-   "clue": "Bangladesh quick Nahid is set for return to competitive cricket, after passing fitness test",
+   "col": 5,
+   "answer": "DEFEAT",
+   "clue": "Man Utd slump to bottom of Premier League after at Arsenal",
+   "topic": "sports",
+   "source": {
+    "title": "Man Utd slump to bottom of Premier League after defeat at Arsenal",
+    "url": "https://www.afp.com/en/man-utd-slump-bottom-premier-league-after-defeat-arsenal",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "ACADEMY",
+   "clue": "Fit-again Nahid Rana cleared for return to competitive cricket",
    "topic": "sports",
    "source": {
     "title": "Fit-again Nahid Rana cleared for return to competitive cricket",
@@ -28,30 +42,16 @@
    }
   },
   {
-   "id": "1D",
+   "id": "2D",
    "direction": "down",
-   "row": 1,
-   "col": 6,
-   "answer": "REIN",
-   "clue": "The Pleas to In AI Keep Coming. No One Can Agree on How",
-   "topic": "current_affairs",
-   "source": {
-    "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
-    "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-    "published_date": "2026-12-20"
-   }
-  },
-  {
-   "id": "2A",
-   "direction": "across",
-   "row": 3,
-   "col": 2,
-   "answer": "TENNIS",
-   "clue": "Stan Wawrinka: Andy Murray pays tribute to former rival's'amazing' career after farewell match also featuring",
+   "row": 2,
+   "col": 1,
+   "answer": "ARSENAL",
+   "clue": "Man Utd slump to bottom of Premier League after defeat at",
    "topic": "sports",
    "source": {
-    "title": "Stan Wawrinka: Andy Murray pays tribute to former tennis rival's 'amazing' career after farewell match also featuring Roger Federer",
-    "url": "https://www.skysports.com/tennis/news/13626016/stan-wawrinka-andy-murray-pays-tribute-to-former-tennis-rivals-amazing-career-after-farewell-match-also-featuring-roger-federer",
+    "title": "Man Utd slump to bottom of Premier League after defeat at Arsenal",
+    "url": "https://www.afp.com/en/man-utd-slump-bottom-premier-league-after-defeat-arsenal",
     "published_date": "2026-12-20"
    }
   },
@@ -59,55 +59,55 @@
    "id": "3D",
    "direction": "down",
    "row": 3,
-   "col": 3,
-   "answer": "ENGLAND",
-   "clue": "The Cricket Briefing: complete emphatic win, but will South Africa spy reasons for optimism? - The",
+   "col": 9,
+   "answer": "ROBERT",
+   "clue": "Meanwhile Downey Jr. returned not as Iron Man, who dies in \"Endgame,\" but as the villain Dr",
+   "topic": "entertainment",
+   "source": {
+    "title": "'Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest Opening",
+    "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "MEXICO",
+   "clue": "Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest",
+   "topic": "entertainment",
+   "source": {
+    "title": "'Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest Opening",
+    "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/",
+    "published_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "TWICE",
+   "clue": "European football: Mbapp\u00e9 scores in Real Madrid win, Napoli draw piles pressure on Allegri",
    "topic": "sports",
    "source": {
-    "title": "The Cricket Briefing: England complete emphatic win, but will South Africa spy reasons for optimism? - The Athletic",
-    "url": "https://www.nytimes.com/athletic/7875322/2026/12/20/cricket-england-south-africa-bavuma-atkinson-briefing/",
-    "published_date": "2026-12-20"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 4,
-   "col": 8,
-   "answer": "AGREE",
-   "clue": "The Pleas to Rein In AI Keep Coming. No One Can on How",
-   "topic": "current_affairs",
-   "source": {
-    "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
-    "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-    "published_date": "2026-12-20"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 5,
-   "col": 5,
-   "answer": "FARGO",
-   "clue": "As direct response, US bank Wells has updated its terms and conditions to explicitly make",
-   "topic": "current_affairs",
-   "source": {
-    "title": "AI bot phone calls are turning the tables on call centres",
-    "url": "https://www.bbc.com/news/articles/cm0eve81dlxro",
+    "title": "European football: Mbapp\u00e9 scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+    "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
     "published_date": "2026-12-20"
    }
   },
   {
    "id": "6A",
    "direction": "across",
-   "row": 6,
-   "col": 2,
-   "answer": "PLEAS",
-   "clue": "The to Rein In AI Keep Coming. No One Can Agree on How",
+   "row": 7,
+   "col": 1,
+   "answer": "ACT",
+   "clue": "Now to avoid an AI sudden stop to the economy",
    "topic": "current_affairs",
    "source": {
-    "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
-    "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+    "title": "Act now to avoid an AI sudden stop to the economy",
+    "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6",
     "published_date": "2026-12-20"
    }
   },
@@ -115,13 +115,13 @@
    "id": "7A",
    "direction": "across",
    "row": 8,
-   "col": 2,
-   "answer": "ENDGAME",
-   "clue": "Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers:, while Dune concludes",
-   "topic": "entertainment",
+   "col": 7,
+   "answer": "SIT",
+   "clue": "Caught Puji Bowled Ash - R Ashwin - For over six months, I used to in dark rooms and not watch cricket",
+   "topic": "sports",
    "source": {
-    "title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+    "title": "Caught Puji Bowled Ash - R Ashwin - For over six months, I used to sit in dark rooms and not watch cricket",
+    "url": "https://www.cricinfo.com/story/r-ashwin-for-over-six-months-i-used-to-sit-in-dark-rooms-and-not-watch-cricket-1567392",
     "published_date": "2026-12-20"
    }
   }
@@ -131,137 +131,141 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "REIN"
+     "word": "2D",
+     "guess": "ARSENAL"
     },
     {
-     "word": "4D",
-     "guess": "AGREE"
+     "word": "4A",
+     "guess": "OPENING"
+    },
+    {
+     "word": "5A",
+     "guess": "TWICE"
+    },
+    {
+     "word": "1D",
+     "guess": "DEFEAT"
+    },
+    {
+     "word": "7A",
+     "guess": "SIT"
     },
     {
      "word": "6A",
-     "guess": "PLEAS"
-    },
-    {
-     "word": "1A",
-     "guess": "RANA"
+     "guess": "ACT"
     },
     {
      "word": "2A",
-     "guess": "TENNIS"
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
     },
     {
      "word": "3D",
-     "guess": "ENGLAND"
-    },
-    {
-     "word": "7A",
-     "guess": ""
-    },
-    {
-     "word": "5D",
-     "guess": ""
-    },
-    {
-     "word": "7A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 6
+   "words_solved": 5
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
+     "word": "4A",
+     "guess": "OPENING"
+    },
+    {
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "5A",
+     "guess": "TWICE"
+    },
+    {
      "word": "1D",
-     "guess": "REIN"
-    },
-    {
-     "word": "4D",
-     "guess": "AGREE"
-    },
-    {
-     "word": "6A",
-     "guess": "PLEAS"
-    },
-    {
-     "word": "3D",
-     "guess": "ENGLAND"
+     "guess": "DEFEAT"
     },
     {
      "word": "7A",
-     "guess": "ENDGAME"
+     "guess": "SIT"
+    },
+    {
+     "word": "6A",
+     "guess": "ACT"
     },
     {
      "word": "2A",
-     "guess": "TENNIS"
-    },
-    {
-     "word": "5D",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "2A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 6
+   "words_solved": 5
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "REIN"
+     "word": "4A",
+     "guess": "OPENING"
     },
     {
-     "word": "4D",
-     "guess": "AGREE"
+     "word": "2D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "5A",
+     "guess": "TWICE"
+    },
+    {
+     "word": "1D",
+     "guess": "DEFEAT"
     },
     {
      "word": "6A",
-     "guess": "PLEAS"
+     "guess": "ACT"
     },
     {
-     "word": "3D",
-     "guess": "ENGLAND"
+     "word": "7A",
+     "guess": "SIT"
     },
     {
      "word": "2A",
-     "guess": "TENNIS"
-    },
-    {
-     "word": "7A",
      "guess": ""
     },
     {
-     "word": "1A",
+     "word": "4A",
      "guess": ""
     },
     {
-     "word": "5D",
+     "word": "3D",
      "guess": ""
     },
     {
-     "word": "7A",
+     "word": "2A",
      "guess": ""
     },
     {
-     "word": "7A",
+     "word": "2A",
      "guess": ""
     },
     {
-     "word": "7A",
+     "word": "2A",
      "guess": ""
     }
    ],

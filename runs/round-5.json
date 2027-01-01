@@ -2,66 +2,52 @@
  "puzzle_id": "round-5",
  "news_date": "2026-12-28",
  "grid": [
-  "###INDIA#",
-  "#R#N#####",
-  "#A#D###D#",
-  "#M#I#S#A#",
-  "PALACE#V#",
-  "#Y#N#R#I#",
-  "#A##HINDI",
-  "#N###E###",
-  "#ALONSO##"
+  "####BLACK",
+  "SKY###L##",
+  "E###D#O##",
+  "RAMAYANA#",
+  "I#U#C#S##",
+  "E#M#M#O##",
+  "S#B######",
+  "#DAVID###",
+  "##I######"
  ],
  "words": [
   {
    "id": "1A",
    "direction": "across",
    "row": 1,
-   "col": 4,
-   "answer": "INDIA",
-   "clue": "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at",
-   "topic": "entertainment",
+   "col": 5,
+   "answer": "BLACK",
+   "clue": "They could leapfrog the Cats if they win by two goals",
+   "topic": "sports",
    "source": {
-    "title": "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at Rs 165 crore in India",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-collection-shah-rukh-khan-and-suhana-khan-starrer-wraps-up-opening-weekend-at-rs-163-crore-in-india-1407169",
-    "published_date": "2026-12-28"
-   }
-  },
-  {
-   "id": "1D",
-   "direction": "down",
-   "row": 1,
-   "col": 4,
-   "answer": "INDIAN",
-   "clue": "Adalat AI, Nyaay AI: courts have more than 50 million pending cases - can AI help?",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
-    "url": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+    "title": "Top talking points from Sunday's matches",
+    "url": "https://www.premierleague.com/en/news/4805003/key-talking-points-from-sunday-27-december-matches-in-premier-league",
     "published_date": "2026-12-28"
    }
   },
   {
    "id": "2D",
    "direction": "down",
-   "row": 2,
-   "col": 2,
-   "answer": "RAMAYANA",
-   "clue": "Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
-   "topic": "entertainment",
+   "row": 1,
+   "col": 7,
+   "answer": "ALONSO",
+   "clue": "Chelsea Current position: 8th McNulty's pre-season prediction: 4th What McNulty said in August: \"It's bit",
+   "topic": "sports",
    "source": {
-    "title": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
-    "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-53-ranbir-kapoors-film-scores-hat-trick-earns-this-amount-12519507",
+    "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+    "url": "https://www.bbc.com/sport/football/articles/c64gg9rz24pxo",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "3D",
-   "direction": "down",
-   "row": 3,
-   "col": 8,
-   "answer": "DAVID",
-   "clue": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28",
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "SKY",
+   "clue": "Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28 December",
    "topic": "sports",
    "source": {
     "title": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three",
@@ -70,10 +56,10 @@
    }
   },
   {
-   "id": "4D",
+   "id": "3D",
    "direction": "down",
-   "row": 4,
-   "col": 6,
+   "row": 2,
+   "col": 1,
    "answer": "SERIES",
    "clue": "The story of an impressive T20I win",
    "topic": "entertainment",
@@ -84,44 +70,58 @@
    }
   },
   {
-   "id": "5A",
-   "direction": "across",
-   "row": 5,
-   "col": 1,
-   "answer": "PALACE",
-   "clue": "Arsenal, however, would not swap their position with anyone, even after dropping two points at Crystal",
-   "topic": "sports",
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "DYCM",
+   "clue": "Gujarat CM & Launch Gujarat Tourism Policy 2026-2030: 25% Subsidy",
+   "topic": "current_affairs",
    "source": {
-    "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-    "url": "https://www.bbc.com/sport/football/articles/c64gg9rz24pxo",
+    "title": "Gujarat CM & DyCM Launch Gujarat Tourism Policy 2026-2030: 25% Subsidy",
+    "url": "https://cmogujarat.gov.in/en/latest-news/gujarat-cm-launches-gujarat-tourism-policy-2026-2030",
     "published_date": "2026-12-28"
    }
   },
   {
-   "id": "6A",
+   "id": "5A",
    "direction": "across",
-   "row": 7,
-   "col": 5,
-   "answer": "HINDI",
-   "clue": "As for the rest of the week, she's here reporting the juiciest news in Telugu, Tamil",
+   "row": 4,
+   "col": 1,
+   "answer": "RAMAYANA",
+   "clue": "Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
    "topic": "entertainment",
    "source": {
-    "title": "King box office collection day 5: Shah Rukh Khan and Suhana Khan's film witnesses 61% Monday dip, crosses \u20b9180 crore | Bollywood",
-    "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-5-shah-rukh-khan-suhana-khan-actioner-sees-62-monday-dip-collects-14-crore-101798446787594.html",
+    "title": "Ramayana Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
+    "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-53-ranbir-kapoors-film-scores-hat-trick-earns-this-amount-12519507",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "MUMBAI",
+   "clue": "The underperformance has come in city",
+   "topic": "entertainment",
+   "source": {
+    "title": "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at Rs 165 crore in India",
+    "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-collection-shah-rukh-khan-and-suhana-khan-starrer-wraps-up-opening-weekend-at-rs-163-crore-in-india-1407169",
     "published_date": "2026-12-28"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 9,
+   "row": 8,
    "col": 2,
-   "answer": "ALONSO",
-   "clue": "Chelsea Current position: 8th McNulty's pre-season prediction: 4th What McNulty said in August: \"It's bit",
+   "answer": "DAVID",
+   "clue": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28",
    "topic": "sports",
    "source": {
-    "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-    "url": "https://www.bbc.com/sport/football/articles/c64gg9rz24pxo",
+    "title": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three",
+    "url": "https://www.skysports.com/cricket/video/13628130/sky-sports-cricket-podcast-england-face-uphill-battle-as-south-africa-dominate-day-three",
     "published_date": "2026-12-28"
    }
   }
@@ -131,35 +131,35 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "INDIAN"
+     "word": "4D",
+     "guess": "DYCM"
     },
     {
      "word": "1A",
-     "guess": "INDIA"
+     "guess": "BLACK"
     },
     {
-     "word": "5A",
-     "guess": "PALACE"
-    },
-    {
-     "word": "4D",
-     "guess": "SERIES"
-    },
-    {
-     "word": "2D",
-     "guess": "RAMAYANA"
+     "word": "3A",
+     "guess": "SKY"
     },
     {
      "word": "3D",
-     "guess": ""
+     "guess": "SERIES"
     },
     {
-     "word": "6A",
+     "word": "5A",
+     "guess": "RAMAYANA"
+    },
+    {
+     "word": "6D",
      "guess": ""
     },
     {
      "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
      "guess": ""
     }
    ],
@@ -170,39 +170,39 @@
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "INDIAN"
-    },
-    {
-     "word": "1A",
-     "guess": "INDIA"
-    },
-    {
-     "word": "2D",
-     "guess": "RAMAYANA"
-    },
-    {
      "word": "4D",
-     "guess": "SERIES"
+     "guess": "DYCM"
     },
     {
-     "word": "6A",
-     "guess": "HINDI"
-    },
-    {
-     "word": "3D",
-     "guess": ""
+     "word": "6D",
+     "guess": "MUMBAI"
     },
     {
      "word": "5A",
-     "guess": ""
+     "guess": "RAMAYANA"
+    },
+    {
+     "word": "3D",
+     "guess": "SERIES"
+    },
+    {
+     "word": "3A",
+     "guess": "SKY"
     },
     {
      "word": "7A",
      "guess": ""
     },
     {
-     "word": "3D",
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
      "guess": ""
     }
    ],
@@ -213,27 +213,35 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "1D",
-     "guess": "INDIAN"
-    },
-    {
-     "word": "1A",
-     "guess": "INDIA"
-    },
-    {
      "word": "4D",
-     "guess": "SERIES"
-    },
-    {
-     "word": "2D",
-     "guess": "RAMAYANA"
+     "guess": "DYCM"
     },
     {
      "word": "3D",
-     "guess": ""
+     "guess": "SERIES"
     },
     {
      "word": "5A",
+     "guess": "RAMAYANA"
+    },
+    {
+     "word": "3A",
+     "guess": "SKY"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
      "guess": ""
     },
     {
@@ -241,15 +249,7 @@
      "guess": ""
     },
     {
-     "word": "6A",
-     "guess": ""
-    },
-    {
-     "word": "3D",
-     "guess": ""
-    },
-    {
-     "word": "3D",
+     "word": "7A",
      "guess": ""
     }
    ],

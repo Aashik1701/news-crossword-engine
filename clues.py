@@ -134,6 +134,22 @@ def clue_quality(clue: str) -> float:
     return score
 
 
+def _edge_score(sentence: str, answer: str) -> float:
+    """Masking a word at the edge of a sentence leaves a complete phrase."""
+    words = sentence.split()
+    if not words:
+        return 0.0
+    low = answer.lower()
+    for i, w in enumerate(words):
+        if low in re.sub(r"[^a-z]", "", w.lower()):
+            if i <= 1 or i >= len(words) - 2:
+                return 0.6
+            if i <= 3 or i >= len(words) - 4:
+                return 0.25
+            return 0.0
+    return 0.0
+
+
 def _valid(clue: str, answer: str) -> bool:
     flat = re.sub(r"[^a-z]", "", clue.lower())
     if answer.lower() in flat:
@@ -151,35 +167,42 @@ def make_clue(c: dict, policy: dict) -> str:
     body_sents = [s for s in c.get("body_sentences", []) if answer.lower() in s.lower()][:3]
 
     tries: list[str] = []
+    tries_with_source: list[tuple[str, str]] = []
     if style == "terse":
         # hardest: a short fragment of the article, not the headline
-        if body_sents:
-            tries.append(_trim_words(_mask(_window(body_sents[0], answer, 11), answer), 11))
+        for sent in body_sents[:2]:
+            tries.append(_trim_words(_mask(_window(sent, answer, 11), answer), 11))
+            tries_with_source.append((tries[-1], sent))
         if title_has:
             tries.append(_trim_words(_mask(_window(title, answer, 8), answer), 8))
+            tries_with_source.append((tries[-1], title))
     elif style == "generous":
         # keep the whole headline so the story is easy to place
         if title_has:
             tries.append(_mask(title, answer))
-        if body_sents:
-            tries.append(_trim_words(_mask(body_sents[0], answer), 22))
+            tries_with_source.append((tries[-1], title))
+        for sent in body_sents[:2]:
+            tries.append(_trim_words(_mask(sent, answer), 22))
+            tries_with_source.append((tries[-1], sent))
     else:  # standard
         if title_has:
             tries.append(_trim_words(_mask(title, answer), 16))
-        if body_sents:
-            tries.append(_trim_words(_mask(body_sents[0], answer), 16))
+            tries_with_source.append((tries[-1], title))
+        for sent in body_sents[:2]:
+            tries.append(_trim_words(_mask(sent, answer), 16))
+            tries_with_source.append((tries[-1], sent))
 
-    if not tries:
+    if not tries_with_source:
         return ""  # no sentence contains this answer: not usable
 
     scored = []
-    for raw in tries:
+    for raw, source in tries_with_source:
         clue = _tidy(_clean_gap(raw), outlet)
         if not clue:
             continue
         clue = clue[0].upper() + clue[1:]
         if _valid(clue, answer):
-            scored.append((clue_quality(clue), clue))
+            scored.append((clue_quality(clue) + _edge_score(source, answer), clue))
     if scored:
         scored.sort(key=lambda x: -x[0])
         clue = scored[0][1]

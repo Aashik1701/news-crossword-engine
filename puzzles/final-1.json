@@ -33,7 +33,7 @@
    "row": 1,
    "col": 4,
    "answer": "AFRICA",
-   "clue": "Press Releases India U19 squad for T20 series against South announced MEDIA ADVISORY 29 December 2026",
+   "clue": "India U19 squad for T20 series against South announced",
    "topic": "entertainment",
    "source": {
     "title": "India U19 squad for T20 series against South Africa announced",
@@ -139,6 +139,10 @@
      "guess": "GOSAU"
     },
     {
+     "word": "2D",
+     "guess": "AFRICA"
+    },
+    {
      "word": "8A",
      "guess": "SPRINGER"
     },
@@ -149,10 +153,6 @@
     {
      "word": "1A",
      "guess": "RAM'"
-    },
-    {
-     "word": "2D",
-     "guess": "AFRICA"
     },
     {
      "word": "6D",
@@ -182,6 +182,10 @@
      "guess": "INDIAN"
     },
     {
+     "word": "2D",
+     "guess": "AFRICA"
+    },
+    {
      "word": "3D",
      "guess": "GOSAU"
     },
@@ -192,10 +196,6 @@
     {
      "word": "1A",
      "guess": "RAM'"
-    },
-    {
-     "word": "2D",
-     "guess": "AFRICA"
     },
     {
      "word": "6D",
@@ -233,16 +233,16 @@
      "guess": "INDIAN"
     },
     {
+     "word": "2D",
+     "guess": "AFRICA"
+    },
+    {
      "word": "8A",
      "guess": "SPRINGER"
     },
     {
      "word": "1A",
      "guess": "RAM'"
-    },
-    {
-     "word": "2D",
-     "guess": "AFRICA"
     },
     {
      "word": "6D",

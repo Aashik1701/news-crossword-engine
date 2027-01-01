@@ -67,10 +67,10 @@ every day, whereas real solvers have good and bad days.
 <!-- RESULTS:START -->
 | round | news day | sports | entertainment | current affairs | rebuilds to land |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-20 | 6/8 | 6/8 | 5/8 | 1 |
-| 2 | 2026-12-22 | 5/8 | 5/8 | 5/8 | 10 |
+| 1 | 2026-12-20 | 5/8 | 5/8 | 5/8 | 13 |
+| 2 | 2026-12-22 | 6/8 | 6/8 | 5/8 | 10 |
 | 3 | 2026-12-24 | 5/8 | 6/8 | 5/8 | 1 |
-| 4 | 2026-12-26 | 5/8 | 5/8 | 5/8 | 1 |
+| 4 | 2026-12-26 | 5/8 | 6/8 | 5/8 | 12 |
 | 5 | 2026-12-28 | 5/8 | 5/8 | 4/8 | 14 |
 
 | final puzzle | news day | sports | entertainment | current affairs | rebuilds to land |

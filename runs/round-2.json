@@ -2,108 +2,24 @@
  "puzzle_id": "round-2",
  "news_date": "2026-12-22",
  "grid": [
-  "###A#####",
-  "###SINCE#",
-  "###T#####",
-  "###O#W##M",
-  "#S#NVIDIA",
-  "#A###N##R",
-  "#U#U#T##V",
-  "#DISNEY#E",
-  "#I#E#R##L"
+  "#####G###",
+  "I##HARRY#",
+  "N#M##E###",
+  "D#ORDER##",
+  "I#M##N###",
+  "AGENT####",
+  "##N##P###",
+  "##T##E###",
+  "##SUPREME"
  ],
  "words": [
   {
    "id": "1D",
    "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "ASTON",
-   "clue": "Fixture amendments for Premier League matches in February",
-   "topic": "sports",
-   "source": {
-    "title": "Fixture amendments for Premier League matches in February",
-    "url": "https://www.premierleague.com/en/news/4802615/fixture-amendments-for-premier-league-matches-in-february-2027",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "2A",
-   "direction": "across",
-   "row": 2,
-   "col": 4,
-   "answer": "SINCE",
-   "clue": "It's four years winter World Cup in Qatar - what will Saudi Arabia be like?",
-   "topic": "sports",
-   "source": {
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "3D",
-   "direction": "down",
-   "row": 4,
    "col": 6,
-   "answer": "WINTER",
-   "clue": "It's four years since World Cup in Qatar - what will Saudi Arabia be like?",
-   "topic": "sports",
-   "source": {
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
-   "row": 4,
-   "col": 9,
-   "answer": "MARVEL",
-   "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office",
-   "topic": "entertainment",
-   "source": {
-    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
-    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "5D",
-   "direction": "down",
-   "row": 5,
-   "col": 2,
-   "answer": "SAUDI",
-   "clue": "It's four years since winter World Cup in Qatar - what will Arabia be like?",
-   "topic": "sports",
-   "source": {
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "url": "https://www.bbc.com/sport/football/articles/cq1md4r181pvo",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "6A",
-   "direction": "across",
-   "row": 5,
-   "col": 4,
-   "answer": "NVIDIA",
-   "clue": "Intel wins major China AI chip commitments as falters",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkJWdy1URGF4YzdjYzVBZjhGU0c1S0s0ZGxzRmNJOXFqRzZiNnRzVGJ2Z21OaVJGQkU5YnlmU0o1YklETmhsUDdWRFBaZFJhZ1ZlZnZoMjFpSHRqMWlONkowZzlfWVJFRVlnV2RYRl96bmxxWnBRSzE0cG81SDNDNGg1c0Z6ZG9sR28tWkJJQWpURmY0bXkteHNrc0UtY195RURVd2w2SVVETjBDM1JOQQ?oc=5",
-    "published_date": "2026-12-22"
-   }
-  },
-  {
-   "id": "7D",
-   "direction": "down",
-   "row": 7,
-   "col": 4,
-   "answer": "USE",
-   "clue": "MIT engineers AI to reduce wear and tear in green hydrogen production",
+   "answer": "GREEN",
+   "clue": "MIT engineers use AI to reduce wear and tear in hydrogen production",
    "topic": "current_affairs",
    "source": {
     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -112,16 +28,100 @@
    }
   },
   {
-   "id": "8A",
-   "direction": "across",
-   "row": 8,
-   "col": 2,
-   "answer": "DISNEY",
-   "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office",
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "INDIA",
+   "clue": "Rolls-Royce has opened order books for the Spectre Series II",
    "topic": "entertainment",
    "source": {
-    "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days",
-    "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+    "title": "Rolls-Royce Spectre Series II now available to order in India",
+    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "HARRY",
+   "clue": "Fans weigh new Potter series against JK Rowling's politics:'I don't feel guilty",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
+    "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "MOMENTS",
+   "clue": "Football in 2026: Major titles, awards and transfers as Spain headline standout",
+   "topic": "sports",
+   "source": {
+    "title": "Football in 2026: Major titles, awards and transfers as Spain headline standout moments",
+    "url": "https://www.olympics.com/en/news/football-2026-major-titles-awards-transfers-spain-headline-standout-moments",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "ORDER",
+   "clue": "Rolls-Royce Spectre Series II now available to in India",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rolls-Royce Spectre Series II now available to order in India",
+    "url": "https://www.autocarindia.com/car-news/rolls-royce-spectre-series-ii-now-available-to-order-in-india-441645",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "AGENT",
+   "clue": "Fake AI Skills Topped skills.sh and Dropped Windows Infostealer",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
+    "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 7,
+   "col": 6,
+   "answer": "PER",
+   "clue": "Across his 52 Tests, Bradman scored 6,996 Test runs at an average of 134.5 runs Test appearance",
+   "topic": "sports",
+   "source": {
+    "title": "Cricket trivia: Who averages the most runs per Test in men's cricket?",
+    "url": "https://www.bbc.com/sport/cricket/articles/cw1mm9prxg14o",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "SUPREME",
+   "clue": "Fans weigh new Harry Potter series against JK Rowling's politics",
+   "topic": "entertainment",
+   "source": {
+    "title": "Fans weigh new Harry Potter series against JK Rowling\u2019s politics: \u2018I don\u2019t feel guilty\u2019",
+    "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
     "published_date": "2026-12-22"
    }
   }
@@ -131,39 +131,35 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "SAUDI"
-    },
-    {
      "word": "6A",
-     "guess": "NVIDIA"
+     "guess": "AGENT"
     },
     {
      "word": "4D",
-     "guess": "DAYS"
-    },
-    {
-     "word": "2A",
-     "guess": "SINCE"
-    },
-    {
-     "word": "3D",
-     "guess": "WINTER"
-    },
-    {
-     "word": "8A",
-     "guess": "DAYS"
+     "guess": "MOMENTS"
     },
     {
      "word": "7D",
-     "guess": "USE"
+     "guess": "PER"
     },
     {
      "word": "1D",
+     "guess": "GREEN"
+    },
+    {
+     "word": "3A",
+     "guess": "HARRY"
+    },
+    {
+     "word": "5A",
+     "guess": "ORDER"
+    },
+    {
+     "word": "8A",
      "guess": ""
     },
     {
-     "word": "4D",
+     "word": "2D",
      "guess": ""
     },
     {
@@ -172,45 +168,41 @@
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "SAUDI"
+     "word": "2D",
+     "guess": "INDIA"
     },
     {
      "word": "6A",
-     "guess": "NVIDIA"
+     "guess": "AGENT"
+    },
+    {
+     "word": "1D",
+     "guess": "GREEN"
+    },
+    {
+     "word": "3A",
+     "guess": "HARRY"
+    },
+    {
+     "word": "5A",
+     "guess": "ORDER"
     },
     {
      "word": "4D",
-     "guess": "DAYS"
-    },
-    {
-     "word": "2A",
-     "guess": "SINCE"
-    },
-    {
-     "word": "3D",
-     "guess": "WINTER"
+     "guess": "MOMENTS"
     },
     {
      "word": "8A",
-     "guess": "DAYS"
+     "guess": ""
     },
     {
      "word": "7D",
-     "guess": "USE"
-    },
-    {
-     "word": "1D",
-     "guess": ""
-    },
-    {
-     "word": "4D",
      "guess": ""
     },
     {
@@ -218,46 +210,50 @@
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "8A",
      "guess": ""
     }
    ],
    "gave_up": true,
-   "words_solved": 5
+   "words_solved": 6
   },
   {
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "5D",
-     "guess": "SAUDI"
-    },
-    {
      "word": "6A",
-     "guess": "NVIDIA"
-    },
-    {
-     "word": "4D",
-     "guess": "DAYS"
-    },
-    {
-     "word": "7D",
-     "guess": "USE"
-    },
-    {
-     "word": "2A",
-     "guess": "SINCE"
-    },
-    {
-     "word": "3D",
-     "guess": "WINTER"
+     "guess": "AGENT"
     },
     {
      "word": "1D",
-     "guess": ""
+     "guess": "GREEN"
+    },
+    {
+     "word": "3A",
+     "guess": "HARRY"
+    },
+    {
+     "word": "8A",
+     "guess": "ROWLING"
     },
     {
      "word": "4D",
+     "guess": "MOMENTS"
+    },
+    {
+     "word": "5A",
+     "guess": "ORDER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
      "guess": ""
     },
     {
@@ -265,15 +261,11 @@
      "guess": ""
     },
     {
-     "word": "1D",
+     "word": "8A",
      "guess": ""
     },
     {
-     "word": "1D",
-     "guess": ""
-    },
-    {
-     "word": "1D",
+     "word": "8A",
      "guess": ""
     }
    ],

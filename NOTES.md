@@ -114,3 +114,20 @@ final-2 still sit at 4 for two personas after 14 attempts, so the ceiling there 
 player's accuracy on headline clues, not visibility.
 
 Current: rounds 5/5/4, 5/5/5, 5/5/5, 5/5/5, 5/5/5 and finals 6/6/6, 6/4/4.
+
+## 11:01 - block 2
+
+Committed locally, not pushed (the block's improvement was already pushed as 04e4cf1; this
+commit is a guard plus an answer-quality signal that changed no numbers).
+
+What worked this block: clues are now built only from a sentence that contains the answer
+(the real bug behind the "stuck at 4" results). Every round and both finals now land in
+or one word off the 5-6 band.
+
+What did NOT work: filtering promotional/junk sentences out of clue sources starves the
+answer pool on these days and the builder grinds (two timeouts). Reverted; a time budget
+per build is now in place so a starved pool cannot hang a run. Clue readability needs a
+rewrite of the sentence around the gap, not a source filter.
+
+Open: answer quality (RAM, KNOW, ACROSS), clue readability, and round 5 on 28 Dec still
+needs 14 attempts.

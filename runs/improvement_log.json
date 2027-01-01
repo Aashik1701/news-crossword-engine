@@ -4,268 +4,6 @@
    "round": 1,
    "news_date": "2026-12-20",
    "policy": {
-    "easiness": 0.5,
-    "answer_source": "mixed",
-    "headline_bias": 0.5,
-    "clue_style": "standard",
-    "min_familiarity": 1,
-    "max_answer_length": 8,
-    "min_answer_length": 3,
-    "proper_only": false,
-    "topic_quota": {
-     "sports": 3,
-     "entertainment": 3,
-     "current_affairs": 2,
-     "other": 0
-    }
-   },
-   "features": {
-    "visible_share": {
-     "sports_fan": 0.75,
-     "entertainment_fan": 0.875,
-     "current_affairs_fan": 0.875
-    },
-    "clue_giveaway": 0.751,
-    "visibility_index": {
-     "sports_fan": 0.75,
-     "entertainment_fan": 0.838,
-     "current_affairs_fan": 0.838
-    },
-    "in_headline": 6
-   },
-   "candidates": [
-    {
-     "attempt": 1,
-     "easiness": 0.5,
-     "solved": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
-      "current_affairs_fan": 5
-     },
-     "index": {
-      "sports_fan": 0.75,
-      "entertainment_fan": 0.838,
-      "current_affairs_fan": 0.838
-     },
-     "in_band": true
-    }
-   ],
-   "attempts": [
-    {
-     "attempt": 1,
-     "easiness": 0.5,
-     "solved": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
-      "current_affairs_fan": 5
-     },
-     "index": {
-      "sports_fan": 0.75,
-      "entertainment_fan": 0.838,
-      "current_affairs_fan": 0.838
-     },
-     "in_band": true
-    }
-   ],
-   "attempts_to_band": 1,
-   "predicted": {
-    "sports_fan": 6.0,
-    "entertainment_fan": 5.8,
-    "current_affairs_fan": 4.9
-   },
-   "solved": {
-    "sports_fan": 6,
-    "entertainment_fan": 6,
-    "current_affairs_fan": 5
-   },
-   "plays": {
-    "sports_fan": {
-     "words_solved": 6,
-     "gave_up": true,
-     "misses": 3
-    },
-    "entertainment_fan": {
-     "words_solved": 6,
-     "gave_up": true,
-     "misses": 4
-    },
-    "current_affairs_fan": {
-     "words_solved": 5,
-     "gave_up": true,
-     "misses": 6
-    }
-   },
-   "per_word": {
-    "1A": {
-     "answer": "RANA",
-     "topic": "sports",
-     "clue": "Bangladesh quick Nahid is set for return to competitive cricket, after passing fitness test",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan"
-     ]
-    },
-    "1D": {
-     "answer": "REIN",
-     "topic": "current_affairs",
-     "clue": "The Pleas to In AI Keep Coming. No One Can Agree on How",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "2A": {
-     "answer": "TENNIS",
-     "topic": "sports",
-     "clue": "Stan Wawrinka: Andy Murray pays tribute to former rival's'amazing' career after farewell match also featuring",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "3D": {
-     "answer": "ENGLAND",
-     "topic": "sports",
-     "clue": "The Cricket Briefing: complete emphatic win, but will South Africa spy reasons for optimism? - The",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "4D": {
-     "answer": "AGREE",
-     "topic": "current_affairs",
-     "clue": "The Pleas to Rein In AI Keep Coming. No One Can on How",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "5D": {
-     "answer": "FARGO",
-     "topic": "current_affairs",
-     "clue": "As direct response, US bank Wells has updated its terms and conditions to explicitly make",
-     "in_title": false,
-     "solved_by": []
-    },
-    "6A": {
-     "answer": "PLEAS",
-     "topic": "current_affairs",
-     "clue": "The to Rein In AI Keep Coming. No One Can Agree on How",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "7A": {
-     "answer": "ENDGAME",
-     "topic": "entertainment",
-     "clue": "Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers:, while Dune concludes",
-     "in_title": false,
-     "solved_by": [
-      "entertainment_fan"
-     ]
-    }
-   },
-   "diagnosis": [
-    "1D REIN: all three solved it",
-    "2A TENNIS: all three solved it",
-    "3D ENGLAND: all three solved it",
-    "4D AGREE: all three solved it",
-    "5D FARGO (current_affairs): nobody solved it, evidence sat in the article body",
-    "6A PLEAS: all three solved it"
-   ],
-   "changes": [
-    {
-     "knob": "difficulty_model",
-     "from": "predicted sports_fan=6.0, entertainment_fan=5.8, current_affairs_fan=4.9",
-     "to": "threshold now sports_fan=0.68, entertainment_fan=0.78, current_affairs_fan=0.82",
-     "why": "observed sports_fan=6, entertainment_fan=6, current_affairs_fan=5"
-    }
-   ],
-   "model_after": {
-    "sports_fan": {
-     "threshold": 0.68,
-     "steepness": 16,
-     "observations": [
-      {
-       "index": 0.15,
-       "solved": 0.0
-      },
-      {
-       "index": 0.95,
-       "solved": 8.0
-      },
-      {
-       "index": 0.75,
-       "solved": 6
-      },
-      {
-       "index": 0.75,
-       "solved": 6
-      }
-     ]
-    },
-    "entertainment_fan": {
-     "threshold": 0.78,
-     "steepness": 20,
-     "observations": [
-      {
-       "index": 0.15,
-       "solved": 0.0
-      },
-      {
-       "index": 0.95,
-       "solved": 8.0
-      },
-      {
-       "index": 0.838,
-       "solved": 6
-      },
-      {
-       "index": 0.838,
-       "solved": 6
-      }
-     ]
-    },
-    "current_affairs_fan": {
-     "threshold": 0.82,
-     "steepness": 26,
-     "observations": [
-      {
-       "index": 0.15,
-       "solved": 0.0
-      },
-      {
-       "index": 0.95,
-       "solved": 8.0
-      },
-      {
-       "index": 0.838,
-       "solved": 5
-      },
-      {
-       "index": 0.838,
-       "solved": 5
-      }
-     ]
-    }
-   }
-  },
-  {
-   "round": 2,
-   "news_date": "2026-12-22",
-   "policy": {
     "easiness": 0.8,
     "answer_source": "mixed",
     "headline_bias": 0.8,
@@ -287,11 +25,11 @@
      "entertainment_fan": 0.875,
      "current_affairs_fan": 0.625
     },
-    "clue_giveaway": 0.612,
+    "clue_giveaway": 0.697,
     "visibility_index": {
-     "sports_fan": 0.709,
-     "entertainment_fan": 0.796,
-     "current_affairs_fan": 0.621
+     "sports_fan": 0.734,
+     "entertainment_fan": 0.822,
+     "current_affairs_fan": 0.647
     },
     "in_headline": 5
    },
@@ -300,134 +38,134 @@
      "attempt": 1,
      "easiness": 0.5,
      "solved": {
-      "sports_fan": 3,
-      "entertainment_fan": 6,
+      "sports_fan": 6,
+      "entertainment_fan": 5,
       "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.575,
-      "entertainment_fan": 0.925,
-      "current_affairs_fan": 0.575
+      "sports_fan": 0.705,
+      "entertainment_fan": 0.792,
+      "current_affairs_fan": 0.792
      },
      "in_band": false
     },
     {
      "attempt": 2,
-     "easiness": 0.6,
+     "easiness": 0.42,
      "solved": {
-      "sports_fan": 3,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
+      "sports_fan": 5,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
      },
      "index": {
-      "sports_fan": 0.772,
-      "entertainment_fan": 0.684,
-      "current_affairs_fan": 0.597
+      "sports_fan": 0.688,
+      "entertainment_fan": 0.951,
+      "current_affairs_fan": 0.688
      },
      "in_band": false
     },
     {
      "attempt": 3,
-     "easiness": 0.7,
+     "easiness": 0.34,
      "solved": {
-      "sports_fan": 3,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 3
+      "sports_fan": 0,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 0
      },
      "index": {
-      "sports_fan": 0.716,
-      "entertainment_fan": 0.716,
-      "current_affairs_fan": 0.541
+      "sports_fan": 0.643,
+      "entertainment_fan": 0.556,
+      "current_affairs_fan": 0.556
      },
      "in_band": false
     },
     {
      "attempt": 4,
-     "easiness": 0.8,
+     "easiness": 0.44,
      "solved": {
-      "sports_fan": 8,
-      "entertainment_fan": 8,
-      "current_affairs_fan": 8
+      "sports_fan": 4,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.972,
-      "entertainment_fan": 0.972,
-      "current_affairs_fan": 0.972
+      "sports_fan": 0.56,
+      "entertainment_fan": 0.56,
+      "current_affairs_fan": 0.647
      },
      "in_band": false
     },
     {
      "attempt": 5,
-     "easiness": 0.72,
+     "easiness": 0.54,
      "solved": {
-      "sports_fan": 0,
-      "entertainment_fan": 0,
-      "current_affairs_fan": 0
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.338,
-      "entertainment_fan": 0.6,
-      "current_affairs_fan": 0.338
+      "sports_fan": 0.726,
+      "entertainment_fan": 0.814,
+      "current_affairs_fan": 0.639
      },
      "in_band": false
     },
     {
      "attempt": 6,
-     "easiness": 0.8,
+     "easiness": 0.64,
      "solved": {
-      "sports_fan": 1,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 2
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
      },
      "index": {
-      "sports_fan": 0.685,
-      "entertainment_fan": 0.597,
-      "current_affairs_fan": 0.597
+      "sports_fan": 0.866,
+      "entertainment_fan": 0.866,
+      "current_affairs_fan": 0.778
      },
      "in_band": false
     },
     {
      "attempt": 7,
-     "easiness": 0.8,
+     "easiness": 0.56,
      "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 3
+      "sports_fan": 1,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.533,
-      "entertainment_fan": 0.62,
-      "current_affairs_fan": 0.62
+      "sports_fan": 0.509,
+      "entertainment_fan": 0.509,
+      "current_affairs_fan": 0.334
      },
      "in_band": false
     },
     {
      "attempt": 8,
-     "easiness": 0.8,
+     "easiness": 0.66,
      "solved": {
-      "sports_fan": 7,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 4
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
      },
      "index": {
-      "sports_fan": 0.936,
-      "entertainment_fan": 0.673,
-      "current_affairs_fan": 0.673
+      "sports_fan": 0.65,
+      "entertainment_fan": 0.737,
+      "current_affairs_fan": 0.65
      },
      "in_band": false
     },
     {
      "attempt": 9,
-     "easiness": 0.72,
+     "easiness": 0.76,
      "solved": {
-      "sports_fan": 5,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.604,
-      "entertainment_fan": 0.604,
-      "current_affairs_fan": 0.516
+      "sports_fan": 0.65,
+      "entertainment_fan": 0.825,
+      "current_affairs_fan": 0.563
      },
      "in_band": false
     },
@@ -435,14 +173,59 @@
      "attempt": 10,
      "easiness": 0.8,
      "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.7,
+      "entertainment_fan": 0.612,
+      "current_affairs_fan": 0.437
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 11,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.433,
+      "entertainment_fan": 0.783,
+      "current_affairs_fan": 0.52
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 12,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.524,
+      "entertainment_fan": 0.699,
+      "current_affairs_fan": 0.524
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 13,
+     "easiness": 0.8,
+     "solved": {
       "sports_fan": 5,
       "entertainment_fan": 5,
       "current_affairs_fan": 5
      },
      "index": {
-      "sports_fan": 0.709,
-      "entertainment_fan": 0.796,
-      "current_affairs_fan": 0.621
+      "sports_fan": 0.734,
+      "entertainment_fan": 0.822,
+      "current_affairs_fan": 0.647
      },
      "in_band": true
     }
@@ -452,134 +235,134 @@
      "attempt": 1,
      "easiness": 0.5,
      "solved": {
-      "sports_fan": 3,
-      "entertainment_fan": 6,
+      "sports_fan": 6,
+      "entertainment_fan": 5,
       "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.575,
-      "entertainment_fan": 0.925,
-      "current_affairs_fan": 0.575
+      "sports_fan": 0.705,
+      "entertainment_fan": 0.792,
+      "current_affairs_fan": 0.792
      },
      "in_band": false
     },
     {
      "attempt": 2,
-     "easiness": 0.6,
+     "easiness": 0.42,
      "solved": {
-      "sports_fan": 3,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
+      "sports_fan": 5,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
      },
      "index": {
-      "sports_fan": 0.772,
-      "entertainment_fan": 0.684,
-      "current_affairs_fan": 0.597
+      "sports_fan": 0.688,
+      "entertainment_fan": 0.951,
+      "current_affairs_fan": 0.688
      },
      "in_band": false
     },
     {
      "attempt": 3,
-     "easiness": 0.7,
+     "easiness": 0.34,
      "solved": {
-      "sports_fan": 3,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 3
+      "sports_fan": 0,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 0
      },
      "index": {
-      "sports_fan": 0.716,
-      "entertainment_fan": 0.716,
-      "current_affairs_fan": 0.541
+      "sports_fan": 0.643,
+      "entertainment_fan": 0.556,
+      "current_affairs_fan": 0.556
      },
      "in_band": false
     },
     {
      "attempt": 4,
-     "easiness": 0.8,
+     "easiness": 0.44,
      "solved": {
-      "sports_fan": 8,
-      "entertainment_fan": 8,
-      "current_affairs_fan": 8
+      "sports_fan": 4,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.972,
-      "entertainment_fan": 0.972,
-      "current_affairs_fan": 0.972
+      "sports_fan": 0.56,
+      "entertainment_fan": 0.56,
+      "current_affairs_fan": 0.647
      },
      "in_band": false
     },
     {
      "attempt": 5,
-     "easiness": 0.72,
+     "easiness": 0.54,
      "solved": {
-      "sports_fan": 0,
-      "entertainment_fan": 0,
-      "current_affairs_fan": 0
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.338,
-      "entertainment_fan": 0.6,
-      "current_affairs_fan": 0.338
+      "sports_fan": 0.726,
+      "entertainment_fan": 0.814,
+      "current_affairs_fan": 0.639
      },
      "in_band": false
     },
     {
      "attempt": 6,
-     "easiness": 0.8,
+     "easiness": 0.64,
      "solved": {
-      "sports_fan": 1,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 2
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
      },
      "index": {
-      "sports_fan": 0.685,
-      "entertainment_fan": 0.597,
-      "current_affairs_fan": 0.597
+      "sports_fan": 0.866,
+      "entertainment_fan": 0.866,
+      "current_affairs_fan": 0.778
      },
      "in_band": false
     },
     {
      "attempt": 7,
-     "easiness": 0.8,
+     "easiness": 0.56,
      "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 3
+      "sports_fan": 1,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.533,
-      "entertainment_fan": 0.62,
-      "current_affairs_fan": 0.62
+      "sports_fan": 0.509,
+      "entertainment_fan": 0.509,
+      "current_affairs_fan": 0.334
      },
      "in_band": false
     },
     {
      "attempt": 8,
-     "easiness": 0.8,
+     "easiness": 0.66,
      "solved": {
-      "sports_fan": 7,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 4
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
      },
      "index": {
-      "sports_fan": 0.936,
-      "entertainment_fan": 0.673,
-      "current_affairs_fan": 0.673
+      "sports_fan": 0.65,
+      "entertainment_fan": 0.737,
+      "current_affairs_fan": 0.65
      },
      "in_band": false
     },
     {
      "attempt": 9,
-     "easiness": 0.72,
+     "easiness": 0.76,
      "solved": {
-      "sports_fan": 5,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.604,
-      "entertainment_fan": 0.604,
-      "current_affairs_fan": 0.516
+      "sports_fan": 0.65,
+      "entertainment_fan": 0.825,
+      "current_affairs_fan": 0.563
      },
      "in_band": false
     },
@@ -587,23 +370,68 @@
      "attempt": 10,
      "easiness": 0.8,
      "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.7,
+      "entertainment_fan": 0.612,
+      "current_affairs_fan": 0.437
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 11,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.433,
+      "entertainment_fan": 0.783,
+      "current_affairs_fan": 0.52
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 12,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.524,
+      "entertainment_fan": 0.699,
+      "current_affairs_fan": 0.524
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 13,
+     "easiness": 0.8,
+     "solved": {
       "sports_fan": 5,
       "entertainment_fan": 5,
       "current_affairs_fan": 5
      },
      "index": {
-      "sports_fan": 0.709,
-      "entertainment_fan": 0.796,
-      "current_affairs_fan": 0.621
+      "sports_fan": 0.734,
+      "entertainment_fan": 0.822,
+      "current_affairs_fan": 0.647
      },
      "in_band": true
     }
    ],
-   "attempts_to_band": 10,
+   "attempts_to_band": 13,
    "predicted": {
-    "sports_fan": 4.3,
-    "entertainment_fan": 5.5,
-    "current_affairs_fan": 3.5
+    "sports_fan": 5.1,
+    "entertainment_fan": 5.3,
+    "current_affairs_fan": 4.3
    },
    "solved": {
     "sports_fan": 5,
@@ -614,12 +442,12 @@
     "sports_fan": {
      "words_solved": 5,
      "gave_up": true,
-     "misses": 5
+     "misses": 4
     },
     "entertainment_fan": {
      "words_solved": 5,
      "gave_up": true,
-     "misses": 6
+     "misses": 5
     },
     "current_affairs_fan": {
      "words_solved": 5,
@@ -629,16 +457,27 @@
    },
    "per_word": {
     "1D": {
-     "answer": "ASTON",
+     "answer": "DEFEAT",
      "topic": "sports",
-     "clue": "Fixture amendments for Premier League matches in February",
+     "clue": "Man Utd slump to bottom of Premier League after at Arsenal",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "2A": {
+     "answer": "ACADEMY",
+     "topic": "sports",
+     "clue": "Fit-again Nahid Rana cleared for return to competitive cricket",
      "in_title": false,
      "solved_by": []
     },
-    "2A": {
-     "answer": "SINCE",
+    "2D": {
+     "answer": "ARSENAL",
      "topic": "sports",
-     "clue": "It's four years winter World Cup in Qatar - what will Saudi Arabia be like?",
+     "clue": "Man Utd slump to bottom of Premier League after defeat at",
      "in_title": true,
      "solved_by": [
       "sports_fan",
@@ -647,27 +486,23 @@
      ]
     },
     "3D": {
-     "answer": "WINTER",
-     "topic": "sports",
-     "clue": "It's four years since World Cup in Qatar - what will Saudi Arabia be like?",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "4D": {
-     "answer": "MARVEL",
+     "answer": "ROBERT",
      "topic": "entertainment",
-     "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office",
+     "clue": "Meanwhile Downey Jr. returned not as Iron Man, who dies in \"Endgame,\" but as the villain Dr",
      "in_title": false,
      "solved_by": []
     },
-    "5D": {
-     "answer": "SAUDI",
+    "4A": {
+     "answer": "MEXICO",
+     "topic": "entertainment",
+     "clue": "Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest",
+     "in_title": false,
+     "solved_by": []
+    },
+    "5A": {
+     "answer": "TWICE",
      "topic": "sports",
-     "clue": "It's four years since winter World Cup in Qatar - what will Arabia be like?",
+     "clue": "European football: Mbapp\u00e9 scores in Real Madrid win, Napoli draw piles pressure on Allegri",
      "in_title": true,
      "solved_by": [
       "sports_fan",
@@ -676,9 +511,9 @@
      ]
     },
     "6A": {
-     "answer": "NVIDIA",
+     "answer": "ACT",
      "topic": "current_affairs",
-     "clue": "Intel wins major China AI chip commitments as falters",
+     "clue": "Now to avoid an AI sudden stop to the economy",
      "in_title": true,
      "solved_by": [
       "sports_fan",
@@ -686,46 +521,39 @@
       "current_affairs_fan"
      ]
     },
-    "7D": {
-     "answer": "USE",
-     "topic": "current_affairs",
-     "clue": "MIT engineers AI to reduce wear and tear in green hydrogen production",
+    "7A": {
+     "answer": "SIT",
+     "topic": "sports",
+     "clue": "Caught Puji Bowled Ash - R Ashwin - For over six months, I used to in dark rooms and not watch cricket",
      "in_title": true,
      "solved_by": [
       "sports_fan",
       "entertainment_fan",
       "current_affairs_fan"
      ]
-    },
-    "8A": {
-     "answer": "DISNEY",
-     "topic": "entertainment",
-     "clue": "\u2018Avengers: Doomsday' Surpasses $1 Billion at the Global Box Office",
-     "in_title": false,
-     "solved_by": []
     }
    },
    "diagnosis": [
-    "1D ASTON (sports): nobody solved it, evidence sat in the article body",
-    "2A SINCE: all three solved it",
-    "3D WINTER: all three solved it",
-    "4D MARVEL (entertainment): nobody solved it, evidence sat in the article body",
-    "5D SAUDI: all three solved it",
-    "6A NVIDIA: all three solved it",
-    "7D USE: all three solved it",
-    "8A DISNEY (entertainment): nobody solved it, evidence sat in the article body"
+    "1D DEFEAT: all three solved it",
+    "2A ACADEMY (sports): nobody solved it, evidence sat in the article body",
+    "2D ARSENAL: all three solved it",
+    "3D ROBERT (entertainment): nobody solved it, evidence sat in the article body",
+    "4A MEXICO (entertainment): nobody solved it, evidence sat in the article body",
+    "5A TWICE: all three solved it",
+    "6A ACT: all three solved it",
+    "7A SIT: all three solved it"
    ],
    "changes": [
     {
      "knob": "difficulty_model",
-     "from": "predicted sports_fan=4.3, entertainment_fan=5.5, current_affairs_fan=3.5",
-     "to": "threshold now sports_fan=0.66, entertainment_fan=0.70, current_affairs_fan=0.64",
+     "from": "predicted sports_fan=5.1, entertainment_fan=5.3, current_affairs_fan=4.3",
+     "to": "threshold now sports_fan=0.64, entertainment_fan=0.74, current_affairs_fan=0.62",
      "why": "observed sports_fan=5, entertainment_fan=5, current_affairs_fan=5"
     }
    ],
    "model_after": {
     "sports_fan": {
-     "threshold": 0.66,
+     "threshold": 0.64,
      "steepness": 6,
      "observations": [
       {
@@ -737,12 +565,736 @@
        "solved": 8.0
       },
       {
-       "index": 0.75,
+       "index": 0.705,
        "solved": 6
       },
       {
-       "index": 0.75,
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.643,
+       "solved": 0
+      },
+      {
+       "index": 0.56,
+       "solved": 4
+      },
+      {
+       "index": 0.726,
        "solved": 6
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.7,
+       "solved": 4
+      },
+      {
+       "index": 0.433,
+       "solved": 3
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      }
+     ]
+    },
+    "entertainment_fan": {
+     "threshold": 0.74,
+     "steepness": 8,
+     "observations": [
+      {
+       "index": 0.15,
+       "solved": 0.0
+      },
+      {
+       "index": 0.95,
+       "solved": 8.0
+      },
+      {
+       "index": 0.792,
+       "solved": 5
+      },
+      {
+       "index": 0.951,
+       "solved": 7
+      },
+      {
+       "index": 0.556,
+       "solved": 1
+      },
+      {
+       "index": 0.56,
+       "solved": 1
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.737,
+       "solved": 5
+      },
+      {
+       "index": 0.825,
+       "solved": 5
+      },
+      {
+       "index": 0.612,
+       "solved": 3
+      },
+      {
+       "index": 0.783,
+       "solved": 3
+      },
+      {
+       "index": 0.699,
+       "solved": 3
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      }
+     ]
+    },
+    "current_affairs_fan": {
+     "threshold": 0.62,
+     "steepness": 6,
+     "observations": [
+      {
+       "index": 0.15,
+       "solved": 0.0
+      },
+      {
+       "index": 0.95,
+       "solved": 8.0
+      },
+      {
+       "index": 0.792,
+       "solved": 4
+      },
+      {
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.556,
+       "solved": 0
+      },
+      {
+       "index": 0.647,
+       "solved": 2
+      },
+      {
+       "index": 0.639,
+       "solved": 4
+      },
+      {
+       "index": 0.778,
+       "solved": 6
+      },
+      {
+       "index": 0.334,
+       "solved": 2
+      },
+      {
+       "index": 0.65,
+       "solved": 5
+      },
+      {
+       "index": 0.563,
+       "solved": 4
+      },
+      {
+       "index": 0.437,
+       "solved": 3
+      },
+      {
+       "index": 0.52,
+       "solved": 4
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 2,
+   "news_date": "2026-12-22",
+   "policy": {
+    "easiness": 0.72,
+    "answer_source": "mixed",
+    "headline_bias": 0.72,
+    "clue_style": "generous",
+    "min_familiarity": 2,
+    "max_answer_length": 8,
+    "min_answer_length": 3,
+    "proper_only": false,
+    "topic_quota": {
+     "sports": 3,
+     "entertainment": 3,
+     "current_affairs": 2,
+     "other": 0
+    }
+   },
+   "features": {
+    "visible_share": {
+     "sports_fan": 0.875,
+     "entertainment_fan": 1.0,
+     "current_affairs_fan": 0.875
+    },
+    "clue_giveaway": 0.661,
+    "visibility_index": {
+     "sports_fan": 0.811,
+     "entertainment_fan": 0.898,
+     "current_affairs_fan": 0.811
+    },
+    "in_headline": 7
+   },
+   "candidates": [
+    {
+     "attempt": 1,
+     "easiness": 0.5,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.575,
+      "entertainment_fan": 0.925,
+      "current_affairs_fan": 0.575
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 2,
+     "easiness": 0.6,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 2
+     },
+     "index": {
+      "sports_fan": 0.772,
+      "entertainment_fan": 0.684,
+      "current_affairs_fan": 0.597
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 3,
+     "easiness": 0.7,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.716,
+      "entertainment_fan": 0.716,
+      "current_affairs_fan": 0.541
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 4,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.922,
+      "entertainment_fan": 0.922,
+      "current_affairs_fan": 0.922
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 5,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.81,
+      "entertainment_fan": 0.897,
+      "current_affairs_fan": 0.81
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 6,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.783,
+      "entertainment_fan": 0.783,
+      "current_affairs_fan": 0.695
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 7,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.534,
+      "entertainment_fan": 0.621,
+      "current_affairs_fan": 0.621
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 8,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 2
+     },
+     "index": {
+      "sports_fan": 0.884,
+      "entertainment_fan": 0.622,
+      "current_affairs_fan": 0.622
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 9,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.814,
+      "entertainment_fan": 0.727,
+      "current_affairs_fan": 0.814
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 10,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.811,
+      "entertainment_fan": 0.898,
+      "current_affairs_fan": 0.811
+     },
+     "in_band": true
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "easiness": 0.5,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.575,
+      "entertainment_fan": 0.925,
+      "current_affairs_fan": 0.575
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 2,
+     "easiness": 0.6,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 2
+     },
+     "index": {
+      "sports_fan": 0.772,
+      "entertainment_fan": 0.684,
+      "current_affairs_fan": 0.597
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 3,
+     "easiness": 0.7,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.716,
+      "entertainment_fan": 0.716,
+      "current_affairs_fan": 0.541
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 4,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.922,
+      "entertainment_fan": 0.922,
+      "current_affairs_fan": 0.922
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 5,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.81,
+      "entertainment_fan": 0.897,
+      "current_affairs_fan": 0.81
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 6,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.783,
+      "entertainment_fan": 0.783,
+      "current_affairs_fan": 0.695
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 7,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.534,
+      "entertainment_fan": 0.621,
+      "current_affairs_fan": 0.621
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 8,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 2
+     },
+     "index": {
+      "sports_fan": 0.884,
+      "entertainment_fan": 0.622,
+      "current_affairs_fan": 0.622
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 9,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.814,
+      "entertainment_fan": 0.727,
+      "current_affairs_fan": 0.814
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 10,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.811,
+      "entertainment_fan": 0.898,
+      "current_affairs_fan": 0.811
+     },
+     "in_band": true
+    }
+   ],
+   "attempts_to_band": 10,
+   "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 6.0,
+    "current_affairs_fan": 5.5
+   },
+   "solved": {
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   "plays": {
+    "sports_fan": {
+     "words_solved": 6,
+     "gave_up": true,
+     "misses": 3
+    },
+    "entertainment_fan": {
+     "words_solved": 6,
+     "gave_up": true,
+     "misses": 4
+    },
+    "current_affairs_fan": {
+     "words_solved": 5,
+     "gave_up": true,
+     "misses": 7
+    }
+   },
+   "per_word": {
+    "1D": {
+     "answer": "GREEN",
+     "topic": "current_affairs",
+     "clue": "MIT engineers use AI to reduce wear and tear in hydrogen production",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "2D": {
+     "answer": "INDIA",
+     "topic": "entertainment",
+     "clue": "Rolls-Royce has opened order books for the Spectre Series II",
+     "in_title": true,
+     "solved_by": [
+      "entertainment_fan"
+     ]
+    },
+    "3A": {
+     "answer": "HARRY",
+     "topic": "entertainment",
+     "clue": "Fans weigh new Potter series against JK Rowling's politics:'I don't feel guilty",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "4D": {
+     "answer": "MOMENTS",
+     "topic": "sports",
+     "clue": "Football in 2026: Major titles, awards and transfers as Spain headline standout",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "5A": {
+     "answer": "ORDER",
+     "topic": "entertainment",
+     "clue": "Rolls-Royce Spectre Series II now available to in India",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "6A": {
+     "answer": "AGENT",
+     "topic": "current_affairs",
+     "clue": "Fake AI Skills Topped skills.sh and Dropped Windows Infostealer",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "7D": {
+     "answer": "PER",
+     "topic": "sports",
+     "clue": "Across his 52 Tests, Bradman scored 6,996 Test runs at an average of 134.5 runs Test appearance",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan"
+     ]
+    },
+    "8A": {
+     "answer": "SUPREME",
+     "topic": "entertainment",
+     "clue": "Fans weigh new Harry Potter series against JK Rowling's politics",
+     "in_title": false,
+     "solved_by": []
+    }
+   },
+   "diagnosis": [
+    "1D GREEN: all three solved it",
+    "3A HARRY: all three solved it",
+    "4D MOMENTS: all three solved it",
+    "5A ORDER: all three solved it",
+    "6A AGENT: all three solved it",
+    "8A SUPREME (entertainment): nobody solved it, evidence sat in the article body"
+   ],
+   "changes": [
+    {
+     "knob": "difficulty_model",
+     "from": "predicted sports_fan=5.5, entertainment_fan=6.0, current_affairs_fan=5.5",
+     "to": "threshold now sports_fan=0.68, entertainment_fan=0.72, current_affairs_fan=0.68",
+     "why": "observed sports_fan=6, entertainment_fan=6, current_affairs_fan=5"
+    }
+   ],
+   "model_after": {
+    "sports_fan": {
+     "threshold": 0.68,
+     "steepness": 6,
+     "observations": [
+      {
+       "index": 0.15,
+       "solved": 0.0
+      },
+      {
+       "index": 0.95,
+       "solved": 8.0
+      },
+      {
+       "index": 0.705,
+       "solved": 6
+      },
+      {
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.643,
+       "solved": 0
+      },
+      {
+       "index": 0.56,
+       "solved": 4
+      },
+      {
+       "index": 0.726,
+       "solved": 6
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.7,
+       "solved": 4
+      },
+      {
+       "index": 0.433,
+       "solved": 3
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      },
+      {
+       "index": 0.734,
+       "solved": 5
       },
       {
        "index": 0.575,
@@ -757,42 +1309,42 @@
        "solved": 3
       },
       {
-       "index": 0.972,
-       "solved": 8
+       "index": 0.922,
+       "solved": 5
       },
       {
-       "index": 0.338,
-       "solved": 0
-      },
-      {
-       "index": 0.685,
-       "solved": 1
-      },
-      {
-       "index": 0.533,
+       "index": 0.81,
        "solved": 4
       },
       {
-       "index": 0.936,
-       "solved": 7
-      },
-      {
-       "index": 0.604,
+       "index": 0.783,
        "solved": 5
       },
       {
-       "index": 0.709,
-       "solved": 5
+       "index": 0.534,
+       "solved": 3
       },
       {
-       "index": 0.709,
-       "solved": 5
+       "index": 0.884,
+       "solved": 6
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.811,
+       "solved": 6
+      },
+      {
+       "index": 0.811,
+       "solved": 6
       }
      ]
     },
     "entertainment_fan": {
-     "threshold": 0.7,
-     "steepness": 8,
+     "threshold": 0.72,
+     "steepness": 6,
      "observations": [
       {
        "index": 0.15,
@@ -803,12 +1355,60 @@
        "solved": 8.0
       },
       {
-       "index": 0.838,
-       "solved": 6
+       "index": 0.792,
+       "solved": 5
       },
       {
-       "index": 0.838,
-       "solved": 6
+       "index": 0.951,
+       "solved": 7
+      },
+      {
+       "index": 0.556,
+       "solved": 1
+      },
+      {
+       "index": 0.56,
+       "solved": 1
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.737,
+       "solved": 5
+      },
+      {
+       "index": 0.825,
+       "solved": 5
+      },
+      {
+       "index": 0.612,
+       "solved": 3
+      },
+      {
+       "index": 0.783,
+       "solved": 3
+      },
+      {
+       "index": 0.699,
+       "solved": 3
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      },
+      {
+       "index": 0.822,
+       "solved": 5
       },
       {
        "index": 0.925,
@@ -823,41 +1423,41 @@
        "solved": 5
       },
       {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.6,
-       "solved": 0
-      },
-      {
-       "index": 0.597,
-       "solved": 3
-      },
-      {
-       "index": 0.62,
+       "index": 0.922,
        "solved": 4
       },
       {
-       "index": 0.673,
+       "index": 0.897,
+       "solved": 7
+      },
+      {
+       "index": 0.783,
+       "solved": 5
+      },
+      {
+       "index": 0.621,
        "solved": 4
       },
       {
-       "index": 0.604,
-       "solved": 3
+       "index": 0.622,
+       "solved": 2
       },
       {
-       "index": 0.796,
-       "solved": 5
+       "index": 0.727,
+       "solved": 6
       },
       {
-       "index": 0.796,
-       "solved": 5
+       "index": 0.898,
+       "solved": 6
+      },
+      {
+       "index": 0.898,
+       "solved": 6
       }
      ]
     },
     "current_affairs_fan": {
-     "threshold": 0.64,
+     "threshold": 0.68,
      "steepness": 6,
      "observations": [
       {
@@ -869,55 +1469,103 @@
        "solved": 8.0
       },
       {
-       "index": 0.838,
+       "index": 0.792,
+       "solved": 4
+      },
+      {
+       "index": 0.688,
        "solved": 5
       },
       {
-       "index": 0.838,
+       "index": 0.556,
+       "solved": 0
+      },
+      {
+       "index": 0.647,
+       "solved": 2
+      },
+      {
+       "index": 0.639,
+       "solved": 4
+      },
+      {
+       "index": 0.778,
+       "solved": 6
+      },
+      {
+       "index": 0.334,
+       "solved": 2
+      },
+      {
+       "index": 0.65,
+       "solved": 5
+      },
+      {
+       "index": 0.563,
+       "solved": 4
+      },
+      {
+       "index": 0.437,
+       "solved": 3
+      },
+      {
+       "index": 0.52,
+       "solved": 4
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      },
+      {
+       "index": 0.647,
        "solved": 5
       },
       {
        "index": 0.575,
-       "solved": 4
-      },
-      {
-       "index": 0.597,
        "solved": 3
-      },
-      {
-       "index": 0.541,
-       "solved": 3
-      },
-      {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.338,
-       "solved": 0
       },
       {
        "index": 0.597,
        "solved": 2
       },
       {
-       "index": 0.62,
+       "index": 0.541,
        "solved": 3
       },
       {
-       "index": 0.673,
+       "index": 0.922,
        "solved": 4
       },
       {
-       "index": 0.516,
+       "index": 0.81,
+       "solved": 4
+      },
+      {
+       "index": 0.695,
+       "solved": 4
+      },
+      {
+       "index": 0.621,
        "solved": 3
       },
       {
-       "index": 0.621,
+       "index": 0.622,
+       "solved": 2
+      },
+      {
+       "index": 0.814,
        "solved": 5
       },
       {
-       "index": 0.621,
+       "index": 0.811,
+       "solved": 5
+      },
+      {
+       "index": 0.811,
        "solved": 5
       }
      ]
@@ -993,9 +1641,9 @@
    ],
    "attempts_to_band": 1,
    "predicted": {
-    "sports_fan": 5.1,
-    "entertainment_fan": 4.8,
-    "current_affairs_fan": 5.3
+    "sports_fan": 4.8,
+    "entertainment_fan": 4.5,
+    "current_affairs_fan": 4.8
    },
    "solved": {
     "sports_fan": 5,
@@ -1110,14 +1758,14 @@
    "changes": [
     {
      "knob": "difficulty_model",
-     "from": "predicted sports_fan=5.1, entertainment_fan=4.8, current_affairs_fan=5.3",
-     "to": "threshold now sports_fan=0.66, entertainment_fan=0.68, current_affairs_fan=0.64",
+     "from": "predicted sports_fan=4.8, entertainment_fan=4.5, current_affairs_fan=4.8",
+     "to": "threshold now sports_fan=0.68, entertainment_fan=0.72, current_affairs_fan=0.68",
      "why": "observed sports_fan=5, entertainment_fan=6, current_affairs_fan=5"
     }
    ],
    "model_after": {
     "sports_fan": {
-     "threshold": 0.66,
+     "threshold": 0.68,
      "steepness": 6,
      "observations": [
       {
@@ -1129,12 +1777,60 @@
        "solved": 8.0
       },
       {
-       "index": 0.75,
+       "index": 0.705,
        "solved": 6
       },
       {
-       "index": 0.75,
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.643,
+       "solved": 0
+      },
+      {
+       "index": 0.56,
+       "solved": 4
+      },
+      {
+       "index": 0.726,
        "solved": 6
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.7,
+       "solved": 4
+      },
+      {
+       "index": 0.433,
+       "solved": 3
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      },
+      {
+       "index": 0.734,
+       "solved": 5
       },
       {
        "index": 0.575,
@@ -1149,36 +1845,36 @@
        "solved": 3
       },
       {
-       "index": 0.972,
-       "solved": 8
+       "index": 0.922,
+       "solved": 5
       },
       {
-       "index": 0.338,
-       "solved": 0
-      },
-      {
-       "index": 0.685,
-       "solved": 1
-      },
-      {
-       "index": 0.533,
+       "index": 0.81,
        "solved": 4
       },
       {
-       "index": 0.936,
-       "solved": 7
-      },
-      {
-       "index": 0.604,
+       "index": 0.783,
        "solved": 5
       },
       {
-       "index": 0.709,
-       "solved": 5
+       "index": 0.534,
+       "solved": 3
       },
       {
-       "index": 0.709,
-       "solved": 5
+       "index": 0.884,
+       "solved": 6
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.811,
+       "solved": 6
+      },
+      {
+       "index": 0.811,
+       "solved": 6
       },
       {
        "index": 0.751,
@@ -1191,7 +1887,7 @@
      ]
     },
     "entertainment_fan": {
-     "threshold": 0.68,
+     "threshold": 0.72,
      "steepness": 8,
      "observations": [
       {
@@ -1203,12 +1899,60 @@
        "solved": 8.0
       },
       {
-       "index": 0.838,
-       "solved": 6
+       "index": 0.792,
+       "solved": 5
       },
       {
-       "index": 0.838,
-       "solved": 6
+       "index": 0.951,
+       "solved": 7
+      },
+      {
+       "index": 0.556,
+       "solved": 1
+      },
+      {
+       "index": 0.56,
+       "solved": 1
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.737,
+       "solved": 5
+      },
+      {
+       "index": 0.825,
+       "solved": 5
+      },
+      {
+       "index": 0.612,
+       "solved": 3
+      },
+      {
+       "index": 0.783,
+       "solved": 3
+      },
+      {
+       "index": 0.699,
+       "solved": 3
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      },
+      {
+       "index": 0.822,
+       "solved": 5
       },
       {
        "index": 0.925,
@@ -1223,36 +1967,36 @@
        "solved": 5
       },
       {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.6,
-       "solved": 0
-      },
-      {
-       "index": 0.597,
-       "solved": 3
-      },
-      {
-       "index": 0.62,
+       "index": 0.922,
        "solved": 4
       },
       {
-       "index": 0.673,
+       "index": 0.897,
+       "solved": 7
+      },
+      {
+       "index": 0.783,
+       "solved": 5
+      },
+      {
+       "index": 0.621,
        "solved": 4
       },
       {
-       "index": 0.604,
-       "solved": 3
+       "index": 0.622,
+       "solved": 2
       },
       {
-       "index": 0.796,
-       "solved": 5
+       "index": 0.727,
+       "solved": 6
       },
       {
-       "index": 0.796,
-       "solved": 5
+       "index": 0.898,
+       "solved": 6
+      },
+      {
+       "index": 0.898,
+       "solved": 6
       },
       {
        "index": 0.751,
@@ -1265,7 +2009,7 @@
      ]
     },
     "current_affairs_fan": {
-     "threshold": 0.64,
+     "threshold": 0.68,
      "steepness": 6,
      "observations": [
       {
@@ -1277,55 +2021,103 @@
        "solved": 8.0
       },
       {
-       "index": 0.838,
+       "index": 0.792,
+       "solved": 4
+      },
+      {
+       "index": 0.688,
        "solved": 5
       },
       {
-       "index": 0.838,
+       "index": 0.556,
+       "solved": 0
+      },
+      {
+       "index": 0.647,
+       "solved": 2
+      },
+      {
+       "index": 0.639,
+       "solved": 4
+      },
+      {
+       "index": 0.778,
+       "solved": 6
+      },
+      {
+       "index": 0.334,
+       "solved": 2
+      },
+      {
+       "index": 0.65,
+       "solved": 5
+      },
+      {
+       "index": 0.563,
+       "solved": 4
+      },
+      {
+       "index": 0.437,
+       "solved": 3
+      },
+      {
+       "index": 0.52,
+       "solved": 4
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      },
+      {
+       "index": 0.647,
        "solved": 5
       },
       {
        "index": 0.575,
-       "solved": 4
-      },
-      {
-       "index": 0.597,
        "solved": 3
-      },
-      {
-       "index": 0.541,
-       "solved": 3
-      },
-      {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.338,
-       "solved": 0
       },
       {
        "index": 0.597,
        "solved": 2
       },
       {
-       "index": 0.62,
+       "index": 0.541,
        "solved": 3
       },
       {
-       "index": 0.673,
+       "index": 0.922,
        "solved": 4
       },
       {
-       "index": 0.516,
+       "index": 0.81,
+       "solved": 4
+      },
+      {
+       "index": 0.695,
+       "solved": 4
+      },
+      {
+       "index": 0.621,
        "solved": 3
       },
       {
-       "index": 0.621,
+       "index": 0.622,
+       "solved": 2
+      },
+      {
+       "index": 0.814,
        "solved": 5
       },
       {
-       "index": 0.621,
+       "index": 0.811,
+       "solved": 5
+      },
+      {
+       "index": 0.811,
        "solved": 5
       },
       {
@@ -1344,6 +2136,1053 @@
    "round": 4,
    "news_date": "2026-12-26",
    "policy": {
+    "easiness": 0.72,
+    "answer_source": "mixed",
+    "headline_bias": 0.72,
+    "clue_style": "generous",
+    "min_familiarity": 2,
+    "max_answer_length": 8,
+    "min_answer_length": 3,
+    "proper_only": false,
+    "topic_quota": {
+     "sports": 3,
+     "entertainment": 3,
+     "current_affairs": 2,
+     "other": 0
+    }
+   },
+   "features": {
+    "visible_share": {
+     "sports_fan": 0.75,
+     "entertainment_fan": 0.875,
+     "current_affairs_fan": 0.625
+    },
+    "clue_giveaway": 0.681,
+    "visibility_index": {
+     "sports_fan": 0.729,
+     "entertainment_fan": 0.817,
+     "current_affairs_fan": 0.642
+    },
+    "in_headline": 5
+   },
+   "candidates": [
+    {
+     "attempt": 1,
+     "easiness": 0.5,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+     },
+     "index": {
+      "sports_fan": 0.711,
+      "entertainment_fan": 0.799,
+      "current_affairs_fan": 0.799
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 2,
+     "easiness": 0.42,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.531,
+      "entertainment_fan": 0.706,
+      "current_affairs_fan": 0.706
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 3,
+     "easiness": 0.52,
+     "solved": {
+      "sports_fan": 2,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 1
+     },
+     "index": {
+      "sports_fan": 0.54,
+      "entertainment_fan": 0.715,
+      "current_affairs_fan": 0.54
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 4,
+     "easiness": 0.62,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.764,
+      "entertainment_fan": 0.851,
+      "current_affairs_fan": 0.676
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 5,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 2,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.518,
+      "entertainment_fan": 0.693,
+      "current_affairs_fan": 0.518
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 6,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.674,
+      "entertainment_fan": 0.762,
+      "current_affairs_fan": 0.587
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 7,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.751,
+      "entertainment_fan": 0.489,
+      "current_affairs_fan": 0.401
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 8,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.776,
+      "entertainment_fan": 0.688,
+      "current_affairs_fan": 0.601
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 9,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.802,
+      "entertainment_fan": 0.715,
+      "current_affairs_fan": 0.627
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 10,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.773,
+      "entertainment_fan": 0.686,
+      "current_affairs_fan": 0.598
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 11,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.711,
+      "entertainment_fan": 0.799,
+      "current_affairs_fan": 0.624
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 12,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.729,
+      "entertainment_fan": 0.817,
+      "current_affairs_fan": 0.642
+     },
+     "in_band": true
+    }
+   ],
+   "attempts": [
+    {
+     "attempt": 1,
+     "easiness": 0.5,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+     },
+     "index": {
+      "sports_fan": 0.711,
+      "entertainment_fan": 0.799,
+      "current_affairs_fan": 0.799
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 2,
+     "easiness": 0.42,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.531,
+      "entertainment_fan": 0.706,
+      "current_affairs_fan": 0.706
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 3,
+     "easiness": 0.52,
+     "solved": {
+      "sports_fan": 2,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 1
+     },
+     "index": {
+      "sports_fan": 0.54,
+      "entertainment_fan": 0.715,
+      "current_affairs_fan": 0.54
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 4,
+     "easiness": 0.62,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.764,
+      "entertainment_fan": 0.851,
+      "current_affairs_fan": 0.676
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 5,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 2,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.518,
+      "entertainment_fan": 0.693,
+      "current_affairs_fan": 0.518
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 6,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.674,
+      "entertainment_fan": 0.762,
+      "current_affairs_fan": 0.587
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 7,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.751,
+      "entertainment_fan": 0.489,
+      "current_affairs_fan": 0.401
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 8,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+     },
+     "index": {
+      "sports_fan": 0.776,
+      "entertainment_fan": 0.688,
+      "current_affairs_fan": 0.601
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 9,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.802,
+      "entertainment_fan": 0.715,
+      "current_affairs_fan": 0.627
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 10,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+     },
+     "index": {
+      "sports_fan": 0.773,
+      "entertainment_fan": 0.686,
+      "current_affairs_fan": 0.598
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 11,
+     "easiness": 0.8,
+     "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.711,
+      "entertainment_fan": 0.799,
+      "current_affairs_fan": 0.624
+     },
+     "in_band": false
+    },
+    {
+     "attempt": 12,
+     "easiness": 0.72,
+     "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+     },
+     "index": {
+      "sports_fan": 0.729,
+      "entertainment_fan": 0.817,
+      "current_affairs_fan": 0.642
+     },
+     "in_band": true
+    }
+   ],
+   "attempts_to_band": 12,
+   "predicted": {
+    "sports_fan": 4.6,
+    "entertainment_fan": 5.1,
+    "current_affairs_fan": 3.8
+   },
+   "solved": {
+    "sports_fan": 5,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   "plays": {
+    "sports_fan": {
+     "words_solved": 5,
+     "gave_up": true,
+     "misses": 3
+    },
+    "entertainment_fan": {
+     "words_solved": 6,
+     "gave_up": true,
+     "misses": 4
+    },
+    "current_affairs_fan": {
+     "words_solved": 5,
+     "gave_up": true,
+     "misses": 6
+    }
+   },
+   "per_word": {
+    "1D": {
+     "answer": "CHIP",
+     "topic": "current_affairs",
+     "clue": "Closing Loopholes: How the US Congress Is Expanding Export Controls",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "2D": {
+     "answer": "LEGAL",
+     "topic": "entertainment",
+     "clue": "Notice Over King Movie Fight Scene Depicting Women as Maa Durga",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "3D": {
+     "answer": "MEDIA",
+     "topic": "entertainment",
+     "clue": "With decade of experience across digital and print, she covers Bollywood, Hollywood and web shows",
+     "in_title": false,
+     "solved_by": [
+      "entertainment_fan"
+     ]
+    },
+    "4A": {
+     "answer": "ADVICE",
+     "topic": "current_affairs",
+     "clue": "Fear among doctors after AI found to abandon medical as patients push back",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "4D": {
+     "answer": "ABANDON",
+     "topic": "current_affairs",
+     "clue": "Fear among doctors after AI found to medical advice as patients push back",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "5A": {
+     "answer": "ANAND",
+     "topic": "entertainment",
+     "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie",
+     "in_title": false,
+     "solved_by": []
+    },
+    "6A": {
+     "answer": "DRIVE",
+     "topic": "current_affairs",
+     "clue": "Mexico's to build chip sector on back of AI boom",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "7A": {
+     "answer": "ENGLISH",
+     "topic": "sports",
+     "clue": "2026: Protests, viral one-liners and cricket - what got India",
+     "in_title": false,
+     "solved_by": []
+    }
+   },
+   "diagnosis": [
+    "1D CHIP: all three solved it",
+    "2D LEGAL: all three solved it",
+    "4A ADVICE: all three solved it",
+    "4D ABANDON: all three solved it",
+    "5A ANAND (entertainment): nobody solved it, evidence sat in the article body",
+    "6A DRIVE: all three solved it",
+    "7A ENGLISH (sports): nobody solved it, evidence sat in the article body"
+   ],
+   "changes": [
+    {
+     "knob": "difficulty_model",
+     "from": "predicted sports_fan=4.6, entertainment_fan=5.1, current_affairs_fan=3.8",
+     "to": "threshold now sports_fan=0.68, entertainment_fan=0.72, current_affairs_fan=0.66",
+     "why": "observed sports_fan=5, entertainment_fan=6, current_affairs_fan=5"
+    }
+   ],
+   "model_after": {
+    "sports_fan": {
+     "threshold": 0.68,
+     "steepness": 6,
+     "observations": [
+      {
+       "index": 0.15,
+       "solved": 0.0
+      },
+      {
+       "index": 0.95,
+       "solved": 8.0
+      },
+      {
+       "index": 0.705,
+       "solved": 6
+      },
+      {
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.643,
+       "solved": 0
+      },
+      {
+       "index": 0.56,
+       "solved": 4
+      },
+      {
+       "index": 0.726,
+       "solved": 6
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.7,
+       "solved": 4
+      },
+      {
+       "index": 0.433,
+       "solved": 3
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      },
+      {
+       "index": 0.575,
+       "solved": 3
+      },
+      {
+       "index": 0.772,
+       "solved": 3
+      },
+      {
+       "index": 0.716,
+       "solved": 3
+      },
+      {
+       "index": 0.922,
+       "solved": 5
+      },
+      {
+       "index": 0.81,
+       "solved": 4
+      },
+      {
+       "index": 0.783,
+       "solved": 5
+      },
+      {
+       "index": 0.534,
+       "solved": 3
+      },
+      {
+       "index": 0.884,
+       "solved": 6
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.811,
+       "solved": 6
+      },
+      {
+       "index": 0.811,
+       "solved": 6
+      },
+      {
+       "index": 0.751,
+       "solved": 5
+      },
+      {
+       "index": 0.751,
+       "solved": 5
+      },
+      {
+       "index": 0.711,
+       "solved": 5
+      },
+      {
+       "index": 0.531,
+       "solved": 3
+      },
+      {
+       "index": 0.54,
+       "solved": 2
+      },
+      {
+       "index": 0.764,
+       "solved": 4
+      },
+      {
+       "index": 0.518,
+       "solved": 2
+      },
+      {
+       "index": 0.674,
+       "solved": 3
+      },
+      {
+       "index": 0.751,
+       "solved": 3
+      },
+      {
+       "index": 0.776,
+       "solved": 3
+      },
+      {
+       "index": 0.802,
+       "solved": 5
+      },
+      {
+       "index": 0.773,
+       "solved": 4
+      },
+      {
+       "index": 0.711,
+       "solved": 6
+      },
+      {
+       "index": 0.729,
+       "solved": 5
+      },
+      {
+       "index": 0.729,
+       "solved": 5
+      }
+     ]
+    },
+    "entertainment_fan": {
+     "threshold": 0.72,
+     "steepness": 6,
+     "observations": [
+      {
+       "index": 0.15,
+       "solved": 0.0
+      },
+      {
+       "index": 0.95,
+       "solved": 8.0
+      },
+      {
+       "index": 0.792,
+       "solved": 5
+      },
+      {
+       "index": 0.951,
+       "solved": 7
+      },
+      {
+       "index": 0.556,
+       "solved": 1
+      },
+      {
+       "index": 0.56,
+       "solved": 1
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.737,
+       "solved": 5
+      },
+      {
+       "index": 0.825,
+       "solved": 5
+      },
+      {
+       "index": 0.612,
+       "solved": 3
+      },
+      {
+       "index": 0.783,
+       "solved": 3
+      },
+      {
+       "index": 0.699,
+       "solved": 3
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      },
+      {
+       "index": 0.925,
+       "solved": 6
+      },
+      {
+       "index": 0.684,
+       "solved": 3
+      },
+      {
+       "index": 0.716,
+       "solved": 5
+      },
+      {
+       "index": 0.922,
+       "solved": 4
+      },
+      {
+       "index": 0.897,
+       "solved": 7
+      },
+      {
+       "index": 0.783,
+       "solved": 5
+      },
+      {
+       "index": 0.621,
+       "solved": 4
+      },
+      {
+       "index": 0.622,
+       "solved": 2
+      },
+      {
+       "index": 0.727,
+       "solved": 6
+      },
+      {
+       "index": 0.898,
+       "solved": 6
+      },
+      {
+       "index": 0.898,
+       "solved": 6
+      },
+      {
+       "index": 0.751,
+       "solved": 6
+      },
+      {
+       "index": 0.751,
+       "solved": 6
+      },
+      {
+       "index": 0.799,
+       "solved": 5
+      },
+      {
+       "index": 0.706,
+       "solved": 6
+      },
+      {
+       "index": 0.715,
+       "solved": 2
+      },
+      {
+       "index": 0.851,
+       "solved": 5
+      },
+      {
+       "index": 0.693,
+       "solved": 4
+      },
+      {
+       "index": 0.762,
+       "solved": 3
+      },
+      {
+       "index": 0.489,
+       "solved": 2
+      },
+      {
+       "index": 0.688,
+       "solved": 3
+      },
+      {
+       "index": 0.715,
+       "solved": 4
+      },
+      {
+       "index": 0.686,
+       "solved": 4
+      },
+      {
+       "index": 0.799,
+       "solved": 4
+      },
+      {
+       "index": 0.817,
+       "solved": 6
+      },
+      {
+       "index": 0.817,
+       "solved": 6
+      }
+     ]
+    },
+    "current_affairs_fan": {
+     "threshold": 0.66,
+     "steepness": 6,
+     "observations": [
+      {
+       "index": 0.15,
+       "solved": 0.0
+      },
+      {
+       "index": 0.95,
+       "solved": 8.0
+      },
+      {
+       "index": 0.792,
+       "solved": 4
+      },
+      {
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.556,
+       "solved": 0
+      },
+      {
+       "index": 0.647,
+       "solved": 2
+      },
+      {
+       "index": 0.639,
+       "solved": 4
+      },
+      {
+       "index": 0.778,
+       "solved": 6
+      },
+      {
+       "index": 0.334,
+       "solved": 2
+      },
+      {
+       "index": 0.65,
+       "solved": 5
+      },
+      {
+       "index": 0.563,
+       "solved": 4
+      },
+      {
+       "index": 0.437,
+       "solved": 3
+      },
+      {
+       "index": 0.52,
+       "solved": 4
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      },
+      {
+       "index": 0.575,
+       "solved": 3
+      },
+      {
+       "index": 0.597,
+       "solved": 2
+      },
+      {
+       "index": 0.541,
+       "solved": 3
+      },
+      {
+       "index": 0.922,
+       "solved": 4
+      },
+      {
+       "index": 0.81,
+       "solved": 4
+      },
+      {
+       "index": 0.695,
+       "solved": 4
+      },
+      {
+       "index": 0.621,
+       "solved": 3
+      },
+      {
+       "index": 0.622,
+       "solved": 2
+      },
+      {
+       "index": 0.814,
+       "solved": 5
+      },
+      {
+       "index": 0.811,
+       "solved": 5
+      },
+      {
+       "index": 0.811,
+       "solved": 5
+      },
+      {
+       "index": 0.751,
+       "solved": 5
+      },
+      {
+       "index": 0.751,
+       "solved": 5
+      },
+      {
+       "index": 0.799,
+       "solved": 7
+      },
+      {
+       "index": 0.706,
+       "solved": 4
+      },
+      {
+       "index": 0.54,
+       "solved": 1
+      },
+      {
+       "index": 0.676,
+       "solved": 4
+      },
+      {
+       "index": 0.518,
+       "solved": 3
+      },
+      {
+       "index": 0.587,
+       "solved": 3
+      },
+      {
+       "index": 0.401,
+       "solved": 3
+      },
+      {
+       "index": 0.601,
+       "solved": 3
+      },
+      {
+       "index": 0.627,
+       "solved": 4
+      },
+      {
+       "index": 0.598,
+       "solved": 4
+      },
+      {
+       "index": 0.624,
+       "solved": 5
+      },
+      {
+       "index": 0.642,
+       "solved": 5
+      },
+      {
+       "index": 0.642,
+       "solved": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "round": 5,
+   "news_date": "2026-12-28",
+   "policy": {
     "easiness": 0.5,
     "answer_source": "mixed",
     "headline_bias": 0.5,
@@ -1361,455 +3200,15 @@
    },
    "features": {
     "visible_share": {
-     "sports_fan": 0.75,
-     "entertainment_fan": 0.875,
-     "current_affairs_fan": 0.875
-    },
-    "clue_giveaway": 0.628,
-    "visibility_index": {
-     "sports_fan": 0.713,
-     "entertainment_fan": 0.801,
-     "current_affairs_fan": 0.801
-    },
-    "in_headline": 6
-   },
-   "candidates": [
-    {
-     "attempt": 1,
-     "easiness": 0.5,
-     "solved": {
-      "sports_fan": 5,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-     },
-     "index": {
-      "sports_fan": 0.713,
-      "entertainment_fan": 0.801,
-      "current_affairs_fan": 0.801
-     },
-     "in_band": true
-    }
-   ],
-   "attempts": [
-    {
-     "attempt": 1,
-     "easiness": 0.5,
-     "solved": {
-      "sports_fan": 5,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-     },
-     "index": {
-      "sports_fan": 0.713,
-      "entertainment_fan": 0.801,
-      "current_affairs_fan": 0.801
-     },
-     "in_band": true
-    }
-   ],
-   "attempts_to_band": 1,
-   "predicted": {
-    "sports_fan": 4.6,
-    "entertainment_fan": 5.5,
-    "current_affairs_fan": 5.6
-   },
-   "solved": {
-    "sports_fan": 5,
-    "entertainment_fan": 5,
-    "current_affairs_fan": 5
-   },
-   "plays": {
-    "sports_fan": {
-     "words_solved": 5,
-     "gave_up": true,
-     "misses": 3
-    },
-    "entertainment_fan": {
-     "words_solved": 5,
-     "gave_up": true,
-     "misses": 4
-    },
-    "current_affairs_fan": {
-     "words_solved": 5,
-     "gave_up": true,
-     "misses": 6
-    }
-   },
-   "per_word": {
-    "1A": {
-     "answer": "SONNY",
-     "topic": "sports",
-     "clue": "South Africa vs England cricket: Dale Steyn backs Proteas to win Test series 2-1 as he",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "1D": {
-     "answer": "SERBIA",
-     "topic": "current_affairs",
-     "clue": "What to expect as heads to key presidential election?",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "2D": {
-     "answer": "MARK",
-     "topic": "entertainment",
-     "clue": "King Box Office Collection Day 2: Shah Rukh Khan's Film Falls Short Of Rs 200 Crore",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "3D": {
-     "answer": "NIGERIA",
-     "topic": "current_affairs",
-     "clue": "Economic hardship bites as's president'T-Pain' seeks re-election",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "4A": {
-     "answer": "ABHISHEK",
-     "topic": "entertainment",
-     "clue": "King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Bachchan misses Rs 100 cro",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "5D": {
-     "answer": "ENERGY",
-     "topic": "current_affairs",
-     "clue": "It operates right on the computer memory, eliminating the time- and -consuming wait for data to",
-     "in_title": false,
-     "solved_by": []
-    },
-    "6D": {
-     "answer": "MAA",
-     "topic": "entertainment",
-     "clue": "Supreme Court Advocate-on-Record Amita Sachdeva has sent legal notice to Shah Rukh Khan, Gauri Khan",
-     "in_title": true,
-     "solved_by": []
-    },
-    "7A": {
-     "answer": "ABHAY",
-     "topic": "entertainment",
-     "clue": "King' controversy: Durga Puja fight sequence removed from SRK's movie",
-     "in_title": false,
-     "solved_by": []
-    }
-   },
-   "diagnosis": [
-    "1A SONNY: all three solved it",
-    "1D SERBIA: all three solved it",
-    "2D MARK: all three solved it",
-    "3D NIGERIA: all three solved it",
-    "4A ABHISHEK: all three solved it",
-    "5D ENERGY (current_affairs): nobody solved it, evidence sat in the article body",
-    "6D MAA (entertainment): nobody solved it, evidence sat in a headline",
-    "7A ABHAY (entertainment): nobody solved it, evidence sat in the article body"
-   ],
-   "changes": [
-    {
-     "knob": "difficulty_model",
-     "from": "predicted sports_fan=4.6, entertainment_fan=5.5, current_affairs_fan=5.6",
-     "to": "threshold now sports_fan=0.66, entertainment_fan=0.70, current_affairs_fan=0.66",
-     "why": "observed sports_fan=5, entertainment_fan=5, current_affairs_fan=5"
-    }
-   ],
-   "model_after": {
-    "sports_fan": {
-     "threshold": 0.66,
-     "steepness": 6,
-     "observations": [
-      {
-       "index": 0.15,
-       "solved": 0.0
-      },
-      {
-       "index": 0.95,
-       "solved": 8.0
-      },
-      {
-       "index": 0.75,
-       "solved": 6
-      },
-      {
-       "index": 0.75,
-       "solved": 6
-      },
-      {
-       "index": 0.575,
-       "solved": 3
-      },
-      {
-       "index": 0.772,
-       "solved": 3
-      },
-      {
-       "index": 0.716,
-       "solved": 3
-      },
-      {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.338,
-       "solved": 0
-      },
-      {
-       "index": 0.685,
-       "solved": 1
-      },
-      {
-       "index": 0.533,
-       "solved": 4
-      },
-      {
-       "index": 0.936,
-       "solved": 7
-      },
-      {
-       "index": 0.604,
-       "solved": 5
-      },
-      {
-       "index": 0.709,
-       "solved": 5
-      },
-      {
-       "index": 0.709,
-       "solved": 5
-      },
-      {
-       "index": 0.751,
-       "solved": 5
-      },
-      {
-       "index": 0.751,
-       "solved": 5
-      },
-      {
-       "index": 0.713,
-       "solved": 5
-      },
-      {
-       "index": 0.713,
-       "solved": 5
-      }
-     ]
-    },
-    "entertainment_fan": {
-     "threshold": 0.7,
-     "steepness": 8,
-     "observations": [
-      {
-       "index": 0.15,
-       "solved": 0.0
-      },
-      {
-       "index": 0.95,
-       "solved": 8.0
-      },
-      {
-       "index": 0.838,
-       "solved": 6
-      },
-      {
-       "index": 0.838,
-       "solved": 6
-      },
-      {
-       "index": 0.925,
-       "solved": 6
-      },
-      {
-       "index": 0.684,
-       "solved": 3
-      },
-      {
-       "index": 0.716,
-       "solved": 5
-      },
-      {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.6,
-       "solved": 0
-      },
-      {
-       "index": 0.597,
-       "solved": 3
-      },
-      {
-       "index": 0.62,
-       "solved": 4
-      },
-      {
-       "index": 0.673,
-       "solved": 4
-      },
-      {
-       "index": 0.604,
-       "solved": 3
-      },
-      {
-       "index": 0.796,
-       "solved": 5
-      },
-      {
-       "index": 0.796,
-       "solved": 5
-      },
-      {
-       "index": 0.751,
-       "solved": 6
-      },
-      {
-       "index": 0.751,
-       "solved": 6
-      },
-      {
-       "index": 0.801,
-       "solved": 5
-      },
-      {
-       "index": 0.801,
-       "solved": 5
-      }
-     ]
-    },
-    "current_affairs_fan": {
-     "threshold": 0.66,
-     "steepness": 6,
-     "observations": [
-      {
-       "index": 0.15,
-       "solved": 0.0
-      },
-      {
-       "index": 0.95,
-       "solved": 8.0
-      },
-      {
-       "index": 0.838,
-       "solved": 5
-      },
-      {
-       "index": 0.838,
-       "solved": 5
-      },
-      {
-       "index": 0.575,
-       "solved": 4
-      },
-      {
-       "index": 0.597,
-       "solved": 3
-      },
-      {
-       "index": 0.541,
-       "solved": 3
-      },
-      {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.338,
-       "solved": 0
-      },
-      {
-       "index": 0.597,
-       "solved": 2
-      },
-      {
-       "index": 0.62,
-       "solved": 3
-      },
-      {
-       "index": 0.673,
-       "solved": 4
-      },
-      {
-       "index": 0.516,
-       "solved": 3
-      },
-      {
-       "index": 0.621,
-       "solved": 5
-      },
-      {
-       "index": 0.621,
-       "solved": 5
-      },
-      {
-       "index": 0.751,
-       "solved": 5
-      },
-      {
-       "index": 0.751,
-       "solved": 5
-      },
-      {
-       "index": 0.801,
-       "solved": 5
-      },
-      {
-       "index": 0.801,
-       "solved": 5
-      }
-     ]
-    }
-   }
-  },
-  {
-   "round": 5,
-   "news_date": "2026-12-28",
-   "policy": {
-    "easiness": 0.7,
-    "answer_source": "mixed",
-    "headline_bias": 0.7,
-    "clue_style": "generous",
-    "min_familiarity": 2,
-    "max_answer_length": 8,
-    "min_answer_length": 3,
-    "proper_only": false,
-    "topic_quota": {
-     "sports": 3,
-     "entertainment": 3,
-     "current_affairs": 2,
-     "other": 0
-    }
-   },
-   "features": {
-    "visible_share": {
      "sports_fan": 0.875,
      "entertainment_fan": 0.625,
      "current_affairs_fan": 0.5
     },
-    "clue_giveaway": 0.675,
+    "clue_giveaway": 0.725,
     "visibility_index": {
-     "sports_fan": 0.815,
-     "entertainment_fan": 0.64,
-     "current_affairs_fan": 0.553
+     "sports_fan": 0.83,
+     "entertainment_fan": 0.655,
+     "current_affairs_fan": 0.567
     },
     "in_headline": 4
    },
@@ -1818,14 +3217,14 @@
      "attempt": 1,
      "easiness": 0.5,
      "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.727,
-      "entertainment_fan": 0.727,
-      "current_affairs_fan": 0.552
+      "sports_fan": 0.83,
+      "entertainment_fan": 0.655,
+      "current_affairs_fan": 0.567
      },
      "in_band": false
     },
@@ -1833,14 +3232,14 @@
      "attempt": 2,
      "easiness": 0.6,
      "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 3
+      "sports_fan": 1,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 1
      },
      "index": {
-      "sports_fan": 0.729,
-      "entertainment_fan": 0.642,
-      "current_affairs_fan": 0.467
+      "sports_fan": 0.387,
+      "entertainment_fan": 0.562,
+      "current_affairs_fan": 0.299
      },
      "in_band": false
     },
@@ -1848,14 +3247,14 @@
      "attempt": 3,
      "easiness": 0.7,
      "solved": {
-      "sports_fan": 5,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 4
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.815,
-      "entertainment_fan": 0.64,
-      "current_affairs_fan": 0.553
+      "sports_fan": 0.644,
+      "entertainment_fan": 0.819,
+      "current_affairs_fan": 0.556
      },
      "in_band": false
     },
@@ -1883,9 +3282,9 @@
       "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.669,
-      "entertainment_fan": 0.756,
-      "current_affairs_fan": 0.581
+      "sports_fan": 0.701,
+      "entertainment_fan": 0.788,
+      "current_affairs_fan": 0.613
      },
      "in_band": false
     },
@@ -1908,14 +3307,14 @@
      "attempt": 7,
      "easiness": 0.8,
      "solved": {
-      "sports_fan": 3,
+      "sports_fan": 2,
       "entertainment_fan": 3,
       "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.417,
-      "entertainment_fan": 0.592,
-      "current_affairs_fan": 0.505
+      "sports_fan": 0.39,
+      "entertainment_fan": 0.565,
+      "current_affairs_fan": 0.477
      },
      "in_band": false
     },
@@ -1954,13 +3353,13 @@
      "easiness": 0.8,
      "solved": {
       "sports_fan": 2,
-      "entertainment_fan": 2,
+      "entertainment_fan": 3,
       "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.538,
-      "entertainment_fan": 0.538,
-      "current_affairs_fan": 0.275
+      "sports_fan": 0.536,
+      "entertainment_fan": 0.536,
+      "current_affairs_fan": 0.273
      },
      "in_band": false
     },
@@ -1969,13 +3368,13 @@
      "easiness": 0.8,
      "solved": {
       "sports_fan": 2,
-      "entertainment_fan": 2,
+      "entertainment_fan": 1,
       "current_affairs_fan": 1
      },
      "index": {
-      "sports_fan": 0.48,
-      "entertainment_fan": 0.568,
-      "current_affairs_fan": 0.568
+      "sports_fan": 0.514,
+      "entertainment_fan": 0.602,
+      "current_affairs_fan": 0.602
      },
      "in_band": false
     },
@@ -2013,14 +3412,14 @@
      "attempt": 14,
      "easiness": 0.8,
      "solved": {
-      "sports_fan": 1,
-      "entertainment_fan": 1,
+      "sports_fan": 0,
+      "entertainment_fan": 2,
       "current_affairs_fan": 1
      },
      "index": {
-      "sports_fan": 0.446,
-      "entertainment_fan": 0.621,
-      "current_affairs_fan": 0.271
+      "sports_fan": 0.473,
+      "entertainment_fan": 0.648,
+      "current_affairs_fan": 0.298
      },
      "in_band": false
     }
@@ -2030,14 +3429,14 @@
      "attempt": 1,
      "easiness": 0.5,
      "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.727,
-      "entertainment_fan": 0.727,
-      "current_affairs_fan": 0.552
+      "sports_fan": 0.83,
+      "entertainment_fan": 0.655,
+      "current_affairs_fan": 0.567
      },
      "in_band": false
     },
@@ -2045,14 +3444,14 @@
      "attempt": 2,
      "easiness": 0.6,
      "solved": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 3
+      "sports_fan": 1,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 1
      },
      "index": {
-      "sports_fan": 0.729,
-      "entertainment_fan": 0.642,
-      "current_affairs_fan": 0.467
+      "sports_fan": 0.387,
+      "entertainment_fan": 0.562,
+      "current_affairs_fan": 0.299
      },
      "in_band": false
     },
@@ -2060,14 +3459,14 @@
      "attempt": 3,
      "easiness": 0.7,
      "solved": {
-      "sports_fan": 5,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 4
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.815,
-      "entertainment_fan": 0.64,
-      "current_affairs_fan": 0.553
+      "sports_fan": 0.644,
+      "entertainment_fan": 0.819,
+      "current_affairs_fan": 0.556
      },
      "in_band": false
     },
@@ -2095,9 +3494,9 @@
       "current_affairs_fan": 4
      },
      "index": {
-      "sports_fan": 0.669,
-      "entertainment_fan": 0.756,
-      "current_affairs_fan": 0.581
+      "sports_fan": 0.701,
+      "entertainment_fan": 0.788,
+      "current_affairs_fan": 0.613
      },
      "in_band": false
     },
@@ -2120,14 +3519,14 @@
      "attempt": 7,
      "easiness": 0.8,
      "solved": {
-      "sports_fan": 3,
+      "sports_fan": 2,
       "entertainment_fan": 3,
       "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.417,
-      "entertainment_fan": 0.592,
-      "current_affairs_fan": 0.505
+      "sports_fan": 0.39,
+      "entertainment_fan": 0.565,
+      "current_affairs_fan": 0.477
      },
      "in_band": false
     },
@@ -2166,13 +3565,13 @@
      "easiness": 0.8,
      "solved": {
       "sports_fan": 2,
-      "entertainment_fan": 2,
+      "entertainment_fan": 3,
       "current_affairs_fan": 2
      },
      "index": {
-      "sports_fan": 0.538,
-      "entertainment_fan": 0.538,
-      "current_affairs_fan": 0.275
+      "sports_fan": 0.536,
+      "entertainment_fan": 0.536,
+      "current_affairs_fan": 0.273
      },
      "in_band": false
     },
@@ -2181,13 +3580,13 @@
      "easiness": 0.8,
      "solved": {
       "sports_fan": 2,
-      "entertainment_fan": 2,
+      "entertainment_fan": 1,
       "current_affairs_fan": 1
      },
      "index": {
-      "sports_fan": 0.48,
-      "entertainment_fan": 0.568,
-      "current_affairs_fan": 0.568
+      "sports_fan": 0.514,
+      "entertainment_fan": 0.602,
+      "current_affairs_fan": 0.602
      },
      "in_band": false
     },
@@ -2225,14 +3624,14 @@
      "attempt": 14,
      "easiness": 0.8,
      "solved": {
-      "sports_fan": 1,
-      "entertainment_fan": 1,
+      "sports_fan": 0,
+      "entertainment_fan": 2,
       "current_affairs_fan": 1
      },
      "index": {
-      "sports_fan": 0.446,
-      "entertainment_fan": 0.621,
-      "current_affairs_fan": 0.271
+      "sports_fan": 0.473,
+      "entertainment_fan": 0.648,
+      "current_affairs_fan": 0.298
      },
      "in_band": false
     }
@@ -2241,7 +3640,7 @@
    "predicted": {
     "sports_fan": 5.5,
     "entertainment_fan": 3.5,
-    "current_affairs_fan": 3.0
+    "current_affairs_fan": 2.9
    },
    "solved": {
     "sports_fan": 5,
@@ -2267,31 +3666,25 @@
    },
    "per_word": {
     "1A": {
-     "answer": "INDIA",
-     "topic": "entertainment",
-     "clue": "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at",
-     "in_title": true,
+     "answer": "BLACK",
+     "topic": "sports",
+     "clue": "They could leapfrog the Cats if they win by two goals",
+     "in_title": false,
      "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
-     ]
-    },
-    "1D": {
-     "answer": "INDIAN",
-     "topic": "current_affairs",
-     "clue": "Adalat AI, Nyaay AI: courts have more than 50 million pending cases - can AI help?",
-     "in_title": true,
-     "solved_by": [
-      "sports_fan",
-      "entertainment_fan",
-      "current_affairs_fan"
+      "sports_fan"
      ]
     },
     "2D": {
-     "answer": "RAMAYANA",
-     "topic": "entertainment",
-     "clue": "Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
+     "answer": "ALONSO",
+     "topic": "sports",
+     "clue": "Chelsea Current position: 8th McNulty's pre-season prediction: 4th What McNulty said in August: \"It's bit",
+     "in_title": false,
+     "solved_by": []
+    },
+    "3A": {
+     "answer": "SKY",
+     "topic": "sports",
+     "clue": "Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28 December",
      "in_title": true,
      "solved_by": [
       "sports_fan",
@@ -2300,13 +3693,6 @@
      ]
     },
     "3D": {
-     "answer": "DAVID",
-     "topic": "sports",
-     "clue": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28",
-     "in_title": false,
-     "solved_by": []
-    },
-    "4D": {
      "answer": "SERIES",
      "topic": "entertainment",
      "clue": "The story of an impressive T20I win",
@@ -2317,51 +3703,64 @@
       "current_affairs_fan"
      ]
     },
-    "5A": {
-     "answer": "PALACE",
-     "topic": "sports",
-     "clue": "Arsenal, however, would not swap their position with anyone, even after dropping two points at Crystal",
-     "in_title": false,
+    "4D": {
+     "answer": "DYCM",
+     "topic": "current_affairs",
+     "clue": "Gujarat CM & Launch Gujarat Tourism Policy 2026-2030: 25% Subsidy",
+     "in_title": true,
      "solved_by": [
-      "sports_fan"
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
      ]
     },
-    "6A": {
-     "answer": "HINDI",
+    "5A": {
+     "answer": "RAMAYANA",
      "topic": "entertainment",
-     "clue": "As for the rest of the week, she's here reporting the juiciest news in Telugu, Tamil",
+     "clue": "Box Office Collection Day 53: Ranbir Kapoor's Film Sees 45% Jump, Earns This Amount",
+     "in_title": true,
+     "solved_by": [
+      "sports_fan",
+      "entertainment_fan",
+      "current_affairs_fan"
+     ]
+    },
+    "6D": {
+     "answer": "MUMBAI",
+     "topic": "entertainment",
+     "clue": "The underperformance has come in city",
      "in_title": false,
      "solved_by": [
       "entertainment_fan"
      ]
     },
     "7A": {
-     "answer": "ALONSO",
+     "answer": "DAVID",
      "topic": "sports",
-     "clue": "Chelsea Current position: 8th McNulty's pre-season prediction: 4th What McNulty said in August: \"It's bit",
+     "clue": "Sky Sports Cricket Podcast: England face uphill battle as South Africa dominate day three Monday 28",
      "in_title": false,
      "solved_by": []
     }
    },
    "diagnosis": [
-    "1A INDIA: all three solved it",
-    "1D INDIAN: all three solved it",
-    "2D RAMAYANA: all three solved it",
-    "3D DAVID (sports): nobody solved it, evidence sat in the article body",
-    "4D SERIES: all three solved it",
-    "7A ALONSO (sports): nobody solved it, evidence sat in the article body"
+    "2D ALONSO (sports): nobody solved it, evidence sat in the article body",
+    "3A SKY: all three solved it",
+    "3D SERIES: all three solved it",
+    "4D DYCM: all three solved it",
+    "5A RAMAYANA: all three solved it",
+    "7A DAVID (sports): nobody solved it, evidence sat in the article body"
    ],
    "changes": [
     {
      "knob": "difficulty_model",
-     "from": "predicted sports_fan=5.5, entertainment_fan=3.5, current_affairs_fan=3.0",
-     "to": "threshold now sports_fan=0.68, entertainment_fan=0.68, current_affairs_fan=0.64",
+     "from": "predicted sports_fan=5.5, entertainment_fan=3.5, current_affairs_fan=2.9",
+     "to": "threshold now sports_fan=0.70, entertainment_fan=0.70, current_affairs_fan=0.64",
      "why": "observed sports_fan=5, entertainment_fan=5, current_affairs_fan=4"
     }
    ],
    "model_after": {
     "sports_fan": {
-     "threshold": 0.68,
+     "threshold": 0.7,
      "steepness": 6,
      "observations": [
       {
@@ -2373,12 +3772,60 @@
        "solved": 8.0
       },
       {
-       "index": 0.75,
+       "index": 0.705,
        "solved": 6
       },
       {
-       "index": 0.75,
+       "index": 0.688,
+       "solved": 5
+      },
+      {
+       "index": 0.643,
+       "solved": 0
+      },
+      {
+       "index": 0.56,
+       "solved": 4
+      },
+      {
+       "index": 0.726,
        "solved": 6
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.65,
+       "solved": 4
+      },
+      {
+       "index": 0.7,
+       "solved": 4
+      },
+      {
+       "index": 0.433,
+       "solved": 3
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.734,
+       "solved": 5
+      },
+      {
+       "index": 0.734,
+       "solved": 5
       },
       {
        "index": 0.575,
@@ -2393,36 +3840,36 @@
        "solved": 3
       },
       {
-       "index": 0.972,
-       "solved": 8
+       "index": 0.922,
+       "solved": 5
       },
       {
-       "index": 0.338,
-       "solved": 0
-      },
-      {
-       "index": 0.685,
-       "solved": 1
-      },
-      {
-       "index": 0.533,
+       "index": 0.81,
        "solved": 4
       },
       {
-       "index": 0.936,
-       "solved": 7
-      },
-      {
-       "index": 0.604,
+       "index": 0.783,
        "solved": 5
       },
       {
-       "index": 0.709,
-       "solved": 5
+       "index": 0.534,
+       "solved": 3
       },
       {
-       "index": 0.709,
-       "solved": 5
+       "index": 0.884,
+       "solved": 6
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.811,
+       "solved": 6
+      },
+      {
+       "index": 0.811,
+       "solved": 6
       },
       {
        "index": 0.751,
@@ -2433,31 +3880,75 @@
        "solved": 5
       },
       {
-       "index": 0.713,
+       "index": 0.711,
        "solved": 5
       },
       {
-       "index": 0.713,
-       "solved": 5
+       "index": 0.531,
+       "solved": 3
       },
       {
-       "index": 0.727,
+       "index": 0.54,
+       "solved": 2
+      },
+      {
+       "index": 0.764,
        "solved": 4
+      },
+      {
+       "index": 0.518,
+       "solved": 2
+      },
+      {
+       "index": 0.674,
+       "solved": 3
+      },
+      {
+       "index": 0.751,
+       "solved": 3
+      },
+      {
+       "index": 0.776,
+       "solved": 3
+      },
+      {
+       "index": 0.802,
+       "solved": 5
+      },
+      {
+       "index": 0.773,
+       "solved": 4
+      },
+      {
+       "index": 0.711,
+       "solved": 6
       },
       {
        "index": 0.729,
-       "solved": 4
+       "solved": 5
       },
       {
-       "index": 0.815,
+       "index": 0.729,
        "solved": 5
+      },
+      {
+       "index": 0.83,
+       "solved": 5
+      },
+      {
+       "index": 0.387,
+       "solved": 1
+      },
+      {
+       "index": 0.644,
+       "solved": 3
       },
       {
        "index": 0.592,
        "solved": 4
       },
       {
-       "index": 0.669,
+       "index": 0.701,
        "solved": 4
       },
       {
@@ -2465,8 +3956,8 @@
        "solved": 3
       },
       {
-       "index": 0.417,
-       "solved": 3
+       "index": 0.39,
+       "solved": 2
       },
       {
        "index": 0.676,
@@ -2477,11 +3968,11 @@
        "solved": 3
       },
       {
-       "index": 0.538,
+       "index": 0.536,
        "solved": 2
       },
       {
-       "index": 0.48,
+       "index": 0.514,
        "solved": 2
       },
       {
@@ -2493,17 +3984,17 @@
        "solved": 2
       },
       {
-       "index": 0.446,
-       "solved": 1
+       "index": 0.473,
+       "solved": 0
       },
       {
-       "index": 0.815,
+       "index": 0.83,
        "solved": 5
       }
      ]
     },
     "entertainment_fan": {
-     "threshold": 0.68,
+     "threshold": 0.7,
      "steepness": 6,
      "observations": [
       {
@@ -2515,12 +4006,60 @@
        "solved": 8.0
       },
       {
-       "index": 0.838,
-       "solved": 6
+       "index": 0.792,
+       "solved": 5
       },
       {
-       "index": 0.838,
-       "solved": 6
+       "index": 0.951,
+       "solved": 7
+      },
+      {
+       "index": 0.556,
+       "solved": 1
+      },
+      {
+       "index": 0.56,
+       "solved": 1
+      },
+      {
+       "index": 0.814,
+       "solved": 4
+      },
+      {
+       "index": 0.866,
+       "solved": 7
+      },
+      {
+       "index": 0.509,
+       "solved": 1
+      },
+      {
+       "index": 0.737,
+       "solved": 5
+      },
+      {
+       "index": 0.825,
+       "solved": 5
+      },
+      {
+       "index": 0.612,
+       "solved": 3
+      },
+      {
+       "index": 0.783,
+       "solved": 3
+      },
+      {
+       "index": 0.699,
+       "solved": 3
+      },
+      {
+       "index": 0.822,
+       "solved": 5
+      },
+      {
+       "index": 0.822,
+       "solved": 5
       },
       {
        "index": 0.925,
@@ -2535,71 +4074,115 @@
        "solved": 5
       },
       {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.6,
-       "solved": 0
-      },
-      {
-       "index": 0.597,
-       "solved": 3
-      },
-      {
-       "index": 0.62,
+       "index": 0.922,
        "solved": 4
       },
       {
-       "index": 0.673,
+       "index": 0.897,
+       "solved": 7
+      },
+      {
+       "index": 0.783,
+       "solved": 5
+      },
+      {
+       "index": 0.621,
        "solved": 4
       },
       {
-       "index": 0.604,
-       "solved": 3
-      },
-      {
-       "index": 0.796,
-       "solved": 5
-      },
-      {
-       "index": 0.796,
-       "solved": 5
-      },
-      {
-       "index": 0.751,
-       "solved": 6
-      },
-      {
-       "index": 0.751,
-       "solved": 6
-      },
-      {
-       "index": 0.801,
-       "solved": 5
-      },
-      {
-       "index": 0.801,
-       "solved": 5
+       "index": 0.622,
+       "solved": 2
       },
       {
        "index": 0.727,
-       "solved": 3
+       "solved": 6
       },
       {
-       "index": 0.642,
+       "index": 0.898,
+       "solved": 6
+      },
+      {
+       "index": 0.898,
+       "solved": 6
+      },
+      {
+       "index": 0.751,
+       "solved": 6
+      },
+      {
+       "index": 0.751,
+       "solved": 6
+      },
+      {
+       "index": 0.799,
+       "solved": 5
+      },
+      {
+       "index": 0.706,
+       "solved": 6
+      },
+      {
+       "index": 0.715,
+       "solved": 2
+      },
+      {
+       "index": 0.851,
+       "solved": 5
+      },
+      {
+       "index": 0.693,
        "solved": 4
       },
       {
-       "index": 0.64,
+       "index": 0.762,
+       "solved": 3
+      },
+      {
+       "index": 0.489,
+       "solved": 2
+      },
+      {
+       "index": 0.688,
+       "solved": 3
+      },
+      {
+       "index": 0.715,
+       "solved": 4
+      },
+      {
+       "index": 0.686,
+       "solved": 4
+      },
+      {
+       "index": 0.799,
+       "solved": 4
+      },
+      {
+       "index": 0.817,
+       "solved": 6
+      },
+      {
+       "index": 0.817,
+       "solved": 6
+      },
+      {
+       "index": 0.655,
        "solved": 5
+      },
+      {
+       "index": 0.562,
+       "solved": 2
+      },
+      {
+       "index": 0.819,
+       "solved": 6
       },
       {
        "index": 0.767,
        "solved": 4
       },
       {
-       "index": 0.756,
+       "index": 0.788,
        "solved": 5
       },
       {
@@ -2607,7 +4190,7 @@
        "solved": 2
       },
       {
-       "index": 0.592,
+       "index": 0.565,
        "solved": 3
       },
       {
@@ -2619,12 +4202,12 @@
        "solved": 3
       },
       {
-       "index": 0.538,
-       "solved": 2
+       "index": 0.536,
+       "solved": 3
       },
       {
-       "index": 0.568,
-       "solved": 2
+       "index": 0.602,
+       "solved": 1
       },
       {
        "index": 0.688,
@@ -2635,11 +4218,11 @@
        "solved": 2
       },
       {
-       "index": 0.621,
-       "solved": 1
+       "index": 0.648,
+       "solved": 2
       },
       {
-       "index": 0.64,
+       "index": 0.655,
        "solved": 5
       }
      ]
@@ -2657,55 +4240,103 @@
        "solved": 8.0
       },
       {
-       "index": 0.838,
+       "index": 0.792,
+       "solved": 4
+      },
+      {
+       "index": 0.688,
        "solved": 5
       },
       {
-       "index": 0.838,
+       "index": 0.556,
+       "solved": 0
+      },
+      {
+       "index": 0.647,
+       "solved": 2
+      },
+      {
+       "index": 0.639,
+       "solved": 4
+      },
+      {
+       "index": 0.778,
+       "solved": 6
+      },
+      {
+       "index": 0.334,
+       "solved": 2
+      },
+      {
+       "index": 0.65,
+       "solved": 5
+      },
+      {
+       "index": 0.563,
+       "solved": 4
+      },
+      {
+       "index": 0.437,
+       "solved": 3
+      },
+      {
+       "index": 0.52,
+       "solved": 4
+      },
+      {
+       "index": 0.524,
+       "solved": 4
+      },
+      {
+       "index": 0.647,
+       "solved": 5
+      },
+      {
+       "index": 0.647,
        "solved": 5
       },
       {
        "index": 0.575,
-       "solved": 4
-      },
-      {
-       "index": 0.597,
        "solved": 3
-      },
-      {
-       "index": 0.541,
-       "solved": 3
-      },
-      {
-       "index": 0.972,
-       "solved": 8
-      },
-      {
-       "index": 0.338,
-       "solved": 0
       },
       {
        "index": 0.597,
        "solved": 2
       },
       {
-       "index": 0.62,
+       "index": 0.541,
        "solved": 3
       },
       {
-       "index": 0.673,
+       "index": 0.922,
        "solved": 4
       },
       {
-       "index": 0.516,
+       "index": 0.81,
+       "solved": 4
+      },
+      {
+       "index": 0.695,
+       "solved": 4
+      },
+      {
+       "index": 0.621,
        "solved": 3
       },
       {
-       "index": 0.621,
+       "index": 0.622,
+       "solved": 2
+      },
+      {
+       "index": 0.814,
        "solved": 5
       },
       {
-       "index": 0.621,
+       "index": 0.811,
+       "solved": 5
+      },
+      {
+       "index": 0.811,
        "solved": 5
       },
       {
@@ -2717,31 +4348,75 @@
        "solved": 5
       },
       {
-       "index": 0.801,
-       "solved": 5
+       "index": 0.799,
+       "solved": 7
       },
       {
-       "index": 0.801,
-       "solved": 5
-      },
-      {
-       "index": 0.552,
-       "solved": 3
-      },
-      {
-       "index": 0.467,
-       "solved": 3
-      },
-      {
-       "index": 0.553,
+       "index": 0.706,
        "solved": 4
+      },
+      {
+       "index": 0.54,
+       "solved": 1
+      },
+      {
+       "index": 0.676,
+       "solved": 4
+      },
+      {
+       "index": 0.518,
+       "solved": 3
+      },
+      {
+       "index": 0.587,
+       "solved": 3
+      },
+      {
+       "index": 0.401,
+       "solved": 3
+      },
+      {
+       "index": 0.601,
+       "solved": 3
+      },
+      {
+       "index": 0.627,
+       "solved": 4
+      },
+      {
+       "index": 0.598,
+       "solved": 4
+      },
+      {
+       "index": 0.624,
+       "solved": 5
+      },
+      {
+       "index": 0.642,
+       "solved": 5
+      },
+      {
+       "index": 0.642,
+       "solved": 5
+      },
+      {
+       "index": 0.567,
+       "solved": 4
+      },
+      {
+       "index": 0.299,
+       "solved": 1
+      },
+      {
+       "index": 0.556,
+       "solved": 2
       },
       {
        "index": 0.505,
        "solved": 4
       },
       {
-       "index": 0.581,
+       "index": 0.613,
        "solved": 4
       },
       {
@@ -2749,7 +4424,7 @@
        "solved": 2
       },
       {
-       "index": 0.505,
+       "index": 0.477,
        "solved": 2
       },
       {
@@ -2761,11 +4436,11 @@
        "solved": 3
       },
       {
-       "index": 0.275,
+       "index": 0.273,
        "solved": 2
       },
       {
-       "index": 0.568,
+       "index": 0.602,
        "solved": 1
       },
       {
@@ -2777,11 +4452,11 @@
        "solved": 2
       },
       {
-       "index": 0.271,
+       "index": 0.298,
        "solved": 1
       },
       {
-       "index": 0.553,
+       "index": 0.567,
        "solved": 4
       }
      ]
@@ -2846,23 +4521,9 @@
    "round": 1,
    "news_date": "2026-12-20",
    "predicted": {
-    "sports_fan": 6.0,
-    "entertainment_fan": 5.8,
-    "current_affairs_fan": 4.9
-   },
-   "solved": {
-    "sports_fan": 6,
-    "entertainment_fan": 6,
-    "current_affairs_fan": 5
-   }
-  },
-  {
-   "round": 2,
-   "news_date": "2026-12-22",
-   "predicted": {
-    "sports_fan": 4.3,
-    "entertainment_fan": 5.5,
-    "current_affairs_fan": 3.5
+    "sports_fan": 5.1,
+    "entertainment_fan": 5.3,
+    "current_affairs_fan": 4.3
    },
    "solved": {
     "sports_fan": 5,
@@ -2871,12 +4532,26 @@
    }
   },
   {
+   "round": 2,
+   "news_date": "2026-12-22",
+   "predicted": {
+    "sports_fan": 5.5,
+    "entertainment_fan": 6.0,
+    "current_affairs_fan": 5.5
+   },
+   "solved": {
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   }
+  },
+  {
    "round": 3,
    "news_date": "2026-12-24",
    "predicted": {
-    "sports_fan": 5.1,
-    "entertainment_fan": 4.8,
-    "current_affairs_fan": 5.3
+    "sports_fan": 4.8,
+    "entertainment_fan": 4.5,
+    "current_affairs_fan": 4.8
    },
    "solved": {
     "sports_fan": 5,
@@ -2889,12 +4564,12 @@
    "news_date": "2026-12-26",
    "predicted": {
     "sports_fan": 4.6,
-    "entertainment_fan": 5.5,
-    "current_affairs_fan": 5.6
+    "entertainment_fan": 5.1,
+    "current_affairs_fan": 3.8
    },
    "solved": {
     "sports_fan": 5,
-    "entertainment_fan": 5,
+    "entertainment_fan": 6,
     "current_affairs_fan": 5
    }
   },
@@ -2904,7 +4579,7 @@
    "predicted": {
     "sports_fan": 5.5,
     "entertainment_fan": 3.5,
-    "current_affairs_fan": 3.0
+    "current_affairs_fan": 2.9
    },
    "solved": {
     "sports_fan": 5,
