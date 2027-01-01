@@ -25,6 +25,8 @@ to its own extractor if not.
 Outputs:
 
     puzzles/final-1.json, final-2.json, final-3.json   the three deliverable puzzles
+                                                       (final-3 is built from the day
+                                                       before submission, as the brief asks)
     runs/improvement_log.json                          one entry per round, written by the code
     runs/improvement_log.md                            the same log as a table
     runs/round-<n>.json                                every training puzzle with its plays
