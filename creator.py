@@ -144,6 +144,19 @@ class DifficultyModel:
                 self.points[p].append((index[p], solved[p]))
                 self.params[p] = self._fit_one(self.points[p])
 
+    @classmethod
+    def from_dict(cls, data: dict) -> "DifficultyModel":
+        """Rebuild a fitted model from a log entry, so a run can continue later."""
+        model = cls()
+        for persona, info in (data or {}).items():
+            if persona not in model.points:
+                continue
+            obs = info.get("observations") or []
+            if obs:
+                model.points[persona] = [(float(o["index"]), int(o["solved"])) for o in obs]
+                model.params[persona] = (float(info["threshold"]), int(info["steepness"]))
+        return model
+
     def as_dict(self) -> dict:
         return {
             p: {

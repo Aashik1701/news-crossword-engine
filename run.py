@@ -67,7 +67,44 @@ def _answer_of(puzzle: dict, wid: str) -> str:
     return ""
 
 
-def run(train_days: list[str], final_days: list[str], seed: int, fetch: bool) -> dict:
+def run_one_final(date: str, puzzle_id: str, seed: int, fetch: bool) -> dict:
+    """Build one final puzzle with the model from the existing log.
+
+    Used when a day's news only exists later (the day before the deadline), so the
+    training rounds do not have to be repeated.
+    """
+    path = os.path.join(ROOT, "runs", "improvement_log.json")
+    with open(path, encoding="utf-8") as f:
+        log = json.load(f)
+    model = creator.DifficultyModel.from_dict(log["rounds"][-1]["model_after"])
+    day = news.fetch_day(date, refresh=fetch) if fetch else news.load_day(date)
+    rng = random.Random(f"{seed}-{puzzle_id}")
+    puzzle, feats, policy, in_band, tried = creator.build_tuned(day, model, rng, puzzle_id)
+    if puzzle is None:
+        raise RuntimeError(f"no puzzle could be built for {date}")
+    os.makedirs(os.path.join(ROOT, "puzzles"), exist_ok=True)
+    with open(os.path.join(ROOT, "puzzles", f"{puzzle_id}.json"), "w", encoding="utf-8") as f:
+        json.dump(puzzle, f, indent=1, ensure_ascii=False)
+    errs = check_puzzle.check(puzzle)
+    solved = {p["persona"]: p["words_solved"] for p in puzzle["plays"]}
+    print(f"{puzzle_id}  {date}  attempts={len(tried)}  e={policy['easiness']:.2f}  solved={solved}")
+    print("check_puzzle:", errs or "PASS")
+    result = {"puzzle_id": puzzle_id, "news_date": date, "plays": _summary(puzzle)}
+    log.setdefault("final_run", {"news_days": [], "results": []})
+    log["final_run"]["results"] = [r for r in log["final_run"]["results"] if r["puzzle_id"] != puzzle_id]
+    log["final_run"]["results"].append(result)
+    log["final_run"]["results"].sort(key=lambda r: r["puzzle_id"])
+    log["final_run"]["news_days"] = [r["news_date"] for r in log["final_run"]["results"]]
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(log, f, indent=1)
+    with open(os.path.join(ROOT, "runs", "improvement_log.md"), "w", encoding="utf-8") as f:
+        f.write(render_markdown(log))
+    _write_results_block(log)
+    return log
+
+
+def run(train_days: list[str], final_days: list[str], seed: int, fetch: bool,
+        reuse_model: bool = False) -> dict:
     os.makedirs(os.path.join(ROOT, "runs"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "puzzles"), exist_ok=True)
 
@@ -88,10 +125,15 @@ def run(train_days: list[str], final_days: list[str], seed: int, fetch: bool) ->
         days[d] = news.fetch_day(d, refresh=fetch) if fetch else news.load_day(d)
 
     model = creator.DifficultyModel()
-    log = {"rounds": [], "final_run": None, "model": "solved ~= a + b * visibility_index"}
+    log = {"rounds": [], "final_run": None, "model": "solved ~= 8 * sigmoid((index - t) * k)"}
+    if reuse_model:
+        with open(os.path.join(ROOT, "runs", "improvement_log.json"), encoding="utf-8") as f:
+            previous = json.load(f)
+        model = creator.DifficultyModel.from_dict(previous["rounds"][-1]["model_after"])
+        log["rounds"] = previous["rounds"]
     all_errors: list[str] = []
 
-    for i, date in enumerate(train_days, start=1):
+    for i, date in enumerate([] if reuse_model else train_days, start=1):
         rng = random.Random(f"{seed}-round-{i}")
         puzzle, feats, policy, in_band, tried = creator.build_tuned(
             days[date], model, rng, f"round-{i}"
@@ -240,11 +282,21 @@ def main() -> int:
     ap.add_argument("--final-days", default=",".join(CONFIG["final_days"]))
     ap.add_argument("--seed", type=int, default=CONFIG["seed"])
     ap.add_argument("--fetch", action="store_true", help="refresh news from the network first")
+    ap.add_argument("--reuse-model", action="store_true",
+                    help="skip training and reuse the model fitted in runs/improvement_log.json")
+    ap.add_argument("--only-final", default="",
+                    help="build just this news day as the final puzzle (needs --reuse-model)")
+    ap.add_argument("--puzzle-id", default="final-3", help="puzzle id to give --only-final")
     args = ap.parse_args()
 
     train_days = [d for d in args.train_days.split(",") if d][: args.rounds]
     final_days = [d for d in args.final_days.split(",") if d]
-    log = run(train_days, final_days, args.seed, args.fetch)
+    if args.only_final:
+        log = run_one_final(args.only_final, args.puzzle_id, args.seed, args.fetch)
+    elif args.reuse_model:
+        log = run(train_days, final_days, args.seed, args.fetch, reuse_model=True)
+    else:
+        log = run(train_days, final_days, args.seed, args.fetch)
     if log["check_puzzle_errors"]:
         print("VALIDATION FAILED:", log["check_puzzle_errors"])
         return 1
