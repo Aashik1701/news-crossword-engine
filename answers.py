@@ -225,6 +225,22 @@ def _evidence_score(c: dict) -> float:
     )
 
 
+def _edge(sentence: str, answer: str) -> float:
+    """How cleanly the answer can be masked out of its own sentence."""
+    words = sentence.split()
+    if not words:
+        return 0.0
+    low = answer.lower()
+    for i, w in enumerate(words):
+        if low in re.sub(r"[^a-z]", "", w.lower()):
+            if i <= 1 or i >= len(words) - 2:
+                return 1.0
+            if i <= 3 or i >= len(words) - 4:
+                return 0.5
+            return 0.0
+    return 0.0
+
+
 def salience(c: dict) -> float:
     """How good a crossword answer this would be, independent of difficulty."""
     return (
