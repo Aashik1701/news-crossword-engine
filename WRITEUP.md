@@ -53,6 +53,14 @@ The final run lands in the brief's 5-6 band for every persona on both unseen day
 training rounds mostly do, with one bad round (26 and 28 December) where the creator could
 not find a construction in band within its attempt budget and shipped the closest one.
 
+**What the puzzles are like, honestly.** The clues are extractive: each one is a news
+sentence with the answer taken out, so some read as clipped news prose rather than as
+polished crossword clues ("The England and Wales Cricket ___ was contacted by BBC Sport").
+I chose the best-reading candidate sentence for each answer, but a rule-based system
+cannot rewrite a sentence the way a person would, and an LLM would have fixed exactly
+that. A handful of answers are also duller than I would like (a common noun that only
+just survived the filters), though they are all genuinely from that day's news.
+
 **Where my player is unlike a real person.** It has no world knowledge: it can only guess
 a word it has read somewhere that day, so it will miss a famous answer that the news did
 not spell out, and it will never solve from memory or from a lucky guess. It has no
